@@ -46,3 +46,18 @@ svg.iv-plot,svg.iv-nl{overflow:visible;display:block;flex:none}
 .iv-chip.ok{color:var(--ok);background:rgba(52,211,153,.13)}
 .iv-chip.bad{color:var(--bad);background:rgba(251,113,133,.13)}
 .iv-chip.warn{color:var(--warn);background:rgba(251,191,36,.12)}
+/* sign table (SignTable) */
+table.iv-st{border-collapse:collapse;direction:ltr;background:var(--card2);border:1px solid var(--line);border-radius:14px}
+table.iv-st th,table.iv-st td{padding:6px 10px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+table.iv-st tr:last-child>*{border-bottom:none}
+table.iv-st .iv-st-l{text-align:left;padding:6px 20px;color:var(--ink);font-weight:400;border-right:1px solid var(--line)}
+table.iv-st .iv-st-i{min-width:100px}
+table.iv-st .iv-st-p{min-width:64px;color:var(--muted)}
+table.iv-st tr.iv-st-x>*{color:var(--muted);font-weight:600}
+table.iv-st .iv-st-p{position:relative}
+.iv-st-hl{position:absolute;left:2px;right:2px;top:2px;bottom:2px;border-radius:10px;box-shadow:0 0 0 3px var(--brand) inset;background:rgba(45,212,191,.18)}
+.iv-st-pv{position:relative}
+.iv-sp{color:var(--ok);font-weight:700}
+.iv-sm{color:var(--bad);font-weight:700}
+.iv-sx{color:var(--bad);font-weight:700}
+.iv-plot .iv-cv.iv-dash{stroke-width:3.5;stroke-dasharray:14 10}

@@ -1,0 +1,11 @@
+/* recursive_seq widgets (w_recursive_seq.py), every class prefixed rs- */
+table.rs-tab{border-collapse:separate;border-spacing:0;background:var(--card2);border:1px solid var(--line);border-radius:14px}
+table.rs-tab th,table.rs-tab td{padding:8px 22px;text-align:center;min-width:90px}
+table.rs-tab th{color:var(--muted);font-weight:600;border-bottom:1px solid var(--line)}
+.iv-plot .rs-cob{fill:none !important;stroke-width:3.5;stroke-linejoin:round}
+.rs-proof{display:flex;flex-direction:column;gap:12px;width:100%;direction:rtl}
+.rs-row{display:flex;align-items:center;gap:16px;line-height:1.35}
+.rs-tag{flex:none;width:92px;font-size:.8em;font-weight:700;color:var(--brand);text-align:center;
+  background:rgba(45,212,191,.10);border-radius:10px;padding:2px 0}
+.rs-tag.rs-none{background:none}
+.rs-body{flex:1;direction:rtl;text-align:right}

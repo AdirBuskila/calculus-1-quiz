@@ -11,7 +11,7 @@ Math (sympy, so every number on screen is computed):
 
 Graph(pfx, xr, yr, w, h, ...)     an SVG plane for y = f(x). The two axes may have different scales (a function graph
                                   rarely fits a square). Methods (every element hidden unless hidden=False):
-    fn(id, f, a, b)                    the graph of f on [a, b]: undefined points and jumps break the curve, values
+    fn(id, f, a, b, dash=False)        the graph of f on [a, b] (dash: a dashed line, e.g. a slant asymptote): undefined points and jumps break the curve, values
                                        outside yr are clipped (so a vertical asymptote does not draw a wall)
     vline(id, x, label)                a dashed vertical line (asymptote / excluded x)
     hline(id, y, label)                a dashed horizontal line
@@ -29,6 +29,7 @@ NumLine(pfx, lo, hi, ticks, w)    a number line for a domain: shaded intervals, 
 
 HTML helpers: eqs(pfx, lines) a column of formulas revealed one by one ({pfx}-0, {pfx}-1, …), stem(qid, html),
 chip(id, html, kind).
+SignTable(pfx, points, rows).html() a sign table; signs(expr, pts) computes one row (sympy-checked).
 """
 import html as _html
 import math
@@ -101,7 +102,7 @@ class Graph:
         return self.pad + (self.yr[1] - y) * self.ky
 
     # -- elements
-    def fn(self, id_, f, a, b, n=600, kind="a", hidden=True, width=None):
+    def fn(self, id_, f, a, b, n=600, kind="a", hidden=True, width=None, dash=False):
         """f: a sympy expression in X, or a python float function returning None where undefined"""
         g = num(f) if isinstance(f, sp.Basic) else f
         y0, y1 = self.yr
@@ -135,7 +136,8 @@ class Graph:
             segs.append(cur)
         d = " ".join("M" + " L".join(f"{_f(self.X(x))},{_f(self.Y(y))}" for x, y in s) for s in segs if len(s) > 1)
         st = f' style="stroke-width:{width}"' if width else ""
-        self.layers["curve"].append(f'<path id="{id_}" class="iv-cv k-{kind}{_h(hidden)}" d="{d}"{st}/>')
+        dc = " iv-dash" if dash else ""
+        self.layers["curve"].append(f'<path id="{id_}" class="iv-cv{dc} k-{kind}{_h(hidden)}" d="{d}"{st}/>')
         return id_
 
     def vline(self, id_, x, label=None, kind="bad", hidden=True, ly=None):
@@ -286,3 +288,71 @@ def stem(qid, html_):
 
 def chip(id_, html_, kind="ok", hidden=True):
     return f'<div id="{id_}" class="iv-chip {kind}{" h" if hidden else ""}">{html_}</div>'
+
+
+# ---------------------------------------------------------------- sign table (added for I02..I09)
+def _mid(a, b):
+    if a == -sp.oo and b == sp.oo:
+        return sp.Integer(0)
+    if a == -sp.oo:
+        return b - 1
+    if b == sp.oo:
+        return a + 1
+    return (a + b) / 2
+
+
+def signs(expr, pts):
+    """one sign-table row for expr: [sign on (-oo,p0), mark at p0, sign on (p0,p1), ..., sign on (pn,oo)].
+    Every interval is checked with sympy to hold no zero and no pole of expr (so the sign at the test point is the sign
+    on the whole interval). Marks: "0" (expr = 0), "x" (undefined there), "" (defined, nonzero)."""
+    pts = sorted(pts, key=float)
+    edges = [-sp.oo] + list(pts) + [sp.oo]
+    num_, den_ = sp.fraction(sp.together(expr))
+    out = []
+    for i in range(len(edges) - 1):
+        a, b = edges[i], edges[i + 1]
+        I = sp.Interval.open(a, b)
+        for part in (num_, den_):
+            assert sp.solveset(sp.Eq(part, 0), X, I) == sp.EmptySet, ("zero/pole inside", expr, a, b)
+        v = sp.N(expr.subs(X, _mid(a, b)))
+        assert v != 0
+        out.append("+" if v > 0 else "-")
+        if i < len(pts):
+            p = pts[i]
+            if sp.simplify(den_.subs(X, p)) == 0:
+                out.append("x")
+            else:
+                out.append("0" if sp.simplify(num_.subs(X, p)) == 0 else "")
+    return out
+
+
+_CELL = {"+": '<span class="iv-sp">+</span>', "-": '<span class="iv-sm">−</span>', "0": "0",
+         "x": '<span class="iv-sx">‖</span>', "up": '<span class="iv-sp">↗</span>', "down": '<span class="iv-sm">↘</span>',
+         "cup": '<span class="iv-sp">∪</span>', "cap": '<span class="iv-sm">∩</span>', "": ""}
+
+
+class SignTable:
+    """A sign table (LTR, x grows to the right). points: header labels ($TeX$ ok) of the critical points, in order.
+    rows: [(label_html, cells)] where cells has 2n+1 entries (interval, point, interval, ...): "+", "-", "0", "x"
+    (undefined, drawn ‖), "up"/"down" (arrows), "cup"/"cap", "" or any html. Row i has id {pfx}-r{i} (hidden unless
+    hidden=False). Point column j can be highlighted: {pfx}-hl{j} (a ring behind the header label)."""
+
+    def __init__(self, pfx, points, rows, size=34, hidden=True):
+        self.pfx, self.points, self.rows, self.size, self.hidden = pfx, points, rows, size, hidden
+
+    def html(self):
+        n = len(self.points)
+        h = ['<tr class="iv-st-x"><th class="iv-st-l">$x$</th>']
+        for j, p in enumerate(self.points):
+            h.append('<td class="iv-st-i"></td>')
+            h.append(f'<th class="iv-st-p"><span id="{self.pfx}-hl{j}" class="iv-st-hl h"></span><span class="iv-st-pv">{p}</span></th>')
+        h.append('<td class="iv-st-i"></td></tr>')
+        for i, (lab, cells) in enumerate(self.rows):
+            assert len(cells) == 2 * n + 1, (lab, cells)
+            cls = "iv-st-r" + (" h" if self.hidden else "")
+            h.append(f'<tr id="{self.pfx}-r{i}" class="{cls}"><th class="iv-st-l">{lab}</th>')
+            for k, c in enumerate(cells):
+                tag = "iv-st-i" if k % 2 == 0 else "iv-st-p"
+                h.append(f'<td class="{tag}">{_CELL.get(c, c)}</td>')
+            h.append("</tr>")
+        return (f'<table class="iv-st" id="{self.pfx}" style="font-size:{self.size}px">' + "".join(h) + "</table>")
