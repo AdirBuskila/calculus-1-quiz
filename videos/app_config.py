@@ -13,12 +13,15 @@ SIM_PATHS = ["tools/verify/needhelp"]
 # same order, names and icons as course.config.json "needHelp" (the order course-ui.js shows). The guided levels are
 # C01.. in every course, so a video id is the course letter + the level number: N03 = integration/C03.
 COURSES = [
+    ("ana_seq", "מבוא לאנליזה: סדרות וגבולות", "🔢"),
+    ("ana_flim", "מבוא לאנליזה: פונקציות וגבולות", "🎯"),
+    ("ana_cont", "מבוא לאנליזה: רציפות", "✏️"),
     ("investigation", "חקירת פונקציה", "📈"),
     ("recursive_seq", "סדרות רקורסיביות והתכנסות", "🔁"),
     ("integration", "בחירת שיטת אינטגרציה", "∫"),
     ("mvt_ineq", "אי-שוויונות עם משפט לגרנז׳", "⚖️"),
 ]
-LETTER = {"I": "investigation", "R": "recursive_seq", "N": "integration", "M": "mvt_ineq"}
+LETTER = {"S": "ana_seq", "L": "ana_flim", "C": "ana_cont", "I": "investigation", "R": "recursive_seq", "N": "integration", "M": "mvt_ineq"}
 
 BONUS_GOAL = {}
 
