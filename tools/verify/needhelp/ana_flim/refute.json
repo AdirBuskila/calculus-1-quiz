@@ -1,0 +1,11 @@
+{
+ "course": "ana_flim",
+ "verdict": "agree",
+ "disagreements": 0,
+ "method": "blind: three fresh refuter subagents solved the stripped dump (tools/course_dump.js, no keys) with sympy/mpmath scripts, then tools/course_dump.js --compare",
+ "checked": "all 31 own questions (mcq option ids and numeric answers); bankId items are official bank questions and were not re-refuted",
+ "fixed": [],
+ "notes": [
+  "sympy assertions for every option/answer live in check.py next to this file"
+ ]
+}

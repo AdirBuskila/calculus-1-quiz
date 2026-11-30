@@ -1,4 +1,2867 @@
 window.COURSES = {
+ "ana_cont": {
+  "levels": [
+   {
+    "id": "C01",
+    "order": 1,
+    "icon": "✏️",
+    "title": "מבוא לאנליזה: רציפות בנקודה",
+    "goal": "לבדוק את שלושת תנאי הרציפות ולמצוא ערך שהופך פונקציה לרציפה.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> <b>רציפה</b> בנקודה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span> אם מתקיימים שלושה תנאים:</p>\n<ul>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(a)</annotation></semantics></math></span> מוגדר;</li>\n<li>הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi>a</mi></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a}f(x)</annotation></semantics></math></span> קיים;</li>\n<li>הגבול שווה לערך: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi>a</mi></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a}f(x)=f(a)</annotation></semantics></math></span>.</li>\n</ul>\n<p>בשפת ε-δ: לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon&gt;0</annotation></semantics></math></span> יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\delta&gt;0</annotation></semantics></math></span> כך ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>δ</mi><mo>⇒</mo><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">|x-a|&lt;\\delta\\Rightarrow|f(x)-f(a)|&lt;\\varepsilon</annotation></semantics></math></span>.</p>\n<div class=\"lesson-rule\">🔑 סכום, מכפלה, מנה (במקום שהמכנה לא מתאפס) והרכבה של פונקציות רציפות הן רציפות. לכן פונקציות אלמנטריות רציפות בכל תחום ההגדרה שלהן.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{x^2-9}{x-3}</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne3</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">f(3)=k</annotation></semantics></math></span>.<br>\n<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>3</mn></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>3</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to3}f(x)=\\lim_{x\\to3}(x+3)=6</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span> רק כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">k=6</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ לא מספיק ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(a)</annotation></semantics></math></span> מוגדר וגם לא מספיק שהגבול קיים. צריך שהם יהיו שווים.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C01-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "$f(x)=\\frac{x^2-4}{x+2}$ עבור $x\\ne-2$, ו-$f(-2)=k$. עבור איזה $k$ הפונקציה רציפה ב-$-2$ ?",
+       "answer": -4,
+       "tol": 0,
+       "explain": "עבור $x\\ne-2$ מצמצמים: $f(x)=x-2$, והגבול ב-$-2$ הוא $-4$. לכן $k=-4$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{x^2-4}{x+2}</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne-2</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">f(-2)=k</annotation></semantics></math></span>. עבור איזה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> הפונקציה רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">-2</annotation></semantics></math></span> ?",
+       "explainHtml": "עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne-2</annotation></semantics></math></span> מצמצמים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>x</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x-2</annotation></semantics></math></span>, והגבול ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">-2</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">-4</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mo>−</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">k=-4</annotation></semantics></math></span>."
+      },
+      "recap": "k = הגבול בנקודה",
+      "recapHtml": "k = הגבול בנקודה"
+     },
+     {
+      "id": "C01-Q2",
+      "question": "$f(x)=\\frac{\\sin x}{x}$ עבור $x\\ne0$, ו-$f(0)=1$. האם $f$ רציפה ב-$0$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "לא, כי ב-$0$ הנוסחה שונה",
+        "type": "text",
+        "html": "לא, כי ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> הנוסחה שונה"
+       },
+       {
+        "id": "b",
+        "value": "לא, כי $\\frac{\\sin x}{x}$ לא מוגדרת ב-$0$",
+        "type": "text",
+        "html": "לא, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin x}{x}</annotation></semantics></math></span> לא מוגדרת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "כן, כי $\\lim_{x\\to0}\\frac{\\sin x}{x}=1=f(0)$",
+        "type": "text",
+        "html": "כן, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>=</mo><mn>1</mn><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{\\sin x}{x}=1=f(0)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "לא, כי הגבול ב-$0$ הוא $0$",
+        "type": "text",
+        "html": "לא, כי הגבול ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "הגבול הוא $1$ והערך $f(0)=1$, ולכן **רציפה**. נוסחה שונה בנקודה לא פוסלת רציפות: בודקים רק את שלושת התנאים.",
+      "recap": "רציפות = גבול שווה לערך",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{\\sin x}{x}</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne0</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=1</annotation></semantics></math></span>. האם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> ?",
+      "explanationHtml": "הגבול הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> והערך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=1</annotation></semantics></math></span>, ולכן <strong>רציפה</strong>. נוסחה שונה בנקודה לא פוסלת רציפות: בודקים רק את שלושת התנאים.",
+      "recapHtml": "רציפות = גבול שווה לערך"
+     },
+     {
+      "id": "C01-Q3",
+      "question": "$f(x)=x+1$ עבור $x<1$, ‏$f(1)=3$, ו-$f(x)=x^2+1$ עבור $x>1$. מה נכון ב-$x=1$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "הגבול קיים ושונה מ-$f(1)$, ולכן $f$ לא רציפה",
+        "type": "text",
+        "html": "הגבול קיים ושונה מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(1)</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> לא רציפה"
+       },
+       {
+        "id": "b",
+        "value": "$f$ רציפה",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> רציפה"
+       },
+       {
+        "id": "c",
+        "value": "הגבולות החד-צדדיים שונים",
+        "type": "text",
+        "html": "הגבולות החד-צדדיים שונים"
+       },
+       {
+        "id": "d",
+        "value": "$f(1)$ לא מוגדר",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(1)</annotation></semantics></math></span> לא מוגדר"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "משמאל $1+1=2$, מימין $1^2+1=2$: **הגבול $2$ קיים**, אבל $f(1)=3\\ne2$. לכן $f$ לא רציפה ב-$1$ (ואם נשנה את $f(1)$ ל-$2$ היא תהיה רציפה).",
+      "recap": "גבול קיים אבל שונה מהערך",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x+1</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;1</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=3</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2+1</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x&gt;1</annotation></semantics></math></span>. מה נכון ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x=1</annotation></semantics></math></span> ?",
+      "explanationHtml": "משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">1+1=2</annotation></semantics></math></span>, מימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">1^2+1=2</annotation></semantics></math></span>: <strong>הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> קיים</strong>, אבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn><mo mathvariant=\"normal\">≠</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=3\\ne2</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> לא רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> (ואם נשנה את <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(1)</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> היא תהיה רציפה).",
+      "recapHtml": "גבול קיים אבל שונה מהערך"
+     },
+     {
+      "id": "C01-Q4",
+      "step": {
+       "type": "numeric",
+       "prompt": "$f(x)=ax+1$ עבור $x\\le2$ ו-$f(x)=x^2-1$ עבור $x>2$. עבור איזה $a$ הפונקציה רציפה ב-$2$ ?",
+       "answer": 1,
+       "tol": 0,
+       "explain": "משמאל (וגם הערך): $2a+1$. מימין: $2^2-1=3$. משווים: $2a+1=3$, ולכן $a=1$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=ax+1</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x\\le2</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2-1</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x&gt;2</annotation></semantics></math></span>. עבור איזה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span> הפונקציה רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> ?",
+       "explainHtml": "משמאל (וגם הערך): <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">2a+1</annotation></semantics></math></span>. מימין: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">2^2-1=3</annotation></semantics></math></span>. משווים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">2a+1=3</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a=1</annotation></semantics></math></span>."
+      },
+      "recap": "בתפר: משווים את שני הצדדים",
+      "recapHtml": "בתפר: משווים את שני הצדדים"
+     },
+     {
+      "id": "C01-Q5",
+      "question": "איזו פונקציה רציפה בכל $\\mathbb{R}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\frac1x$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$\\tan x$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\tan x</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\ln|x|$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">\\ln|x|</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$\\frac{1}{x^2+1}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{x^2+1}</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "המכנה $x^2+1\\ge1$ אף פעם לא מתאפס, ולכן **$\\frac{1}{x^2+1}$** רציפה בכל מקום. ‏$\\frac1x$ ו-$\\ln|x|$ לא מוגדרות ב-$0$. ‏$\\tan x$ לא מוגדרת ב-$\\frac\\pi2+k\\pi$.",
+      "recap": "אלמנטרית רציפה בכל תחום ההגדרה שלה",
+      "questionHtml": "איזו פונקציה רציפה בכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">\\mathbb{R}</annotation></semantics></math></span> ?",
+      "explanationHtml": "המכנה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>≥</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x^2+1\\ge1</annotation></semantics></math></span> אף פעם לא מתאפס, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{x^2+1}</annotation></semantics></math></span></strong> רציפה בכל מקום. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">\\ln|x|</annotation></semantics></math></span> לא מוגדרות ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\tan x</annotation></semantics></math></span> לא מוגדרת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>+</mo><mi>k</mi><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">\\frac\\pi2+k\\pi</annotation></semantics></math></span>.",
+      "recapHtml": "אלמנטרית רציפה בכל תחום ההגדרה שלה"
+     }
+    ]
+   },
+   {
+    "id": "C02",
+    "order": 2,
+    "icon": "🔧",
+    "title": "מבוא לאנליזה: רציפות עם פרמטרים בנקודות תפר",
+    "goal": "למצוא פרמטרים שהופכים פונקציה מפוצלת לרציפה, בעזרת גבולות חד-צדדיים.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>בפונקציה מפוצלת, בכל <b>נקודת תפר</b> מחשבים:</p>\n<ul>\n<li>את הגבול משמאל (בנוסחה של הצד השמאלי);</li>\n<li>את הגבול מימין (בנוסחה של הצד הימני);</li>\n<li>את הערך בנקודה (לפי הנוסחה שכוללת אותה, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>≤</mo></mrow><annotation encoding=\"application/x-tex\">\\le</annotation></semantics></math></span> או <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>≥</mo></mrow><annotation encoding=\"application/x-tex\">\\ge</annotation></semantics></math></span>).</li>\n</ul>\n<p>רציפות: שלושתם שווים. כך מקבלים משוואות עבור הפרמטרים.</p>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>a</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{\\sin(ax)}{x}</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=2x+5</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\ge0</annotation></semantics></math></span>.<br>\nמשמאל: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>a</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mi>x</mi></mfrac><mo>=</mo><mi>a</mi><mo>⋅</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>a</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>a</mi><mi>x</mi></mrow></mfrac><mo>→</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin(ax)}{x}=a\\cdot\\frac{\\sin(ax)}{ax}\\to a</annotation></semantics></math></span>. מימין ובנקודה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">a=5</annotation></semantics></math></span>.</div>\n<div class=\"lesson-rule\">🔑 בתוך כל חלק הפונקציה בדרך כלל אלמנטרית ולכן רציפה. כל העבודה היא בנקודות התפר.</div>\n<div class=\"lesson-trap\">⚠️ לגבולות בתפר צריך את כל הכלים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>u</mi></mrow><mi>u</mi></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin u}{u}\\to1</annotation></semantics></math></span>, צמוד, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{-\\frac1x}</annotation></semantics></math></span> שמתנהג שונה משני הצדדים.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C02-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "$f(x)=\\frac{\\sin(3x)}{2x}$ עבור $x<0$ ו-$f(x)=x+c$ עבור $x\\ge0$. עבור איזה $c$ הפונקציה רציפה ב-$0$ ?",
+       "answer": 1.5,
+       "tol": 0,
+       "explain": "משמאל: $\\frac{\\sin3x}{2x}=\\frac32\\cdot\\frac{\\sin3x}{3x}\\to1.5$. מימין ובנקודה: $c$. לכן $c=1.5$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{\\sin(3x)}{2x}</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">f(x)=x+c</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\ge0</annotation></semantics></math></span>. עבור איזה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span> הפונקציה רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> ?",
+       "explainHtml": "משמאל: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>3</mn><mi>x</mi></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo>⋅</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>3</mn><mi>x</mi></mrow><mrow><mn>3</mn><mi>x</mi></mrow></mfrac><mo>→</mo><mn>1.5</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin3x}{2x}=\\frac32\\cdot\\frac{\\sin3x}{3x}\\to1.5</annotation></semantics></math></span>. מימין ובנקודה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding=\"application/x-tex\">c=1.5</annotation></semantics></math></span>."
+      },
+      "recap": "sin(kx)/(mx) → k/m",
+      "recapHtml": "sin(kx)/(mx) → k/m"
+     },
+     {
+      "bankId": "17A-A-Q4a",
+      "recap": "צמוד ופירוק x²−a² ← 1/(4a√a), שווה ל-√a ← a=0.5",
+      "recapHtml": "צמוד ופירוק x²−a² ← 1/(4a√a), שווה ל-√a ← a=0.5"
+     },
+     {
+      "bankId": "20A-A-Q4a",
+      "recap": "משמאל הצבה ← 1; מימין מפרקים ל-(√(1+ax)−1)/x ועוד (1−cos x)/x ← a/2",
+      "recapHtml": "משמאל הצבה ← 1; מימין מפרקים ל-(√(1+ax)−1)/x ועוד (1−cos x)/x ← a/2"
+     },
+     {
+      "bankId": "24A-B-Q5b",
+      "recap": "שתי נקודות תפר: ב-0 arctan(2x)/x → 2 = b; ב-2 צמוד ← 2a+b=1",
+      "recapHtml": "שתי נקודות תפר: ב-0 arctan(2x)/x → 2 = b; ב-2 צמוד ← 2a+b=1"
+     },
+     {
+      "bankId": "24B-A-Q3a",
+      "recap": "משמאל b/3, מימין x ln x → 0, בנקודה 2a−7: שלושתם שווים",
+      "recapHtml": "משמאל b/3, מימין x ln x → 0, בנקודה 2a−7: שלושתם שווים"
+     }
+    ]
+   },
+   {
+    "id": "C03",
+    "order": 3,
+    "icon": "🧱",
+    "title": "מבוא לאנליזה: סוגי אי-רציפות",
+    "goal": "למיין נקודת אי-רציפות: סליקה, קפיצה (סוג ראשון) או סוג שני.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> לא רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>, ממיינים לפי הגבולות החד-צדדיים:</p>\n<table>\n<tr><th>סוג</th><th>מה קורה</th><th>דוגמה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></th></tr>\n<tr><td>סליקה</td><td>הגבול קיים (סופי), אבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(a)</annotation></semantics></math></span> שונה ממנו או לא מוגדר</td><td><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin x}{x}</annotation></semantics></math></span></td></tr>\n<tr><td>מסוג ראשון (קפיצה)</td><td>שני הגבולות החד-צדדיים סופיים ושונים</td><td><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{|x|}{x}</annotation></semantics></math></span></td></tr>\n<tr><td>מסוג שני</td><td>לפחות גבול חד-צדדי אחד אינסופי או לא קיים</td><td><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sin\\frac1x</annotation></semantics></math></span></td></tr>\n</table>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mfrac><mn>1</mn><mi>x</mi></mfrac></msup></mrow><annotation encoding=\"application/x-tex\">e^{\\frac1x}</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>. משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, אבל מימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>. מספיק צד אחד אינסופי: <b>מסוג שני</b>.</div>\n<div class=\"lesson-trap\">⚠️ סליקה נקראת כך כי אפשר \"לתקן\" אותה: מגדירים מחדש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(a)</annotation></semantics></math></span> להיות הגבול. בקפיצה אין ערך אחד שיתקן.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C03-Q1",
+      "question": "מה סוג הנקודה $x=0$ עבור $f(x)=\\frac{\\tan x}{x}$ (לא מוגדרת ב-$0$) ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "מסוג ראשון (קפיצה)",
+        "type": "text",
+        "html": "מסוג ראשון (קפיצה)"
+       },
+       {
+        "id": "b",
+        "value": "סליקה",
+        "type": "text",
+        "html": "סליקה"
+       },
+       {
+        "id": "c",
+        "value": "מסוג שני",
+        "type": "text",
+        "html": "מסוג שני"
+       },
+       {
+        "id": "d",
+        "value": "אין אי-רציפות",
+        "type": "text",
+        "html": "אין אי-רציפות"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "$\\frac{\\tan x}{x}\\to1$ משני הצדדים, אבל $f(0)$ לא מוגדר: **סליקה**. מגדירים $f(0)=1$ ומקבלים פונקציה רציפה.",
+      "recap": "גבול קיים, ערך חסר ← סליקה",
+      "questionHtml": "מה סוג הנקודה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{\\tan x}{x}</annotation></semantics></math></span> (לא מוגדרת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>) ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\tan x}{x}\\to1</annotation></semantics></math></span> משני הצדדים, אבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(0)</annotation></semantics></math></span> לא מוגדר: <strong>סליקה</strong>. מגדירים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=1</annotation></semantics></math></span> ומקבלים פונקציה רציפה.",
+      "recapHtml": "גבול קיים, ערך חסר ← סליקה"
+     },
+     {
+      "id": "C03-Q2",
+      "question": "מה סוג הנקודה $x=0$ עבור $f(x)=\\arctan\\frac1x$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "סליקה",
+        "type": "text",
+        "html": "סליקה"
+       },
+       {
+        "id": "b",
+        "value": "מסוג שני",
+        "type": "text",
+        "html": "מסוג שני"
+       },
+       {
+        "id": "c",
+        "value": "מסוג ראשון (קפיצה)",
+        "type": "text",
+        "html": "מסוג ראשון (קפיצה)"
+       },
+       {
+        "id": "d",
+        "value": "אין אי-רציפות",
+        "type": "text",
+        "html": "אין אי-רציפות"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "מימין $\\frac1x\\to+\\infty$ ו-$\\arctan\\to\\frac\\pi2$. משמאל $\\to-\\frac\\pi2$. שני גבולות סופיים ושונים: **קפיצה (סוג ראשון)**.",
+      "recap": "סופיים ושונים ← קפיצה",
+      "questionHtml": "מה סוג הנקודה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>arctan</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\arctan\\frac1x</annotation></semantics></math></span> ?",
+      "explanationHtml": "מימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>→</mo><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\frac1x\\to+\\infty</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>arctan</mi><mo>⁡</mo><mo>→</mo><mfrac><mi>π</mi><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\arctan\\to\\frac\\pi2</annotation></semantics></math></span>. משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>→</mo><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\to-\\frac\\pi2</annotation></semantics></math></span>. שני גבולות סופיים ושונים: <strong>קפיצה (סוג ראשון)</strong>.",
+      "recapHtml": "סופיים ושונים ← קפיצה"
+     },
+     {
+      "id": "C03-Q3",
+      "question": "מה סוג הנקודה $x=0$ עבור $f(x)=e^{\\frac1x}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "מסוג שני",
+        "type": "text",
+        "html": "מסוג שני"
+       },
+       {
+        "id": "b",
+        "value": "סליקה",
+        "type": "text",
+        "html": "סליקה"
+       },
+       {
+        "id": "c",
+        "value": "מסוג ראשון (קפיצה)",
+        "type": "text",
+        "html": "מסוג ראשון (קפיצה)"
+       },
+       {
+        "id": "d",
+        "value": "אין אי-רציפות",
+        "type": "text",
+        "html": "אין אי-רציפות"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "משמאל $0$, ומימין $+\\infty$. גבול חד-צדדי אינסופי אחד מספיק: **סוג שני**.",
+      "recap": "צד אחד אינסופי ← סוג שני",
+      "questionHtml": "מה סוג הנקודה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>e</mi><mfrac><mn>1</mn><mi>x</mi></mfrac></msup></mrow><annotation encoding=\"application/x-tex\">f(x)=e^{\\frac1x}</annotation></semantics></math></span> ?",
+      "explanationHtml": "משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, ומימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>. גבול חד-צדדי אינסופי אחד מספיק: <strong>סוג שני</strong>.",
+      "recapHtml": "צד אחד אינסופי ← סוג שני"
+     },
+     {
+      "id": "C03-Q4",
+      "question": "מה סוג הנקודה $x=0$ עבור $f(x)=\\sin\\frac1x$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "סליקה",
+        "type": "text",
+        "html": "סליקה"
+       },
+       {
+        "id": "b",
+        "value": "מסוג ראשון (קפיצה)",
+        "type": "text",
+        "html": "מסוג ראשון (קפיצה)"
+       },
+       {
+        "id": "c",
+        "value": "אין אי-רציפות",
+        "type": "text",
+        "html": "אין אי-רציפות"
+       },
+       {
+        "id": "d",
+        "value": "מסוג שני",
+        "type": "text",
+        "html": "מסוג שני"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "גם הגבולות החד-צדדיים לא קיימים: הפונקציה מתנודדת בין $-1$ ל-$1$ (סדרות $\\frac{1}{n\\pi}$ ו-$\\frac{1}{\\frac\\pi2+2\\pi n}$). לכן **סוג שני**, אף שהיא חסומה.",
+      "recap": "גבול חד-צדדי לא קיים ← סוג שני",
+      "questionHtml": "מה סוג הנקודה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\sin\\frac1x</annotation></semantics></math></span> ?",
+      "explanationHtml": "גם הגבולות החד-צדדיים לא קיימים: הפונקציה מתנודדת בין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> (סדרות <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mrow><mi>n</mi><mi>π</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{n\\pi}</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mrow><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>+</mo><mn>2</mn><mi>π</mi><mi>n</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{\\frac\\pi2+2\\pi n}</annotation></semantics></math></span>). לכן <strong>סוג שני</strong>, אף שהיא חסומה.",
+      "recapHtml": "גבול חד-צדדי לא קיים ← סוג שני"
+     },
+     {
+      "bankId": "24B-A-Q3b",
+      "recap": "סליקה: הגבולות שווים (b/3=0) ושונים מהערך 2a−7",
+      "recapHtml": "סליקה: הגבולות שווים (b/3=0) ושונים מהערך 2a−7"
+     },
+     {
+      "bankId": "24B-A-Q3c",
+      "recap": "קפיצה: הגבולות החד-צדדיים b/3 ו-0 שונים ← b≠0",
+      "recapHtml": "קפיצה: הגבולות החד-צדדיים b/3 ו-0 שונים ← b≠0"
+     }
+    ]
+   },
+   {
+    "id": "C04",
+    "order": 4,
+    "icon": "🔎",
+    "title": "מבוא לאנליזה: מציאת כל נקודות אי-הרציפות",
+    "goal": "למצוא את כל הנקודות החשודות בפונקציה ולמיין כל אחת מהן.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>כדי למצוא את <b>כל</b> נקודות אי-הרציפות:</p>\n<ul>\n<li>רושמים חשודות: אפסים של מכנים, נקודות תפר, נקודות שבהן ערך מוחלט מחליף סימן, קצוות של תחום ההגדרה.</li>\n<li>בכל חשודה מחשבים גבולות חד-צדדיים, ובודקים את הערך.</li>\n<li>ממיינים לפי הטבלה מהשלב הקודם.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><mrow><mi>x</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{x^2-1}{x^2-x}=\\frac{(x-1)(x+1)}{x(x-1)}</annotation></semantics></math></span>.<br>\nב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x=1</annotation></semantics></math></span>: מצמצמים, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mi>x</mi></mfrac><mo>→</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{x+1}{x}\\to2</annotation></semantics></math></span>: <b>סליקה</b>.<br>\nב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span>: ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mi>x</mi></mfrac><mo>→</mo><mo>±</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{x+1}{x}\\to\\pm\\infty</annotation></semantics></math></span>: <b>סוג שני</b>.</div>\n<div class=\"lesson-rule\">🔑 <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>c</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|x-c|</annotation></semantics></math></span> מעל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>−</mo><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">x-c</annotation></semantics></math></span>: מימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ומשמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>. זה מקור קבוע לקפיצות.</div>\n<div class=\"lesson-trap\">⚠️ גורם שמצטמצם נותן נקודה סליקה, אבל הנקודה עדיין לא בתחום ההגדרה. אל תשכחו לציין אותה.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C04-Q1",
+      "question": "מהן נקודות אי-הרציפות של $f(x)=\\frac{x^2-4}{x^2-2x}$ ומה סוגן?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$x=2$ סוג שני, $x=0$ סליקה",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x=2</annotation></semantics></math></span> סוג שני, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> סליקה"
+       },
+       {
+        "id": "b",
+        "value": "$x=2$ סליקה, $x=0$ סוג שני",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x=2</annotation></semantics></math></span> סליקה, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> סוג שני"
+       },
+       {
+        "id": "c",
+        "value": "שתיהן מסוג שני",
+        "type": "text",
+        "html": "שתיהן מסוג שני"
+       },
+       {
+        "id": "d",
+        "value": "רק $x=0$",
+        "type": "text",
+        "html": "רק <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "$f(x)=\\frac{(x-2)(x+2)}{x(x-2)}$. ב-$2$ הגורם מצטמצם ו-$\\frac{x+2}{x}\\to2$: **סליקה**. ב-$0$ המונה $\\to2$ והמכנה $\\to0$: גבולות אינסופיים, **סוג שני**. גם $x=2$ היא נקודת אי-רציפות, כי $f(2)$ לא מוגדר.",
+      "recap": "גורם מצטמצם ← סליקה; מכנה 0 ומונה לא ← סוג שני",
+      "questionHtml": "מהן נקודות אי-הרציפות של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{x^2-4}{x^2-2x}</annotation></semantics></math></span> ומה סוגן?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><mrow><mi>x</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{(x-2)(x+2)}{x(x-2)}</annotation></semantics></math></span>. ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> הגורם מצטמצם ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mi>x</mi></mfrac><mo>→</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{x+2}{x}\\to2</annotation></semantics></math></span>: <strong>סליקה</strong>. ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> המונה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>→</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\to2</annotation></semantics></math></span> והמכנה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\to0</annotation></semantics></math></span>: גבולות אינסופיים, <strong>סוג שני</strong>. גם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x=2</annotation></semantics></math></span> היא נקודת אי-רציפות, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(2)</annotation></semantics></math></span> לא מוגדר.",
+      "recapHtml": "גורם מצטמצם ← סליקה; מכנה 0 ומונה לא ← סוג שני"
+     },
+     {
+      "id": "C04-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "$f(x)=\\frac{|x-1|}{x-1}$ קופצת ב-$x=1$. מהו גודל הקפיצה $\\lim_{x\\to1^+}f(x)-\\lim_{x\\to1^-}f(x)$ ?",
+       "answer": 2,
+       "tol": 0,
+       "explain": "מימין $|x-1|=x-1$ והשבר $1$. משמאל $|x-1|=-(x-1)$ והשבר $-1$. ההפרש: $1-(-1)=2$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{|x-1|}{x-1}</annotation></semantics></math></span> קופצת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x=1</annotation></semantics></math></span>. מהו גודל הקפיצה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mn>1</mn><mo>+</mo></msup></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mn>1</mn><mo>−</mo></msup></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to1^+}f(x)-\\lim_{x\\to1^-}f(x)</annotation></semantics></math></span> ?",
+       "explainHtml": "מימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">|x-1|=x-1</annotation></semantics></math></span> והשבר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>. משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mo>−</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">|x-1|=-(x-1)</annotation></semantics></math></span> והשבר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>. ההפרש: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>−</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">1-(-1)=2</annotation></semantics></math></span>."
+      },
+      "recap": "ערך מוחלט חלקי אותו ביטוי: ±1",
+      "recapHtml": "ערך מוחלט חלקי אותו ביטוי: ±1"
+     },
+     {
+      "bankId": "21A-B-Q2b",
+      "recap": "חשודות: 0, 1, 3. ב-3 ערך מוחלט ← קפיצה; ב-1 מכנה 0 ← סוג שני; ב-0 arcsin(x/5)~x/5 ← סליקה",
+      "recapHtml": "חשודות: 0, 1, 3. ב-3 ערך מוחלט ← קפיצה; ב-1 מכנה 0 ← סוג שני; ב-0 arcsin(x/5)~x/5 ← סליקה"
+     },
+     {
+      "bankId": "22A-B-Q4a",
+      "recap": "ב-0 המכנה מתאפס ← ±∞ סוג שני; ב-1 המעריך ±∞ ← גבולות −1 ו-0, קפיצה",
+      "recapHtml": "ב-0 המכנה מתאפס ← ±∞ סוג שני; ב-1 המעריך ±∞ ← גבולות −1 ו-0, קפיצה"
+     },
+     {
+      "bankId": "24B-A-Q3d",
+      "recap": "הגבולות החד-צדדיים קיימים לכל a,b, ולכן אין ערכים שנותנים סוג שני",
+      "recapHtml": "הגבולות החד-צדדיים קיימים לכל a,b, ולכן אין ערכים שנותנים סוג שני"
+     }
+    ]
+   },
+   {
+    "id": "C05",
+    "order": 5,
+    "icon": "🌉",
+    "title": "מבוא לאנליזה: משפט ערך הביניים",
+    "goal": "להוכיח קיום של שורש בעזרת משפט ערך הביניים, ולהבין מתי אי אפשר להשתמש בו.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<div class=\"lesson-rule\">🔑 <b>משפט ערך הביניים:</b> אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[a,b]</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo>⋅</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(a)\\cdot f(b)&lt;0</annotation></semantics></math></span>, אז יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>∈</mo><mo stretchy=\"false\">(</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">c\\in(a,b)</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(c)=0</annotation></semantics></math></span>. באופן כללי, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> מקבלת כל ערך שבין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(a)</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(b)</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה: למשוואה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x^3+x-1=0</annotation></semantics></math></span> יש פתרון ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,1)</annotation></semantics></math></span>.<br>\n<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x^3+x-1</annotation></semantics></math></span> פולינום, ולכן רציפה. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=-1&lt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=1&gt;0</annotation></semantics></math></span>. לפי המשפט יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>∈</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">c\\in(0,1)</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(c)=0</annotation></semantics></math></span>.</div>\n<h3>שיטת החצייה</h3>\n<p>מחשבים את <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> באמצע הקטע, ושומרים את החצי שבו יש החלפת סימן. כל צעד מקטין את הקטע פי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>.</p>\n<div class=\"lesson-trap\">⚠️ חייבים רציפות בכל הקטע הסגור: ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mn>0</mn><mo>&lt;</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(-1)&lt;0&lt;f(1)</annotation></semantics></math></span> ואין שורש. והמשפט נותן קיום בלבד, לא יחידות.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C05-Q1",
+      "question": "באיזה קטע משפט ערך הביניים מבטיח שורש של $x^3-3x+1$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$[1,1.2]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>1.2</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[1,1.2]</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$[-1,0]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>0</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[-1,0]</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$[0,1]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[0,1]</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$[2,3]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>2</mn><mo separator=\"true\">,</mo><mn>3</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[2,3]</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "$f(0)=1>0$ ו-$f(1)=-1<0$: החלפת סימן ב-**$[0,1]$**. בשאר: $f(1)=-1$ ו-$f(1.2)=-0.872$; ‏$f(-1)=3$ ו-$f(0)=1$; ‏$f(2)=3$ ו-$f(3)=19$, אין החלפת סימן.",
+      "recap": "מחפשים החלפת סימן בקצוות",
+      "questionHtml": "באיזה קטע משפט ערך הביניים מבטיח שורש של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x^3-3x+1</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=1&gt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=-1&lt;0</annotation></semantics></math></span>: החלפת סימן ב-<strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[0,1]</annotation></semantics></math></span></strong>. בשאר: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=-1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1.2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>0.872</mn></mrow><annotation encoding=\"application/x-tex\">f(1.2)=-0.872</annotation></semantics></math></span>; ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">f(-1)=3</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=1</annotation></semantics></math></span>; ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">f(2)=3</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>19</mn></mrow><annotation encoding=\"application/x-tex\">f(3)=19</annotation></semantics></math></span>, אין החלפת סימן.",
+      "recapHtml": "מחפשים החלפת סימן בקצוות"
+     },
+     {
+      "id": "C05-Q2",
+      "question": "ל-$f(x)=\\frac1x$ יש $f(-1)=-1<0$ ו-$f(1)=1>0$, אבל אין לה שורש. למה זה לא סותר את משפט ערך הביניים?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$f$ לא רציפה ב-$[-1,1]$ (היא לא מוגדרת ב-$0$)",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> לא רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[-1,1]</annotation></semantics></math></span> (היא לא מוגדרת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>)"
+       },
+       {
+        "id": "b",
+        "value": "המשפט עובד רק לפולינומים",
+        "type": "text",
+        "html": "המשפט עובד רק לפולינומים"
+       },
+       {
+        "id": "c",
+        "value": "הקטע לא מספיק ארוך",
+        "type": "text",
+        "html": "הקטע לא מספיק ארוך"
+       },
+       {
+        "id": "d",
+        "value": "יש לה שורש, ב-$x=0$",
+        "type": "text",
+        "html": "יש לה שורש, ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "המשפט דורש רציפות בכל הקטע הסגור. $\\frac1x$ **לא מוגדרת ב-$0$**, ולכן התנאי לא מתקיים והמסקנה לא מובטחת.",
+      "recap": "בלי רציפות, אין ערך ביניים",
+      "questionHtml": "ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac1x</annotation></semantics></math></span> יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(-1)=-1&lt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=1&gt;0</annotation></semantics></math></span>, אבל אין לה שורש. למה זה לא סותר את משפט ערך הביניים?",
+      "explanationHtml": "המשפט דורש רציפות בכל הקטע הסגור. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> <strong>לא מוגדרת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>, ולכן התנאי לא מתקיים והמסקנה לא מובטחת.",
+      "recapHtml": "בלי רציפות, אין ערך ביניים"
+     },
+     {
+      "id": "C05-Q3",
+      "step": {
+       "type": "numeric",
+       "prompt": "מחפשים שורש של $x^2-2$ בקטע $[1,2]$ בשיטת החצייה. אחרי שתי חציות נשאר קטע באורך $0.25$. מהי נקודת האמצע של הקטע שנשאר?",
+       "answer": 1.375,
+       "tol": 0,
+       "explain": "צעד 1: $f(1.5)=0.25>0$ ו-$f(1)<0$, ולכן $[1,1.5]$. צעד 2: $f(1.25)=-0.4375<0$, ולכן $[1.25,1.5]$. האמצע: $1.375$.",
+       "promptHtml": "מחפשים שורש של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x^2-2</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[1,2]</annotation></semantics></math></span> בשיטת החצייה. אחרי שתי חציות נשאר קטע באורך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0.25</mn></mrow><annotation encoding=\"application/x-tex\">0.25</annotation></semantics></math></span>. מהי נקודת האמצע של הקטע שנשאר?",
+       "explainHtml": "צעד 1: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1.5</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.25</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(1.5)=0.25&gt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(1)&lt;0</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>1.5</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[1,1.5]</annotation></semantics></math></span>. צעד 2: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1.25</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>0.4375</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(1.25)=-0.4375&lt;0</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1.25</mn><mo separator=\"true\">,</mo><mn>1.5</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[1.25,1.5]</annotation></semantics></math></span>. האמצע: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1.375</mn></mrow><annotation encoding=\"application/x-tex\">1.375</annotation></semantics></math></span>."
+      },
+      "recap": "חצייה: שומרים את החצי עם החלפת הסימן",
+      "recapHtml": "חצייה: שומרים את החצי עם החלפת הסימן"
+     },
+     {
+      "bankId": "21B-B-Q3a",
+      "recap": "f(0)=5>0 ו-f(1)<0, f רציפה ← שורש ב-(0,1) (הפתרון הרשמי תוקן)",
+      "recapHtml": "f(0)=5&gt;0 ו-f(1)&lt;0, f רציפה ← שורש ב-(0,1) (הפתרון הרשמי תוקן)"
+     },
+     {
+      "id": "C05-Q5",
+      "question": "למה לכל פולינום ממעלה אי-זוגית (למשל $x^3+x^2+5$) יש שורש ממשי?",
+      "options": [
+       {
+        "id": "a",
+        "value": "כי המקדם החופשי חיובי",
+        "type": "text",
+        "html": "כי המקדם החופשי חיובי"
+       },
+       {
+        "id": "b",
+        "value": "כי $f(0)=0$ לכל פולינום",
+        "type": "text",
+        "html": "כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=0</annotation></semantics></math></span> לכל פולינום"
+       },
+       {
+        "id": "c",
+        "value": "זה נכון רק כשכל המקדמים חיוביים",
+        "type": "text",
+        "html": "זה נכון רק כשכל המקדמים חיוביים"
+       },
+       {
+        "id": "d",
+        "value": "הגבולות ב-$-\\infty$ וב-$+\\infty$ בסימנים הפוכים, והפולינום רציף",
+        "type": "text",
+        "html": "הגבולות ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span> וב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span> בסימנים הפוכים, והפולינום רציף"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "כשהמעלה אי-זוגית, $f\\to-\\infty$ בצד אחד ו-$+\\infty$ בצד השני. לכן יש $a$ עם $f(a)<0$ ו-$b$ עם $f(b)>0$, ומשפט ערך הביניים נותן שורש ביניהם. כאן $f(0)=5\\ne0$, ובכל זאת יש שורש (שלילי).",
+      "recap": "מעלה אי-זוגית: סימנים הפוכים באינסוף",
+      "questionHtml": "למה לכל פולינום ממעלה אי-זוגית (למשל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">x^3+x^2+5</annotation></semantics></math></span>) יש שורש ממשי?",
+      "explanationHtml": "כשהמעלה אי-זוגית, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo>→</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">f\\to-\\infty</annotation></semantics></math></span> בצד אחד ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span> בצד השני. לכן יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(a)&lt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">b</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(b)&gt;0</annotation></semantics></math></span>, ומשפט ערך הביניים נותן שורש ביניהם. כאן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn><mo mathvariant=\"normal\">≠</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=5\\ne0</annotation></semantics></math></span>, ובכל זאת יש שורש (שלילי).",
+      "recapHtml": "מעלה אי-זוגית: סימנים הפוכים באינסוף"
+     }
+    ]
+   },
+   {
+    "id": "C06",
+    "order": 6,
+    "icon": "🏔️",
+    "title": "מבוא לאנליזה: פונקציה רציפה בקטע סגור",
+    "goal": "להשתמש במשפטי ויירשטראס ובערך הביניים לפונקציה רציפה בקטע סגור.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>לפונקציה רציפה בקטע <b>סגור וחסום</b> <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[a,b]</annotation></semantics></math></span> יש תכונות חזקות:</p>\n<ul>\n<li><b>ויירשטראס 1:</b> <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> חסומה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[a,b]</annotation></semantics></math></span>.</li>\n<li><b>ויירשטראס 2:</b> <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> מקבלת מקסימום ומינימום ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[a,b]</annotation></semantics></math></span>.</li>\n<li>יחד עם ערך הביניים: התמונה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[a,b]</annotation></semantics></math></span> היא קטע סגור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>m</mi><mo separator=\"true\">,</mo><mi>M</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[m,M]</annotation></semantics></math></span>.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[-1,2]</annotation></semantics></math></span>. המינימום <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> (ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span>, בתוך הקטע) והמקסימום <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4</annotation></semantics></math></span> (ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x=2</annotation></semantics></math></span>). התמונה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>4</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[0,4]</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ כל תנאי חשוב: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">(0,1]</annotation></semantics></math></span> לא חסומה (הקטע לא סגור). <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,1)</annotation></semantics></math></span> חסומה אבל אין לה מקסימום. ואת המינימום לא תמיד מקבלים בקצה.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C06-Q1",
+      "question": "לאיזו פונקציה מובטח מקסימום בקטע הנתון?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\frac1x$ בקטע $(0,1]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">(0,1]</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$x^2$ בקטע $[-1,2]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">x^2</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[-1,2]</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$x$ בקטע $(0,1)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,1)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$\\tan x$ בקטע $\\left[0,\\frac\\pi2\\right)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\tan x</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo fence=\"true\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo fence=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left[0,\\frac\\pi2\\right)</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "רק $x^2$ ב-$[-1,2]$ עומדת בתנאי ויירשטראס: רציפה בקטע סגור. ‏$\\frac1x$ ו-$\\tan x$ שואפות ל-$\\infty$ בקצה הפתוח. ‏$x$ ב-$(0,1)$ מתקרבת ל-$1$ ולא מגיעה אליו.",
+      "recap": "ויירשטראס: רציפה בקטע סגור",
+      "questionHtml": "לאיזו פונקציה מובטח מקסימום בקטע הנתון?",
+      "explanationHtml": "רק <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">x^2</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[-1,2]</annotation></semantics></math></span> עומדת בתנאי ויירשטראס: רציפה בקטע סגור. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\tan x</annotation></semantics></math></span> שואפות ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span> בקצה הפתוח. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,1)</annotation></semantics></math></span> מתקרבת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ולא מגיעה אליו.",
+      "recapHtml": "ויירשטראס: רציפה בקטע סגור"
+     },
+     {
+      "id": "C06-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו הערך המקסימלי של $f(x)=x^2-2x$ בקטע $[0,3]$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$x^2-2x=(x-1)^2-1$. המרחק הגדול ביותר מ-$1$ בקטע הוא ב-$x=3$: ‏$(3-1)^2-1=3$. ב-$x=0$ מקבלים רק $0$.",
+       "promptHtml": "מהו הערך המקסימלי של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2-2x</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>3</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[0,3]</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>=</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x^2-2x=(x-1)^2-1</annotation></semantics></math></span>. המרחק הגדול ביותר מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> בקטע הוא ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">x=3</annotation></semantics></math></span>: ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>3</mn><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">(3-1)^2-1=3</annotation></semantics></math></span>. ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> מקבלים רק <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>."
+      },
+      "recap": "השלמה לריבוע: הכי רחוק מהקודקוד",
+      "recapHtml": "השלמה לריבוע: הכי רחוק מהקודקוד"
+     },
+     {
+      "id": "C06-Q3",
+      "question": "$f$ רציפה ב-$[0,1]$, ‏$f(0)=2$ ו-$f(1)=5$. מה בהכרח נכון?",
+      "options": [
+       {
+        "id": "a",
+        "value": "המקסימום של $f$ הוא $5$",
+        "type": "text",
+        "html": "המקסימום של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$f$ עולה",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> עולה"
+       },
+       {
+        "id": "c",
+        "value": "$f$ מקבלת את הערך $4$ בקטע",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> מקבלת את הערך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4</annotation></semantics></math></span> בקטע"
+       },
+       {
+        "id": "d",
+        "value": "המינימום של $f$ הוא $2$",
+        "type": "text",
+        "html": "המינימום של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "$4$ בין $2$ ל-$5$, ולכן לפי ערך הביניים **יש $c$ עם $f(c)=4$**. אבל $f$ יכולה לעלות מעל $5$ או לרדת מתחת ל-$2$ בתוך הקטע, למשל $f(x)=2+3x+10x(1-x)$, ולכן השאר לא מובטחים.",
+      "recap": "ערך הביניים: כל ערך בין f(a) ל-f(b)",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[0,1]</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">f(0)=2</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=5</annotation></semantics></math></span>. מה בהכרח נכון?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4</annotation></semantics></math></span> בין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span>, ולכן לפי ערך הביניים <strong>יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">f(c)=4</annotation></semantics></math></span></strong>. אבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> יכולה לעלות מעל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span> או לרדת מתחת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> בתוך הקטע, למשל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>10</mn><mi>x</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo>−</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(x)=2+3x+10x(1-x)</annotation></semantics></math></span>, ולכן השאר לא מובטחים.",
+      "recapHtml": "ערך הביניים: כל ערך בין f(a) ל-f(b)"
+     },
+     {
+      "id": "C06-Q4",
+      "question": "מה נכון לגבי $f(x)=\\frac1x$ בקטע $(0,1]$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "היא רציפה בקטע אבל לא חסומה מלעיל, כי הקטע לא סגור",
+        "type": "text",
+        "html": "היא רציפה בקטע אבל לא חסומה מלעיל, כי הקטע לא סגור"
+       },
+       {
+        "id": "b",
+        "value": "המקסימום שלה הוא $1$",
+        "type": "text",
+        "html": "המקסימום שלה הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "היא חסומה לפי ויירשטראס",
+        "type": "text",
+        "html": "היא חסומה לפי ויירשטראס"
+       },
+       {
+        "id": "d",
+        "value": "היא לא רציפה ב-$(0,1]$",
+        "type": "text",
+        "html": "היא לא רציפה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">(0,1]</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "$\\frac1x$ רציפה בכל נקודה של $(0,1]$, אבל ליד $0$ היא שואפת ל-$\\infty$: **לא חסומה**. ויירשטראס לא חל כי $0$ לא בקטע. ‏$1$ הוא דווקא המינימום.",
+      "recap": "קטע לא סגור ← אין התחייבות לחסימות",
+      "questionHtml": "מה נכון לגבי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac1x</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">(0,1]</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1x</annotation></semantics></math></span> רציפה בכל נקודה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">(0,1]</annotation></semantics></math></span>, אבל ליד <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> היא שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>: <strong>לא חסומה</strong>. ויירשטראס לא חל כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> לא בקטע. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> הוא דווקא המינימום.",
+      "recapHtml": "קטע לא סגור ← אין התחייבות לחסימות"
+     },
+     {
+      "id": "C06-Q5",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו הערך הקטן ביותר של $f(x)=x^2$ בקטע $[-1,2]$ ?",
+       "answer": 0,
+       "tol": 0,
+       "explain": "המינימום הוא $0$, ב-$x=0$ שבתוך הקטע. בקצוות הערכים $1$ ו-$4$, ולכן בדיקת הקצוות בלבד הייתה נותנת תשובה שגויה.",
+       "promptHtml": "מהו הערך הקטן ביותר של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2</annotation></semantics></math></span> בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[-1,2]</annotation></semantics></math></span> ?",
+       "explainHtml": "המינימום הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x=0</annotation></semantics></math></span> שבתוך הקטע. בקצוות הערכים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4</annotation></semantics></math></span>, ולכן בדיקת הקצוות בלבד הייתה נותנת תשובה שגויה."
+      },
+      "recap": "המינימום יכול להיות בתוך הקטע",
+      "recapHtml": "המינימום יכול להיות בתוך הקטע"
+     }
+    ]
+   },
+   {
+    "id": "C07",
+    "order": 7,
+    "icon": "🏆",
+    "title": "מבחן מסכם: רציפות מהמבחנים",
+    "goal": "לפתור עד הסוף שאלות מבחן: פרמטרים, מיון נקודות אי-רציפות וקיום שורש.",
+    "source": "ai-verified",
+    "boss": true,
+    "lesson": {
+     "html": "\n<p>חמש שאלות מבחן אמיתיות על רציפות. רשימת בדיקה:</p>\n<ul>\n<li><b>פרמטרים:</b> גבול משמאל, גבול מימין וערך בנקודה; שלושתם שווים.</li>\n<li><b>מיון:</b> רשימת חשודות, גבולות חד-צדדיים, ואז סליקה, קפיצה או סוג שני.</li>\n<li><b>שורש:</b> פונקציה רציפה, שני ערכים בסימנים הפוכים, ומשפט ערך הביניים.</li>\n</ul>\n<div class=\"lesson-rule\">🔑 כתבו במפורש \"רציפה בקטע\" לפני שמפעילים את משפט ערך הביניים. בלי זה ההוכחה חסרה.</div>\n<div class=\"lesson-trap\">⚠️ חלק מהפתרונות הרשמיים מוכיחים יחידות של שורש בעזרת נגזרת. זה כלי מחדו\"א 1 (סמסטר ב). כאן התמקדו בחלק של הקיום.</div>\n"
+    },
+    "questions": [
+     {
+      "bankId": "22A-A-Q3a",
+      "recap": "חשודות 0, 1/2, B+1: ב-0 x/arctan ← סליקה; ב-1/2 מכנה 0 ← סוג שני; ב-B+1 ערך מוחלט ← קפיצה",
+      "recapHtml": "חשודות 0, 1/2, B+1: ב-0 x/arctan ← סליקה; ב-1/2 מכנה 0 ← סוג שני; ב-B+1 ערך מוחלט ← קפיצה"
+     },
+     {
+      "bankId": "19B-A-Q4a",
+      "recap": "משמאל ובנקודה (ln a)², מימין ln a: ln a(ln a−1)=0 ← a=1 או a=e",
+      "recapHtml": "משמאל ובנקודה (ln a)², מימין ln a: ln a(ln a−1)=0 ← a=1 או a=e"
+     },
+     {
+      "bankId": "24A-A-Q5b",
+      "recap": "משמאל a², מימין 4 (כש-a≠0), בנקודה b ← b=4, a=±2",
+      "recapHtml": "משמאל a², מימין 4 (כש-a≠0), בנקודה b ← b=4, a=±2"
+     },
+     {
+      "bankId": "24B-B-Q5a",
+      "recap": "ב-−2 צד שמאל ∞ ← סוג שני; ב-0 הגבולות 3 ו-π/2 ← קפיצה",
+      "recapHtml": "ב-−2 צד שמאל ∞ ← סוג שני; ב-0 הגבולות 3 ו-π/2 ← קפיצה"
+     },
+     {
+      "bankId": "18B-A-Q3b",
+      "recap": "f(0)>0>f(−π/2), רציפה ← שורש; בכל קטע [−π/2−2πk, −2πk] שורש נוסף ← לא יחיד",
+      "recapHtml": "f(0)&gt;0&gt;f(−π/2), רציפה ← שורש; בכל קטע [−π/2−2πk, −2πk] שורש נוסף ← לא יחיד"
+     }
+    ]
+   }
+  ]
+ },
+ "ana_flim": {
+  "levels": [
+   {
+    "id": "C01",
+    "order": 1,
+    "icon": "🧩",
+    "title": "מבוא לאנליזה: פונקציות, תחום, הרכבה והפוכה",
+    "goal": "למצוא תחום ותמונה, להרכיב ולהפוך פונקציות ולזהות זוגיות ומחזוריות.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>לפני גבולות של פונקציות, חוזרים על המושגים הבסיסיים של פונקציה.</p>\n<h3>תחום הגדרה</h3>\n<p>מוצאים את כל ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> שבהם הביטוי מוגדר: מכנה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo mathvariant=\"normal\">≠</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\ne0</annotation></semantics></math></span>, ביטוי בתוך שורש זוגי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\ge0</annotation></semantics></math></span>, ביטוי בתוך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ln</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\ln</annotation></semantics></math></span> חיובי ממש.</p>\n<h3>הרכבה ופונקציה הפוכה</h3>\n<ul>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>f</mi><mo>∘</mo><mi>g</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(f\\circ g)(x)=f(g(x))</annotation></semantics></math></span>: קודם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">g</annotation></semantics></math></span>, ואז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> על התוצאה.</li>\n<li>לפונקציה חד-חד-ערכית יש הפוכה. מוצאים אותה כך: פותרים את <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">y=f(x)</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span>, ומחליפים את שמות המשתנים.</li>\n</ul>\n<h3>זוגיות ומחזוריות</h3>\n<ul>\n<li><b>זוגית</b>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(-x)=f(x)</annotation></semantics></math></span> (סימטרית לציר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">y</annotation></semantics></math></span>). <b>אי-זוגית</b>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(-x)=-f(x)</annotation></semantics></math></span>.</li>\n<li><b>מחזורית</b> עם מחזור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi></mrow><annotation encoding=\"application/x-tex\">T</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mi>T</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(x+T)=f(x)</annotation></semantics></math></span>. המחזור של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>k</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\sin(kx)</annotation></semantics></math></span> ושל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>k</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\cos(kx)</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mrow><mi mathvariant=\"normal\">∣</mi><mi>k</mi><mi mathvariant=\"normal\">∣</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{2\\pi}{|k|}</annotation></semantics></math></span>.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{2x+1}{x-3}</annotation></semantics></math></span>. פותרים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">y=\\frac{2x+1}{x-3}</annotation></semantics></math></span>: ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">y(x-3)=2x+1</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x(y-2)=3y+1</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f^{-1}(x)=\\frac{3x+1}{x-2}</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ מכפלה של אי-זוגית בזוגית היא אי-זוגית, ומכפלה של שתי אי-זוגיות היא זוגית, כמו בחוקי הסימנים.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C01-Q1",
+      "question": "מהו תחום ההגדרה של $f(x)=\\frac{\\sqrt{x-1}}{x-3}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$[1,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[1,\\infty)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$(1,3)\\cup(3,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>∪</mo><mo stretchy=\"false\">(</mo><mn>3</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,3)\\cup(3,\\infty)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$[1,3)\\cup(3,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>∪</mo><mo stretchy=\"false\">(</mo><mn>3</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[1,3)\\cup(3,\\infty)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$x\\ne3$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne3</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "שני תנאים: $x-1\\ge0$ (שורש) ו-$x\\ne3$ (מכנה). יחד: **$[1,3)\\cup(3,\\infty)$**. הנקודה $1$ נכללת, כי $\\sqrt0=0$ מוגדר.",
+      "recap": "תחום: כל התנאים יחד, שורש ≥0 ומכנה ≠0",
+      "questionHtml": "מהו תחום ההגדרה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><msqrt><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></msqrt><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{\\sqrt{x-1}}{x-3}</annotation></semantics></math></span> ?",
+      "explanationHtml": "שני תנאים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x-1\\ge0</annotation></semantics></math></span> (שורש) ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne3</annotation></semantics></math></span> (מכנה). יחד: <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>∪</mo><mo stretchy=\"false\">(</mo><mn>3</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[1,3)\\cup(3,\\infty)</annotation></semantics></math></span></strong>. הנקודה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> נכללת, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\sqrt0=0</annotation></semantics></math></span> מוגדר.",
+      "recapHtml": "תחום: כל התנאים יחד, שורש ≥0 ומכנה ≠0"
+     },
+     {
+      "id": "C01-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "$f(x)=x^2+1$ ו-$g(x)=2x-3$. מהו $(f\\circ g)(2)$ ?",
+       "answer": 2,
+       "tol": 0,
+       "explain": "קודם $g(2)=2\\cdot2-3=1$, ואז $f(1)=1^2+1=2$. מי שמחשב $g(f(2))=g(5)=7$ הפך את סדר ההרכבה.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2+1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">g(x)=2x-3</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>f</mi><mo>∘</mo><mi>g</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(f\\circ g)(2)</annotation></semantics></math></span> ?",
+       "explainHtml": "קודם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">g(2)=2\\cdot2-3=1</annotation></semantics></math></span>, ואז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">f(1)=1^2+1=2</annotation></semantics></math></span>. מי שמחשב <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo>=</mo><mi>g</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">g(f(2))=g(5)=7</annotation></semantics></math></span> הפך את סדר ההרכבה."
+      },
+      "recap": "f∘g: קודם g ואז f",
+      "recapHtml": "f∘g: קודם g ואז f"
+     },
+     {
+      "id": "C01-Q3",
+      "question": "מהי ההפוכה של $f(x)=\\frac{2x+1}{x-3}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$f^{-1}(x)=\\frac{3x+1}{x-2}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f^{-1}(x)=\\frac{3x+1}{x-2}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$f^{-1}(x)=\\frac{x-3}{2x+1}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f^{-1}(x)=\\frac{x-3}{2x+1}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$f^{-1}(x)=\\frac{3x-1}{x+2}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f^{-1}(x)=\\frac{3x-1}{x+2}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$f^{-1}(x)=\\frac{2x-1}{x+3}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>f</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f^{-1}(x)=\\frac{2x-1}{x+3}</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "פותרים $y=\\frac{2x+1}{x-3}$ עבור $x$: ‏$xy-3y=2x+1$, ולכן $x(y-2)=3y+1$ ו-**$x=\\frac{3y+1}{y-2}$**. בדיקה: $f\\left(f^{-1}(x)\\right)=x$. ‏$\\frac{x-3}{2x+1}$ היא $\\frac1f$, לא ההפוכה.",
+      "recap": "פותרים y=f(x) עבור x",
+      "questionHtml": "מהי ההפוכה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{2x+1}{x-3}</annotation></semantics></math></span> ?",
+      "explanationHtml": "פותרים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">y=\\frac{2x+1}{x-3}</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span>: ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mi>y</mi><mo>−</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">xy-3y=2x+1</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x(y-2)=3y+1</annotation></semantics></math></span> ו-<strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>y</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">x=\\frac{3y+1}{y-2}</annotation></semantics></math></span></strong>. בדיקה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mrow><mo fence=\"true\">(</mo><msup><mi>f</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo fence=\"true\">)</mo></mrow><mo>=</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">f\\left(f^{-1}(x)\\right)=x</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{x-3}{2x+1}</annotation></semantics></math></span> היא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>f</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1f</annotation></semantics></math></span>, לא ההפוכה.",
+      "recapHtml": "פותרים y=f(x) עבור x"
+     },
+     {
+      "id": "C01-Q4",
+      "question": "$f(x)=x^3\\cos x$ היא:",
+      "options": [
+       {
+        "id": "a",
+        "value": "זוגית",
+        "type": "text",
+        "html": "זוגית"
+       },
+       {
+        "id": "b",
+        "value": "לא זוגית ולא אי-זוגית",
+        "type": "text",
+        "html": "לא זוגית ולא אי-זוגית"
+       },
+       {
+        "id": "c",
+        "value": "גם זוגית וגם אי-זוגית",
+        "type": "text",
+        "html": "גם זוגית וגם אי-זוגית"
+       },
+       {
+        "id": "d",
+        "value": "אי-זוגית",
+        "type": "text",
+        "html": "אי-זוגית"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "$x^3$ אי-זוגית ו-$\\cos x$ זוגית, ולכן $f(-x)=-x^3\\cos x=-f(x)$: **אי-זוגית**. רק פונקציית האפס היא גם זוגית וגם אי-זוגית.",
+      "recap": "אי-זוגית כפול זוגית: אי-זוגית",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">f(x)=x^3\\cos x</annotation></semantics></math></span> היא:",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">x^3</annotation></semantics></math></span> אי-זוגית ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\cos x</annotation></semantics></math></span> זוגית, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><msup><mi>x</mi><mn>3</mn></msup><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo>=</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(-x)=-x^3\\cos x=-f(x)</annotation></semantics></math></span>: <strong>אי-זוגית</strong>. רק פונקציית האפס היא גם זוגית וגם אי-זוגית.",
+      "recapHtml": "אי-זוגית כפול זוגית: אי-זוגית"
+     },
+     {
+      "id": "C01-Q5",
+      "step": {
+       "type": "numeric",
+       "prompt": "המחזור הבסיסי של $\\sin(3x)+\\cos(2x)$ הוא $k\\pi$. מהו $k$ ?",
+       "answer": 2,
+       "tol": 0,
+       "explain": "המחזור של $\\sin3x$ הוא $\\frac{2\\pi}{3}$ ושל $\\cos2x$ הוא $\\pi$. המחזור של הסכום הוא הכפולה המשותפת הקטנה: $2\\pi$ (שלוש פעמים $\\frac{2\\pi}3$ ושתי פעמים $\\pi$). לכן $k=2$.",
+       "promptHtml": "המחזור הבסיסי של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\sin(3x)+\\cos(2x)</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">k\\pi</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "המחזור של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\sin3x</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{2\\pi}{3}</annotation></semantics></math></span> ושל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\cos2x</annotation></semantics></math></span> הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">\\pi</annotation></semantics></math></span>. המחזור של הסכום הוא הכפולה המשותפת הקטנה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">2\\pi</annotation></semantics></math></span> (שלוש פעמים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{2\\pi}3</annotation></semantics></math></span> ושתי פעמים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">\\pi</annotation></semantics></math></span>). לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k=2</annotation></semantics></math></span>."
+      },
+      "recap": "מחזור של סכום: כפולה משותפת קטנה של המחזורים",
+      "recapHtml": "מחזור של סכום: כפולה משותפת קטנה של המחזורים"
+     },
+     {
+      "id": "C01-Q6",
+      "question": "מהי התמונה (הטווח) של $f(x)=x^2-4x+5$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$(1,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,\\infty)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$[1,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[1,\\infty)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\mathbb{R}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">\\mathbb{R}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$[5,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>5</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[5,\\infty)</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "השלמה לריבוע: $x^2-4x+5=(x-2)^2+1\\ge1$, ושוויון ב-$x=2$. לכן **$[1,\\infty)$**. $5$ הוא רק $f(0)$.",
+      "recap": "השלמה לריבוע נותנת את המינימום",
+      "questionHtml": "מהי התמונה (הטווח) של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2-4x+5</annotation></semantics></math></span> ?",
+      "explanationHtml": "השלמה לריבוע: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>≥</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x^2-4x+5=(x-2)^2+1\\ge1</annotation></semantics></math></span>, ושוויון ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x=2</annotation></semantics></math></span>. לכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">[</mo><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[1,\\infty)</annotation></semantics></math></span></strong>. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span> הוא רק <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(0)</annotation></semantics></math></span>.",
+      "recapHtml": "השלמה לריבוע נותנת את המינימום"
+     }
+    ]
+   },
+   {
+    "id": "C02",
+    "order": 2,
+    "icon": "👀",
+    "title": "מבוא לאנליזה: גבול של פונקציה וגבולות חד-צדדיים",
+    "goal": "להבין מהו גבול של פונקציה, לחשב גבולות חד-צדדיים ולקבוע אם הגבול קיים.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi>a</mi></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a}f(x)=L</annotation></semantics></math></span> אומר שכאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> מתקרב ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span> (בלי להיות שווה ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>), הערכים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(x)</annotation></semantics></math></span> מתקרבים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L</annotation></semantics></math></span>. הערך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(a)</annotation></semantics></math></span> עצמו לא משפיע על הגבול, והוא אפילו לא חייב להיות מוגדר.</p>\n<h3>גבולות חד-צדדיים</h3>\n<ul>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mi>a</mi><mo>−</mo></msup></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a^-}f(x)</annotation></semantics></math></span>: מתקרבים משמאל (<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x&lt;a</annotation></semantics></math></span>). <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mi>a</mi><mo>+</mo></msup></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a^+}f(x)</annotation></semantics></math></span>: מימין.</li>\n<li>הגבול קיים <b>אם ורק אם</b> שני הגבולות החד-צדדיים קיימים ושווים.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">f(x)=\\frac{|x|}{x}</annotation></semantics></math></span>. עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&gt;0</annotation></semantics></math></span> הערך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, ועבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;0</annotation></semantics></math></span> הערך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>.<br>\nלכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mn>0</mn><mo>+</mo></msup></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0^+}f(x)=1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mn>0</mn><mo>−</mo></msup></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0^-}f(x)=-1</annotation></semantics></math></span>, והגבול ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> <b>לא קיים</b>.</div>\n<div class=\"lesson-trap\">⚠️ <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{x^2-1}{x-1}</annotation></semantics></math></span> לא מוגדרת ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, אבל הגבול שם קיים: עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne1</annotation></semantics></math></span> היא שווה ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x+1</annotation></semantics></math></span>, והגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C02-Q1",
+      "question": "מהו $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "לא קיים, כי $f(1)$ לא מוגדר",
+        "type": "text",
+        "html": "לא קיים, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f(1)</annotation></semantics></math></span> לא מוגדר"
+       },
+       {
+        "id": "b",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$2$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "עבור $x\\ne1$ מצמצמים: $\\frac{(x-1)(x+1)}{x-1}=x+1\\to$ **$2$**. הגבול לא מתעניין בערך בנקודה עצמה.",
+      "recap": "הגבול לא תלוי ב-f(a)",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>1</mn></mrow></msub><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to1}\\frac{x^2-1}{x-1}</annotation></semantics></math></span> ?",
+      "explanationHtml": "עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo mathvariant=\"normal\">≠</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">x\\ne1</annotation></semantics></math></span> מצמצמים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>→</mo></mrow><annotation encoding=\"application/x-tex\">\\frac{(x-1)(x+1)}{x-1}=x+1\\to</annotation></semantics></math></span> <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span></strong>. הגבול לא מתעניין בערך בנקודה עצמה.",
+      "recapHtml": "הגבול לא תלוי ב-f(a)"
+     },
+     {
+      "id": "C02-Q2",
+      "question": "מהו $\\lim_{x\\to0}\\frac{|x|}{x}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "לא קיים",
+        "type": "text",
+        "html": "לא קיים"
+       },
+       {
+        "id": "b",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$-1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "מימין הערך $1$ ומשמאל $-1$. הגבולות החד-צדדיים שונים, ולכן הגבול **לא קיים**. $1$ ו-$-1$ הם רק הגבולות החד-צדדיים.",
+      "recap": "גבולות חד-צדדיים שונים ← אין גבול",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{|x|}{x}</annotation></semantics></math></span> ?",
+      "explanationHtml": "מימין הערך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ומשמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>. הגבולות החד-צדדיים שונים, ולכן הגבול <strong>לא קיים</strong>. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span> הם רק הגבולות החד-צדדיים.",
+      "recapHtml": "גבולות חד-צדדיים שונים ← אין גבול"
+     },
+     {
+      "id": "C02-Q3",
+      "step": {
+       "type": "numeric",
+       "prompt": "$f(x)=x^2$ עבור $x<2$ ו-$f(x)=3x-2$ עבור $x\\ge2$. מהו $\\lim_{x\\to2}f(x)$ ?",
+       "answer": 4,
+       "tol": 0,
+       "explain": "משמאל: $2^2=4$. מימין: $3\\cdot2-2=4$. שני הגבולות החד-צדדיים שווים, ולכן הגבול $4$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">f(x)=x^2</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;2</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">f(x)=3x-2</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">x\\ge2</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>2</mn></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to2}f(x)</annotation></semantics></math></span> ?",
+       "explainHtml": "משמאל: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">2^2=4</annotation></semantics></math></span>. מימין: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">3\\cdot2-2=4</annotation></semantics></math></span>. שני הגבולות החד-צדדיים שווים, ולכן הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4</annotation></semantics></math></span>."
+      },
+      "recap": "בנקודת תפר: גבול מכל צד",
+      "recapHtml": "בנקודת תפר: גבול מכל צד"
+     },
+     {
+      "id": "C02-Q4",
+      "question": "מהו $\\lim_{x\\to0^-}e^{\\frac1x}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$+\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "לא קיים",
+        "type": "text",
+        "html": "לא קיים"
+       },
+       {
+        "id": "d",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "משמאל $x<0$, ולכן $\\frac1x\\to-\\infty$ ו-$e^{\\frac1x}\\to$ **$0$**. מימין הגבול היה $+\\infty$, ולכן הצד חשוב.",
+      "recap": "1/x משמאל ל-0 שואף ל-−∞",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mn>0</mn><mo>−</mo></msup></mrow></msub><msup><mi>e</mi><mfrac><mn>1</mn><mi>x</mi></mfrac></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0^-}e^{\\frac1x}</annotation></semantics></math></span> ?",
+      "explanationHtml": "משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;0</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>→</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\frac1x\\to-\\infty</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mfrac><mn>1</mn><mi>x</mi></mfrac></msup><mo>→</mo></mrow><annotation encoding=\"application/x-tex\">e^{\\frac1x}\\to</annotation></semantics></math></span> <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>. מימין הגבול היה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>, ולכן הצד חשוב.",
+      "recapHtml": "1/x משמאל ל-0 שואף ל-−∞"
+     },
+     {
+      "id": "C02-Q5",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to3^-}\\lfloor x\\rfloor$ ? (הערך השלם: המספר השלם הגדול ביותר שאינו גדול מ-$x$)",
+       "answer": 2,
+       "tol": 0,
+       "explain": "עבור $2\\le x<3$ מתקיים $\\lfloor x\\rfloor=2$, ולכן הגבול משמאל $2$. מימין הוא $3$, ולכן ב-$3$ עצמו אין גבול.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><msup><mn>3</mn><mo>−</mo></msup></mrow></msub><mo stretchy=\"false\">⌊</mo><mi>x</mi><mo stretchy=\"false\">⌋</mo></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to3^-}\\lfloor x\\rfloor</annotation></semantics></math></span> ? (הערך השלם: המספר השלם הגדול ביותר שאינו גדול מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span>)",
+       "explainHtml": "עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">2\\le x&lt;3</annotation></semantics></math></span> מתקיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">⌊</mo><mi>x</mi><mo stretchy=\"false\">⌋</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\lfloor x\\rfloor=2</annotation></semantics></math></span>, ולכן הגבול משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>. מימין הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>, ולכן ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span> עצמו אין גבול."
+      },
+      "recap": "ערך שלם: קבוע בין שלמים, קופץ בשלם",
+      "recapHtml": "ערך שלם: קבוע בין שלמים, קופץ בשלם"
+     }
+    ]
+   },
+   {
+    "id": "C03",
+    "order": 3,
+    "icon": "🔬",
+    "title": "מבוא לאנליזה: הגדרת ε-δ והגדרת היינה",
+    "goal": "למצוא δ עבור ε נתון, ולהשתמש בהגדרת היינה כדי להראות שגבול לא קיים.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>ההגדרה המדויקת (קושי):</p>\n<div class=\"lesson-formula\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi>a</mi></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>L</mi><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>δ</mi><mo>&gt;</mo><mn>0</mn><mo>:</mo><mtext> </mtext><mn>0</mn><mo>&lt;</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>δ</mi><mo>⇒</mo><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a}f(x)=L\\iff\\forall\\varepsilon&gt;0\\ \\exists\\delta&gt;0:\\ 0&lt;|x-a|&lt;\\delta\\Rightarrow|f(x)-L|&lt;\\varepsilon</annotation></semantics></math></span></div>\n<div class=\"lesson-ex\">דוגמה לינארית: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>2</mn></mrow></msub><mo stretchy=\"false\">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to2}(3x-1)=5</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mn>5</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mn>3</mn><mi>x</mi><mo>−</mo><mn>6</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>2</mn><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|f(x)-5|=|3x-6|=3|x-2|</annotation></semantics></math></span>, וזה קטן מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span> כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>2</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mfrac><mi>ε</mi><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">|x-2|&lt;\\frac\\varepsilon3</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mfrac><mi>ε</mi><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\delta=\\frac\\varepsilon3</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה ריבועית: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>3</mn></mrow></msub><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to3}x^2=9</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mo>⋅</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>+</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|x^2-9|=|x-3|\\cdot|x+3|</annotation></semantics></math></span>.<br>\nמגבילים קודם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\delta\\le1</annotation></semantics></math></span>: אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">2&lt;x&lt;4</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>+</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">|x+3|&lt;7</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>7</mn><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|x^2-9|&lt;7|x-3|</annotation></semantics></math></span>, ומספיק <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>min</mi><mo>⁡</mo><mrow><mo fence=\"true\">{</mo><mn>1</mn><mo separator=\"true\">,</mo><mfrac><mi>ε</mi><mn>7</mn></mfrac><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\delta=\\min\\left\\{1,\\frac\\varepsilon7\\right\\}</annotation></semantics></math></span>.</div>\n<h3>הגדרת היינה (בעזרת סדרות)</h3>\n<p><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi>a</mi></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a}f(x)=L</annotation></semantics></math></span> אם ורק אם לכל סדרה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>→</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x_n\\to a</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo mathvariant=\"normal\">≠</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x_n\\ne a</annotation></semantics></math></span> מתקיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy=\"false\">)</mo><mo>→</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">f(x_n)\\to L</annotation></semantics></math></span>.</p>\n<div class=\"lesson-rule\">🔑 להוכחה שגבול <b>לא</b> קיים: מוצאים שתי סדרות ששואפות ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>, שעליהן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> שואפת לגבולות שונים.</div>\n<div class=\"lesson-trap\">⚠️ ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> תלוי ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>. 'קיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> אחד לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>' הוא סדר כמתים הפוך, ולא ההגדרה.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C03-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{x\\to2}(3x-1)=5$. עבור $\\varepsilon=0.03$, מהו ה-$\\delta$ הגדול ביותר שעובד?",
+       "answer": 0.01,
+       "tol": 0,
+       "explain": "$|3x-1-5|=3|x-2|<0.03\\iff|x-2|<0.01$. לכן $\\delta=\\frac{\\varepsilon}{3}=0.01$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>2</mn></mrow></msub><mo stretchy=\"false\">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to2}(3x-1)=5</annotation></semantics></math></span>. עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0.03</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=0.03</annotation></semantics></math></span>, מהו ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> הגדול ביותר שעובד?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>−</mo><mn>5</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>2</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>0.03</mn><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>2</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>0.01</mn></mrow><annotation encoding=\"application/x-tex\">|3x-1-5|=3|x-2|&lt;0.03\\iff|x-2|&lt;0.01</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mfrac><mi>ε</mi><mn>3</mn></mfrac><mo>=</mo><mn>0.01</mn></mrow><annotation encoding=\"application/x-tex\">\\delta=\\frac{\\varepsilon}{3}=0.01</annotation></semantics></math></span>."
+      },
+      "recap": "לינארית: δ=ε חלקי השיפוע",
+      "recapHtml": "לינארית: δ=ε חלקי השיפוע"
+     },
+     {
+      "id": "C03-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{x\\to1}(5-2x)=3$. עבור $\\varepsilon=0.1$, מהו ה-$\\delta$ הגדול ביותר שעובד?",
+       "answer": 0.05,
+       "tol": 0,
+       "explain": "$|5-2x-3|=|2-2x|=2|x-1|<0.1\\iff|x-1|<0.05$. השיפוע השלילי לא משנה: בערך מוחלט הוא $2$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to1}(5-2x)=3</annotation></semantics></math></span>. עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=0.1</annotation></semantics></math></span>, מהו ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> הגדול ביותר שעובד?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mn>5</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mn>2</mn><mo>−</mo><mn>2</mn><mi>x</mi><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>2</mn><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>0.1</mn><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding=\"application/x-tex\">|5-2x-3|=|2-2x|=2|x-1|&lt;0.1\\iff|x-1|&lt;0.05</annotation></semantics></math></span>. השיפוע השלילי לא משנה: בערך מוחלט הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>."
+      },
+      "recap": "השיפוע בערך מוחלט",
+      "recapHtml": "השיפוע בערך מוחלט"
+     },
+     {
+      "id": "C03-Q3",
+      "question": "איזה $\\delta$ מוכיח ש-$\\lim_{x\\to3}x^2=9$ לכל $\\varepsilon>0$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\delta=\\frac{\\varepsilon}{3}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mfrac><mi>ε</mi><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\delta=\\frac{\\varepsilon}{3}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$\\delta=\\min\\left\\{1,\\frac{\\varepsilon}{7}\\right\\}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>min</mi><mo>⁡</mo><mrow><mo fence=\"true\">{</mo><mn>1</mn><mo separator=\"true\">,</mo><mfrac><mi>ε</mi><mn>7</mn></mfrac><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\delta=\\min\\left\\{1,\\frac{\\varepsilon}{7}\\right\\}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\delta=\\sqrt{\\varepsilon}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><msqrt><mi>ε</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">\\delta=\\sqrt{\\varepsilon}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$\\delta=\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\delta=\\varepsilon</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "$|x^2-9|=|x-3||x+3|$. עם $\\delta\\le1$ יש $|x+3|<7$, ולכן **$\\min\\left\\{1,\\frac\\varepsilon7\\right\\}$** מספיק. האחרים לא מגבילים את $|x+3|$: למשל עבור $\\delta=\\varepsilon$ ו-$\\varepsilon=0.1$, ב-$x=3.09$ מתקבל $|x^2-9|\\approx0.55>0.1$.",
+      "recap": "ריבועית: מגבילים δ≤1 ואז חוסמים את הגורם השני",
+      "questionHtml": "איזה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> מוכיח ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>3</mn></mrow></msub><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to3}x^2=9</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon&gt;0</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>+</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|x^2-9|=|x-3||x+3|</annotation></semantics></math></span>. עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\delta\\le1</annotation></semantics></math></span> יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>+</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">|x+3|&lt;7</annotation></semantics></math></span>, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>min</mi><mo>⁡</mo><mrow><mo fence=\"true\">{</mo><mn>1</mn><mo separator=\"true\">,</mo><mfrac><mi>ε</mi><mn>7</mn></mfrac><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\min\\left\\{1,\\frac\\varepsilon7\\right\\}</annotation></semantics></math></span></strong> מספיק. האחרים לא מגבילים את <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>+</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|x+3|</annotation></semantics></math></span>: למשל עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\delta=\\varepsilon</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=0.1</annotation></semantics></math></span>, ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3.09</mn></mrow><annotation encoding=\"application/x-tex\">x=3.09</annotation></semantics></math></span> מתקבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi mathvariant=\"normal\">∣</mi><mo>≈</mo><mn>0.55</mn><mo>&gt;</mo><mn>0.1</mn></mrow><annotation encoding=\"application/x-tex\">|x^2-9|\\approx0.55&gt;0.1</annotation></semantics></math></span>.",
+      "recapHtml": "ריבועית: מגבילים δ≤1 ואז חוסמים את הגורם השני"
+     },
+     {
+      "id": "C03-Q4",
+      "question": "האם קיים $\\lim_{x\\to0}\\sin\\frac1x$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "כן, הגבול $0$, כי $\\sin$ חסומה",
+        "type": "text",
+        "html": "כן, הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\sin</annotation></semantics></math></span> חסומה"
+       },
+       {
+        "id": "b",
+        "value": "כן, הגבול $1$",
+        "type": "text",
+        "html": "כן, הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "לא: על $x_n=\\frac{1}{n\\pi}$ הערכים $0$, ועל $y_n=\\frac{1}{\\frac\\pi2+2\\pi n}$ הערכים $1$",
+        "type": "text",
+        "html": "לא: על <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mi>π</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">x_n=\\frac{1}{n\\pi}</annotation></semantics></math></span> הערכים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, ועל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>+</mo><mn>2</mn><mi>π</mi><mi>n</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">y_n=\\frac{1}{\\frac\\pi2+2\\pi n}</annotation></semantics></math></span> הערכים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "כן, כי $f$ חסומה ולכן יש לה גבול",
+        "type": "text",
+        "html": "כן, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> חסומה ולכן יש לה גבול"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "שתי הסדרות שואפות ל-$0$, אבל $f(x_n)=\\sin(n\\pi)=0$ ו-$f(y_n)=\\sin\\left(\\frac\\pi2+2\\pi n\\right)=1$. לפי היינה **הגבול לא קיים**. חסימות לא מבטיחה גבול, ו'חסומה כפול אפס' דורש גורם ששואף ל-$0$.",
+      "recap": "היינה: שתי סדרות, שני גבולות שונים ← אין גבול",
+      "questionHtml": "האם קיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\sin\\frac1x</annotation></semantics></math></span> ?",
+      "explanationHtml": "שתי הסדרות שואפות ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, אבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mi>π</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">f(x_n)=\\sin(n\\pi)=0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy=\"false\">)</mo><mo>=</mo><mi>sin</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>+</mo><mn>2</mn><mi>π</mi><mi>n</mi><mo fence=\"true\">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(y_n)=\\sin\\left(\\frac\\pi2+2\\pi n\\right)=1</annotation></semantics></math></span>. לפי היינה <strong>הגבול לא קיים</strong>. חסימות לא מבטיחה גבול, ו'חסומה כפול אפס' דורש גורם ששואף ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>.",
+      "recapHtml": "היינה: שתי סדרות, שני גבולות שונים ← אין גבול"
+     },
+     {
+      "id": "C03-Q5",
+      "question": "איזו טענה היא ההגדרה של $\\lim_{x\\to a}f(x)=L$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ 0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>δ</mi><mo>&gt;</mo><mn>0</mn><mo>:</mo><mtext> </mtext><mn>0</mn><mo>&lt;</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>δ</mi><mo>⇒</mo><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\forall\\varepsilon&gt;0\\ \\exists\\delta&gt;0:\\ 0&lt;|x-a|&lt;\\delta\\Rightarrow|f(x)-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$\\exists\\delta>0\\ \\forall\\varepsilon>0:\\ 0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∃</mi><mi>δ</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mo>:</mo><mtext> </mtext><mn>0</mn><mo>&lt;</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>δ</mi><mo>⇒</mo><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\exists\\delta&gt;0\\ \\forall\\varepsilon&gt;0:\\ 0&lt;|x-a|&lt;\\delta\\Rightarrow|f(x)-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\forall\\delta>0\\ \\exists\\varepsilon>0:\\ 0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>δ</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mo>:</mo><mtext> </mtext><mn>0</mn><mo>&lt;</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>δ</mi><mo>⇒</mo><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\forall\\delta&gt;0\\ \\exists\\varepsilon&gt;0:\\ 0&lt;|x-a|&lt;\\delta\\Rightarrow|f(x)-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ |f(x)-L|<\\varepsilon\\Rightarrow0<|x-a|<\\delta$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>δ</mi><mo>&gt;</mo><mn>0</mn><mo>:</mo><mtext> </mtext><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi><mo>⇒</mo><mn>0</mn><mo>&lt;</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\forall\\varepsilon&gt;0\\ \\exists\\delta&gt;0:\\ |f(x)-L|&lt;\\varepsilon\\Rightarrow0&lt;|x-a|&lt;\\delta</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "קודם $\\varepsilon$ (כמה קרוב רוצים להיות ל-$L$), ואז $\\delta$ (כמה קרוב צריך להיות ל-$a$). בגרסה השנייה $\\delta$ אחד עובד לכל $\\varepsilon$, כלומר $f$ קבועה ליד $a$. השלישית מתקיימת לכל פונקציה חסומה. ברביעית כיוון הגרירה הפוך.",
+      "recap": "לכל ε קיים δ, והגרירה מ-x אל f(x)",
+      "questionHtml": "איזו טענה היא ההגדרה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi>a</mi></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to a}f(x)=L</annotation></semantics></math></span> ?",
+      "explanationHtml": "קודם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span> (כמה קרוב רוצים להיות ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L</annotation></semantics></math></span>), ואז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> (כמה קרוב צריך להיות ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>). בגרסה השנייה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>δ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta</annotation></semantics></math></span> אחד עובד לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>, כלומר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">f</annotation></semantics></math></span> קבועה ליד <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>. השלישית מתקיימת לכל פונקציה חסומה. ברביעית כיוון הגרירה הפוך.",
+      "recapHtml": "לכל ε קיים δ, והגרירה מ-x אל f(x)"
+     }
+    ]
+   },
+   {
+    "id": "C04",
+    "order": 4,
+    "icon": "🧮",
+    "title": "מבוא לאנליזה: גבולות 0/0, פירוק וכפל בצמוד",
+    "goal": "לחשב גבולות מצורה 0/0 בעזרת פירוק לגורמים וכפל בצמוד.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>פונקציות אלמנטריות (פולינומים, שורשים, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\sin</annotation></semantics></math></span>, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mi>x</mi></msup></mrow><annotation encoding=\"application/x-tex\">e^x</annotation></semantics></math></span>, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ln</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\ln</annotation></semantics></math></span> וצירופים שלהם) רציפות בתחום ההגדרה. לכן כשהצבה ישירה נותנת מספר, זה הגבול.</p>\n<h3>צורה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>0</mn><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac00</annotation></semantics></math></span></h3>\n<ul>\n<li><b>פירוק לגורמים</b>: אם המונה והמכנה מתאפסים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>, לשניהם יש גורם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(x-a)</annotation></semantics></math></span>. מצמצמים אותו ומציבים.</li>\n<li><b>כפל בצמוד</b>: כשיש הפרש שורשים, כופלים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><mi>A</mi></msqrt><mo>+</mo><msqrt><mi>B</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sqrt{A}+\\sqrt{B}</annotation></semantics></math></span> ומשתמשים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><msqrt><mi>A</mi></msqrt><mo>−</mo><msqrt><mi>B</mi></msqrt><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msqrt><mi>A</mi></msqrt><mo>+</mo><msqrt><mi>B</mi></msqrt><mo stretchy=\"false\">)</mo><mo>=</mo><mi>A</mi><mo>−</mo><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">(\\sqrt A-\\sqrt B)(\\sqrt A+\\sqrt B)=A-B</annotation></semantics></math></span>.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>3</mn></mrow></msub><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn></mrow></mfrac><mo>=</mo><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>3</mn></mrow></msub><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo stretchy=\"false\">)</mo></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to3}\\frac{x^2-5x+6}{x^2-9}=\\lim_{x\\to3}\\frac{(x-3)(x-2)}{(x-3)(x+3)}=\\frac{1}{6}</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><msqrt><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msqrt><mo>−</mo><mn>1</mn></mrow><mi>x</mi></mfrac><mo>=</mo><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mi>x</mi><mrow><mi>x</mi><mrow><mo fence=\"true\">(</mo><msqrt><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msqrt><mo>+</mo><mn>1</mn><mo fence=\"true\">)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{\\sqrt{x+1}-1}{x}=\\lim_{x\\to0}\\frac{x}{x\\left(\\sqrt{x+1}+1\\right)}=\\frac12</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>c</mi><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{c}{0}</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo mathvariant=\"normal\">≠</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">c\\ne0</annotation></semantics></math></span> אינה צורה לא מוגדרת: הגבולות החד-צדדיים אינסופיים, ובודקים סימן מכל צד.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C04-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to2}\\frac{x^2-4}{x^2-3x+2}$ ?",
+       "answer": 4,
+       "tol": 0,
+       "explain": "$\\frac{(x-2)(x+2)}{(x-2)(x-1)}=\\frac{x+2}{x-1}\\to\\frac41=4$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>2</mn></mrow></msub><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to2}\\frac{x^2-4}{x^2-3x+2}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mfrac><mn>4</mn><mn>1</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{(x-2)(x+2)}{(x-2)(x-1)}=\\frac{x+2}{x-1}\\to\\frac41=4</annotation></semantics></math></span>."
+      },
+      "recap": "פירוק: הגורם x−a מצטמצם",
+      "recapHtml": "פירוק: הגורם x−a מצטמצם"
+     },
+     {
+      "id": "C04-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to4}\\frac{\\sqrt x-2}{x-4}$ ?",
+       "answer": 0.25,
+       "tol": 0,
+       "explain": "$x-4=(\\sqrt x-2)(\\sqrt x+2)$, ולכן השבר הוא $\\frac{1}{\\sqrt x+2}\\to\\frac14=0.25$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>4</mn></mrow></msub><mfrac><mrow><msqrt><mi>x</mi></msqrt><mo>−</mo><mn>2</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to4}\\frac{\\sqrt x-2}{x-4}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>−</mo><mn>4</mn><mo>=</mo><mo stretchy=\"false\">(</mo><msqrt><mi>x</mi></msqrt><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msqrt><mi>x</mi></msqrt><mo>+</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">x-4=(\\sqrt x-2)(\\sqrt x+2)</annotation></semantics></math></span>, ולכן השבר הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mrow><msqrt><mi>x</mi></msqrt><mo>+</mo><mn>2</mn></mrow></mfrac><mo>→</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>0.25</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{\\sqrt x+2}\\to\\frac14=0.25</annotation></semantics></math></span>."
+      },
+      "recap": "x−4 הוא הפרש ריבועים של √x ו-2",
+      "recapHtml": "x−4 הוא הפרש ריבועים של √x ו-2"
+     },
+     {
+      "id": "C04-Q3",
+      "question": "מהו $\\lim_{x\\to1}\\frac{x^3-1}{x-1}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "לא קיים",
+        "type": "text",
+        "html": "לא קיים"
+       },
+       {
+        "id": "d",
+        "value": "$3$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "$x^3-1=(x-1)(x^2+x+1)$, ולכן השבר הוא $x^2+x+1\\to$ **$3$**.",
+      "recap": "הפרש חזקות שלישיות",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>1</mn></mrow></msub><mfrac><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to1}\\frac{x^3-1}{x-1}</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">x^3-1=(x-1)(x^2+x+1)</annotation></semantics></math></span>, ולכן השבר הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>→</mo></mrow><annotation encoding=\"application/x-tex\">x^2+x+1\\to</annotation></semantics></math></span> <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span></strong>.",
+      "recapHtml": "הפרש חזקות שלישיות"
+     },
+     {
+      "bankId": "20B-C-Q4b",
+      "recap": "0/0 עם הפרש שורשים: כפל בצמוד, צמצום x−2 ← 1/8",
+      "recapHtml": "0/0 עם הפרש שורשים: כפל בצמוד, צמצום x−2 ← 1/8"
+     },
+     {
+      "bankId": "25B-B-Q4a",
+      "recap": "צמוד במונה וגם במכנה, צמצום 2−x ← 3",
+      "recapHtml": "צמוד במונה וגם במכנה, צמצום 2−x ← 3"
+     },
+     {
+      "id": "C04-Q6",
+      "question": "מהו $\\lim_{x\\to2}\\frac{x+2}{x-2}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "לא קיים: משמאל $-\\infty$ ומימין $+\\infty$",
+        "type": "text",
+        "html": "לא קיים: משמאל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span> ומימין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$+\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "זו צורה $\\frac40$, לא $\\frac00$. משמאל המכנה שלילי וקטן: $-\\infty$. מימין: $+\\infty$. הגבולות החד-צדדיים שונים, ולכן **הגבול לא קיים**.",
+      "recap": "c/0: בודקים סימן מכל צד",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>2</mn></mrow></msub><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to2}\\frac{x+2}{x-2}</annotation></semantics></math></span> ?",
+      "explanationHtml": "זו צורה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>4</mn><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac40</annotation></semantics></math></span>, לא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>0</mn><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac00</annotation></semantics></math></span>. משמאל המכנה שלילי וקטן: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span>. מימין: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>. הגבולות החד-צדדיים שונים, ולכן <strong>הגבול לא קיים</strong>.",
+      "recapHtml": "c/0: בודקים סימן מכל צד"
+     }
+    ]
+   },
+   {
+    "id": "C05",
+    "order": 5,
+    "icon": "♾️",
+    "title": "מבוא לאנליזה: גבולות באינסוף",
+    "goal": "לחשב גבולות ב-±∞, לטפל בשורשים ב-−∞ ולמצוא פרמטרים לפי גבול נתון.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>→</mo><mo>±</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">x\\to\\pm\\infty</annotation></semantics></math></span> עובדים כמו בסדרות: מחלקים בחזקה המובילה.</p>\n<div class=\"lesson-rule\">🔑 <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">\\sqrt{x^2}=|x|</annotation></semantics></math></span>. כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>→</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">x\\to-\\infty</annotation></semantics></math></span>, <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mo>−</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">|x|=-x</annotation></semantics></math></span>. לכן הוצאת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> מתוך שורש ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span> מוסיפה מינוס.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></msqrt><mi>x</mi></mfrac><mo>=</mo><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi><msqrt><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></mrow></msqrt></mrow><mi>x</mi></mfrac><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to-\\infty}\\frac{\\sqrt{x^2+1}}{x}=\\lim_{x\\to-\\infty}\\frac{|x|\\sqrt{1+\\frac{1}{x^2}}}{x}=-1</annotation></semantics></math></span>, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><mi>x</mi></mfrac><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{|x|}{x}=-1</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;0</annotation></semantics></math></span>.</div>\n<h3>מציאת פרמטרים</h3>\n<p>אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mrow><mo fence=\"true\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>a</mi><mi>x</mi><mo>−</mo><mi>b</mi><mo fence=\"true\">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to\\infty}\\left(f(x)-ax-b\\right)=0</annotation></semantics></math></span>, אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mi>lim</mi><mo>⁡</mo><mfrac><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">a=\\lim\\frac{f(x)}{x}</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi><mo>=</mo><mi>lim</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>a</mi><mi>x</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">b=\\lim\\left(f(x)-ax\\right)</annotation></semantics></math></span>. דרך אחרת: מביאים למכנה משותף ודורשים שהמקדמים של החזקות הגבוהות במונה יתאפסו.</p>\n<div class=\"lesson-trap\">⚠️ <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi></mrow></msqrt><mo>−</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\sqrt{x^2+6x}-x</annotation></semantics></math></span> ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span> היא צורה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty-\\infty</annotation></semantics></math></span> (צמוד), אבל ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span> היא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi><mo>+</mo><mi mathvariant=\"normal\">∞</mi><mo>=</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty+\\infty=\\infty</annotation></semantics></math></span>.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C05-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to\\infty}\\frac{2x^2-x}{5x^2+3}$ ?",
+       "answer": 0.4,
+       "tol": 0,
+       "explain": "אותה מעלה: $\\frac25=0.4$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi></mrow><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to\\infty}\\frac{2x^2-x}{5x^2+3}</annotation></semantics></math></span> ?",
+       "explainHtml": "אותה מעלה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>0.4</mn></mrow><annotation encoding=\"application/x-tex\">\\frac25=0.4</annotation></semantics></math></span>."
+      },
+      "recap": "יחס המקדמים המובילים",
+      "recapHtml": "יחס המקדמים המובילים"
+     },
+     {
+      "id": "C05-Q2",
+      "question": "מהו $\\lim_{x\\to-\\infty}\\frac{\\sqrt{x^2+4}}{2x}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\frac12$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac12</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$-\\frac12$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$-\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">-\\infty</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "$\\sqrt{x^2+4}=|x|\\sqrt{1+\\frac4{x^2}}$, ו-$\\frac{|x|}{2x}=-\\frac12$ עבור $x<0$. לכן **$-\\frac12$**. $\\frac12$ הוא הגבול ב-$+\\infty$.",
+      "recap": "ב-−∞: √(x²)=−x",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow></msqrt><mrow><mn>2</mn><mi>x</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to-\\infty}\\frac{\\sqrt{x^2+4}}{2x}</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow></msqrt><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi><msqrt><mrow><mn>1</mn><mo>+</mo><mfrac><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></mrow></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sqrt{x^2+4}=|x|\\sqrt{1+\\frac4{x^2}}</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{|x|}{2x}=-\\frac12</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x&lt;0</annotation></semantics></math></span>. לכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12</annotation></semantics></math></span></strong>. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac12</annotation></semantics></math></span> הוא הגבול ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">+\\infty</annotation></semantics></math></span>.",
+      "recapHtml": "ב-−∞: √(x²)=−x"
+     },
+     {
+      "id": "C05-Q3",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+6x}-x\\right)$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "צמוד: $\\frac{6x}{\\sqrt{x^2+6x}+x}=\\frac{6}{\\sqrt{1+\\frac6x}+1}\\to3$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mo>+</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mrow><mo fence=\"true\">(</mo><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi></mrow></msqrt><mo>−</mo><mi>x</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+6x}-x\\right)</annotation></semantics></math></span> ?",
+       "explainHtml": "צמוד: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>6</mn><mi>x</mi></mrow><mrow><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi></mrow></msqrt><mo>+</mo><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mn>6</mn><mrow><msqrt><mrow><mn>1</mn><mo>+</mo><mfrac><mn>6</mn><mi>x</mi></mfrac></mrow></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{6x}{\\sqrt{x^2+6x}+x}=\\frac{6}{\\sqrt{1+\\frac6x}+1}\\to3</annotation></semantics></math></span>."
+      },
+      "recap": "∞−∞ עם שורש: צמוד",
+      "recapHtml": "∞−∞ עם שורש: צמוד"
+     },
+     {
+      "bankId": "19A-A-Q5a",
+      "recap": "צמוד במכנה, ואז חלוקה ב-√x ← √2",
+      "recapHtml": "צמוד במכנה, ואז חלוקה ב-√x ← √2"
+     },
+     {
+      "bankId": "19B-A-Q5a",
+      "recap": "צמוד, ואז √(x²)=|x|=−x ב-−∞ ← −2",
+      "recapHtml": "צמוד, ואז √(x²)=|x|=−x ב-−∞ ← −2"
+     },
+     {
+      "bankId": "21A-B-Q2a",
+      "recap": "מכנה משותף: מקדם x³ מתאפס (a=−1), ואז מקדם x² (b=a) ← a=b=−1",
+      "recapHtml": "מכנה משותף: מקדם x³ מתאפס (a=−1), ואז מקדם x² (b=a) ← a=b=−1"
+     }
+    ]
+   },
+   {
+    "id": "C06",
+    "order": 6,
+    "icon": "📐",
+    "title": "מבוא לאנליזה: גבולות טריגונומטריים",
+    "goal": "להשתמש בגבול sin x/x והמסקנות שלו, ובכלל חסומה כפול אפס.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<div class=\"lesson-formula\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{\\sin x}{x}=1</annotation></semantics></math></span></div>\n<p>ההוכחה בסנדוויץ': ליד <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> מתקיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo>≤</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\cos x\\le\\frac{\\sin x}{x}\\le1</annotation></semantics></math></span>, ושני הצדדים שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>.</p>\n<h3>מסקנות</h3>\n<ul>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>k</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mi>x</mi></mfrac><mo>=</mo><mi>k</mi><mo>⋅</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>k</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>k</mi><mi>x</mi></mrow></mfrac><mo>→</mo><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin(kx)}{x}=k\\cdot\\frac{\\sin(kx)}{kx}\\to k</annotation></semantics></math></span>.</li>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>⋅</mo><mfrac><mn>1</mn><mrow><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\tan x}{x}=\\frac{\\sin x}{x}\\cdot\\frac{1}{\\cos x}\\to1</annotation></semantics></math></span>.</li>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo>=</mo><mn>2</mn><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mfrac><mi>x</mi><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">1-\\cos x=2\\sin^2\\frac x2</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>→</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1-\\cos x}{x^2}\\to\\frac12</annotation></semantics></math></span>.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>5</mn><mi>x</mi></mrow><mrow><mi>sin</mi><mo>⁡</mo><mn>3</mn><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>5</mn><mi>x</mi></mrow><mrow><mn>5</mn><mi>x</mi></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mrow><mi>sin</mi><mo>⁡</mo><mn>3</mn><mi>x</mi></mrow></mfrac><mo>⋅</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>→</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin5x}{\\sin3x}=\\frac{\\sin5x}{5x}\\cdot\\frac{3x}{\\sin3x}\\cdot\\frac53\\to\\frac53</annotation></semantics></math></span>.</div>\n<div class=\"lesson-rule\">🔑 חסומה כפול שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\sin\\frac1x\\to0</annotation></semantics></math></span> כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\to0</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin x}{x}\\to1</annotation></semantics></math></span> רק כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\to0</annotation></semantics></math></span>. כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">x\\to\\infty</annotation></semantics></math></span> הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> (חסומה חלקי ששואפת לאינסוף).</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C06-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to0}\\frac{\\sin6x}{2x}$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$\\frac{\\sin6x}{2x}=3\\cdot\\frac{\\sin6x}{6x}\\to3$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>6</mn><mi>x</mi></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{\\sin6x}{2x}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>6</mn><mi>x</mi></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><mo>=</mo><mn>3</mn><mo>⋅</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>6</mn><mi>x</mi></mrow><mrow><mn>6</mn><mi>x</mi></mrow></mfrac><mo>→</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin6x}{2x}=3\\cdot\\frac{\\sin6x}{6x}\\to3</annotation></semantics></math></span>."
+      },
+      "recap": "sin(kx)/x → k",
+      "recapHtml": "sin(kx)/x → k"
+     },
+     {
+      "id": "C06-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to0}\\frac{1-\\cos4x}{x^2}$ ?",
+       "answer": 8,
+       "tol": 0,
+       "explain": "$1-\\cos4x=2\\sin^22x$, ולכן $\\frac{2\\sin^22x}{x^2}=2\\cdot4\\cdot\\left(\\frac{\\sin2x}{2x}\\right)^2\\to8$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mn>4</mn><mi>x</mi></mrow><msup><mi>x</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{1-\\cos4x}{x^2}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>2</mn><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mn>2</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">1-\\cos4x=2\\sin^22x</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mn>2</mn><mi>x</mi></mrow><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><msup><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mn>2</mn><mi>x</mi></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mn>2</mn></msup><mo>→</mo><mn>8</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{2\\sin^22x}{x^2}=2\\cdot4\\cdot\\left(\\frac{\\sin2x}{2x}\\right)^2\\to8</annotation></semantics></math></span>."
+      },
+      "recap": "1−cos(kx)=2sin²(kx/2)",
+      "recapHtml": "1−cos(kx)=2sin²(kx/2)"
+     },
+     {
+      "id": "C06-Q3",
+      "question": "מהו $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "לא קיים",
+        "type": "text",
+        "html": "לא קיים"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "$|\\sin x|\\le1$ ו-$\\frac1x\\to0$, ולכן **$0$**. הגבול $1$ הוא ב-$x\\to0$ בלבד.",
+      "recap": "sin x/x → 1 רק ב-0",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to\\infty}\\frac{\\sin x}{x}</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>sin</mi><mo>⁡</mo><mi>x</mi><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">|\\sin x|\\le1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac1x\\to0</annotation></semantics></math></span>, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>. הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> הוא ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x\\to0</annotation></semantics></math></span> בלבד.",
+      "recapHtml": "sin x/x → 1 רק ב-0"
+     },
+     {
+      "id": "C06-Q4",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{x\\to0}\\frac{\\tan x-\\sin x}{x^3}$ ?",
+       "answer": 0.5,
+       "tol": 0,
+       "explain": "$\\tan x-\\sin x=\\tan x(1-\\cos x)$. לכן $\\frac{\\tan x}{x}\\cdot\\frac{1-\\cos x}{x^2}\\to1\\cdot\\frac12=0.5$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><msup><mi>x</mi><mn>3</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}\\frac{\\tan x-\\sin x}{x^3}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi><mo>=</mo><mi>tan</mi><mo>⁡</mo><mi>x</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\tan x-\\sin x=\\tan x(1-\\cos x)</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>⋅</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>→</mo><mn>1</mn><mo>⋅</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>0.5</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\tan x}{x}\\cdot\\frac{1-\\cos x}{x^2}\\to1\\cdot\\frac12=0.5</annotation></semantics></math></span>."
+      },
+      "recap": "מוציאים tan x כגורם משותף",
+      "recapHtml": "מוציאים tan x כגורם משותף"
+     },
+     {
+      "id": "C06-Q5",
+      "question": "מהו $\\lim_{x\\to0}x^2\\sin\\frac1x$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "לא קיים, כי $\\sin\\frac1x$ אין גבול",
+        "type": "text",
+        "html": "לא קיים, כי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sin\\frac1x</annotation></semantics></math></span> אין גבול"
+       },
+       {
+        "id": "c",
+        "value": "$\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "$x^2\\to0$ ו-$\\left|\\sin\\frac1x\\right|\\le1$: חסומה כפול שואפת ל-$0$, ולכן **$0$**.",
+      "recap": "חסומה כפול 0",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><msup><mi>x</mi><mn>2</mn></msup><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}x^2\\sin\\frac1x</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x^2\\to0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo fence=\"true\">∣</mo><mi>sin</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo fence=\"true\">∣</mo></mrow><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\left|\\sin\\frac1x\\right|\\le1</annotation></semantics></math></span>: חסומה כפול שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>.",
+      "recapHtml": "חסומה כפול 0"
+     },
+     {
+      "bankId": "21A-B-Q3a",
+      "recap": "צמוד במונה, ואז sin(x/2)/(x/2) → 1 ← 1/2",
+      "recapHtml": "צמוד במונה, ואז sin(x/2)/(x/2) → 1 ← 1/2"
+     }
+    ]
+   },
+   {
+    "id": "C07",
+    "order": 7,
+    "icon": "ℯ",
+    "title": "מבוא לאנליזה: צורת 1 בחזקת אינסוף בפונקציות",
+    "goal": "לחשב גבולות מהצורה 1 בחזקת אינסוף בעזרת המספר e.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<div class=\"lesson-formula\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>x</mi></msup><mo>=</mo><mi>e</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>t</mi><mo>→</mo><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mn>1</mn><mo>+</mo><mi>t</mi><msup><mo stretchy=\"false\">)</mo><mfrac><mn>1</mn><mi>t</mi></mfrac></msup><mo>=</mo><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to\\infty}\\left(1+\\frac1x\\right)^{x}=e,\\qquad\\lim_{t\\to0}(1+t)^{\\frac1t}=e</annotation></semantics></math></span></div>\n<div class=\"lesson-rule\">🔑 אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">f(x)\\to1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">g(x)\\to\\infty</annotation></semantics></math></span>, אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>lim</mi><mo>⁡</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><msup><mo stretchy=\"false\">)</mo><mrow><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>lim</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mn>1</mn><mo fence=\"true\">)</mo></mrow><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\lim f(x)^{g(x)}=e^{\\lim\\left(f(x)-1\\right)g(x)}</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mn>1</mn><mo>+</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi><msup><mo stretchy=\"false\">)</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}(1+\\sin x)^{\\frac1x}</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>f</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>g</mi><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><mi>x</mi></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">(f-1)g=\\frac{\\sin x}{x}\\to1</annotation></semantics></math></span>, ולכן הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi><msup><mo stretchy=\"false\">)</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}(\\cos x)^{\\frac{1}{x^2}}</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>⋅</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>→</mo><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">(\\cos x-1)\\cdot\\frac{1}{x^2}\\to-\\frac12</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{-\\frac12}</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ מחשבים את הגבול של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>f</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">(f-1)g</annotation></semantics></math></span>, ולא של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mo>⋅</mo><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">f\\cdot g</annotation></semantics></math></span>. הטעות הנפוצה היא לשכוח את ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C07-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{x\\to0}(1+2x)^{\\frac1x}=e^k$. מהו $k$ ?",
+       "answer": 2,
+       "tol": 0,
+       "explain": "$(f-1)g=2x\\cdot\\frac1x=2$, ולכן $k=2$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>x</mi><msup><mo stretchy=\"false\">)</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></msup><mo>=</mo><msup><mi>e</mi><mi>k</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}(1+2x)^{\\frac1x}=e^k</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>f</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>g</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>⋅</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">(f-1)g=2x\\cdot\\frac1x=2</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k=2</annotation></semantics></math></span>."
+      },
+      "recap": "(f−1)·g",
+      "recapHtml": "(f−1)·g"
+     },
+     {
+      "id": "C07-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{x\\to\\infty}\\left(\\frac{x+1}{x-2}\\right)^x=e^k$. מהו $k$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$\\frac{x+1}{x-2}-1=\\frac{3}{x-2}$, ו-$\\frac{3x}{x-2}\\to3$. לכן $k=3$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>x</mi></msup><mo>=</mo><msup><mi>e</mi><mi>k</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to\\infty}\\left(\\frac{x+1}{x-2}\\right)^x=e^k</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mfrac><mn>3</mn><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{x+1}{x-2}-1=\\frac{3}{x-2}</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow></mfrac><mo>→</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{3x}{x-2}\\to3</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">k=3</annotation></semantics></math></span>."
+      },
+      "recap": "מפרידים 1 מהבסיס",
+      "recapHtml": "מפרידים 1 מהבסיס"
+     },
+     {
+      "id": "C07-Q3",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{x\\to0}(\\cos2x)^{\\frac{1}{x^2}}=e^k$. מהו $k$ ?",
+       "answer": -2,
+       "tol": 0,
+       "explain": "$(\\cos2x-1)\\cdot\\frac{1}{x^2}=-\\frac{2\\sin^2x}{x^2}\\to-2$, ולכן $k=-2$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>x</mi><msup><mo stretchy=\"false\">)</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></msup><mo>=</mo><msup><mi>e</mi><mi>k</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{x\\to0}(\\cos2x)^{\\frac{1}{x^2}}=e^k</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>cos</mi><mo>⁡</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>⋅</mo><mfrac><mn>1</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mn>2</mn><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>x</mi></mrow><msup><mi>x</mi><mn>2</mn></msup></mfrac><mo>→</mo><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">(\\cos2x-1)\\cdot\\frac{1}{x^2}=-\\frac{2\\sin^2x}{x^2}\\to-2</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k=-2</annotation></semantics></math></span>."
+      },
+      "recap": "cos(2x)−1=−2sin²x",
+      "recapHtml": "cos(2x)−1=−2sin²x"
+     },
+     {
+      "bankId": "23S-C-Q4a",
+      "recap": "צורת $1^\\infty$: הבסיס $1+\\frac{8x-3}{x^2-3x+7}$, והמכפלה עם $2x$ שואפת ל-16, ולכן $e^{16}$",
+      "recapHtml": "צורת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span>: הבסיס <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>8</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">1+\\frac{8x-3}{x^2-3x+7}</annotation></semantics></math></span>, והמכפלה עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">2x</annotation></semantics></math></span> שואפת ל-16, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>16</mn></msup></mrow><annotation encoding=\"application/x-tex\">e^{16}</annotation></semantics></math></span>"
+     },
+     {
+      "bankId": "24A-A-Q3a",
+      "recap": "צורת $1^\\infty$: $\\frac{-\\tan x}{\\sin2x}\\to-\\frac12$, ולכן $e^{-1/2}$",
+      "recapHtml": "צורת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mo>−</mo><mi>tan</mi><mo>⁡</mo><mi>x</mi></mrow><mrow><mi>sin</mi><mo>⁡</mo><mn>2</mn><mi>x</mi></mrow></mfrac><mo>→</mo><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{-\\tan x}{\\sin2x}\\to-\\frac12</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{-1/2}</annotation></semantics></math></span>"
+     }
+    ]
+   },
+   {
+    "id": "C08",
+    "order": 8,
+    "icon": "🏆",
+    "title": "מבחן מסכם: גבולות של פונקציות מהמבחנים",
+    "goal": "לפתור עד הסוף שאלות מבחן על גבולות של פונקציות: צמוד, פרמטרים ו-1 בחזקת אינסוף.",
+    "source": "ai-verified",
+    "boss": true,
+    "lesson": {
+     "html": "\n<p>חמש שאלות מבחן אמיתיות. רשימת בדיקה:</p>\n<ul>\n<li>קודם מציבים. מספר: סיימתם. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>0</mn><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac00</annotation></semantics></math></span>: פירוק או צמוד. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>c</mi><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac c0</annotation></semantics></math></span>: בודקים צדדים.</li>\n<li>שורשים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>±</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\pm\\infty</annotation></semantics></math></span>: צמוד, ואז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">\\sqrt{x^2}=|x|</annotation></semantics></math></span> עם הסימן הנכון.</li>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\sin</annotation></semantics></math></span> קטן: מכינים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>u</mi></mrow><mi>u</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin u}{u}</annotation></semantics></math></span> עם אותו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi></mrow><annotation encoding=\"application/x-tex\">u</annotation></semantics></math></span> במונה ובמכנה.</li>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span>: ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mi>lim</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>f</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>g</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{\\lim(f-1)g}</annotation></semantics></math></span>.</li>\n<li>פרמטרים: דורשים שהחזקות הגבוהות יתאפסו, ואז משווים את הגבול שנשאר.</li>\n</ul>\n<div class=\"lesson-trap\">⚠️ בשאלת פרמטרים, כתבו למה הגבול לא קיים בשאר הערכים. זה חלק מהתשובה.</div>\n"
+    },
+    "questions": [
+     {
+      "bankId": "20B-A-Q4a",
+      "recap": "צמוד: המונה (1+b)x²+ax, ולכן b=−1, ואז a/2=3 ← a=6",
+      "recapHtml": "צמוד: המונה (1+b)x²+ax, ולכן b=−1, ואז a/2=3 ← a=6"
+     },
+     {
+      "bankId": "24B-B-Q4b",
+      "recap": "מכנה משותף: מקדם x⁴ מתאפס ← a=3, והשאר שואף ל-0 ← b=0",
+      "recapHtml": "מכנה משותף: מקדם x⁴ מתאפס ← a=3, והשאר שואף ל-0 ← b=0"
+     },
+     {
+      "bankId": "20A-A-Q3a",
+      "recap": "צורת $1^\\infty$: $\\frac{\\cos x-1}{\\sin^22x}\\to-\\frac18$, ולכן $e^{-1/8}$",
+      "recapHtml": "צורת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>cos</mi><mo>⁡</mo><mi>x</mi><mo>−</mo><mn>1</mn></mrow><mrow><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mn>2</mn><mi>x</mi></mrow></mfrac><mo>→</mo><mo>−</mo><mfrac><mn>1</mn><mn>8</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\cos x-1}{\\sin^22x}\\to-\\frac18</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>8</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{-1/8}</annotation></semantics></math></span>"
+     },
+     {
+      "bankId": "23A-B-Q5a",
+      "recap": "צורת $1^\\infty$: $\\frac{x-1}{\\sin(2x-2)}\\to\\frac12$, ולכן $\\sqrt e$",
+      "recapHtml": "צורת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow></mfrac><mo>→</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{x-1}{\\sin(2x-2)}\\to\\frac12</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><mi>e</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">\\sqrt e</annotation></semantics></math></span>"
+     },
+     {
+      "bankId": "19A-A-Q3a",
+      "recap": "צורת $1^\\infty$ עם צמוד: המעריך שואף ל-$-\\frac{1}{24}$, ולכן $e^{-1/24}$",
+      "recapHtml": "צורת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span> עם צמוד: המעריך שואף ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>24</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac{1}{24}</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>24</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{-1/24}</annotation></semantics></math></span>"
+     }
+    ]
+   }
+  ]
+ },
+ "ana_seq": {
+  "levels": [
+   {
+    "id": "C01",
+    "order": 1,
+    "icon": "📏",
+    "title": "מבוא לאנליזה: ממשיים, ערך מוחלט, sup ו-inf",
+    "goal": "לפתור אי-שוויונות עם ערך מוחלט ולמצוא סופרמום ואינפימום של קבוצה.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>הקורס <b>מבוא לאנליזה</b> פותח בקבוצות של מספרים ממשיים. שני כלים חוזרים בכל הקורס: ערך מוחלט, וחסמים של קבוצה.</p>\n<h3>ערך מוחלט כמרחק</h3>\n<p>הביטוי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|x-a|</annotation></semantics></math></span> הוא המרחק בין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span> על הציר. לכן:</p>\n<div class=\"lesson-formula\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>r</mi><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi>a</mi><mo>−</mo><mi>r</mi><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mi>a</mi><mo>+</mo><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">|x-a|&lt;r\\iff a-r&lt;x&lt;a+r</annotation></semantics></math></span></div>\n<p>ואי-שוויון המשולש: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>a</mi><mo>+</mo><mi>b</mi><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mi mathvariant=\"normal\">∣</mi><mi>a</mi><mi mathvariant=\"normal\">∣</mi><mo>+</mo><mi mathvariant=\"normal\">∣</mi><mi>b</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|a+b|\\le|a|+|b|</annotation></semantics></math></span>.</p>\n<h3>סופרמום ואינפימום</h3>\n<ul>\n<li><b>חסם מלעיל</b> של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math></span>: מספר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">a\\le M</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a\\in A</annotation></semantics></math></span>. לקבוצה חסומה יש הרבה חסמים כאלה.</li>\n<li><b>סופרמום</b> <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sup A</annotation></semantics></math></span>: החסם מלעיל <b>הקטן ביותר</b>. אם הוא שייך ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math></span> הוא גם המקסימום.</li>\n<li>אפיון שימושי: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">M=\\sup A</annotation></semantics></math></span> אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math></span> חסם מלעיל, ולכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon&gt;0</annotation></semantics></math></span> יש <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a\\in A</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>M</mi><mo>−</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">a&gt;M-\\varepsilon</annotation></semantics></math></span>.</li>\n<li>האינפימום <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>inf</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\inf A</annotation></semantics></math></span> מוגדר באותו אופן מלמטה.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo fence=\"true\">{</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>:</mo><mi>n</mi><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mo fence=\"true\">}</mo></mrow><mo>=</mo><mrow><mo fence=\"true\">{</mo><mn>0</mn><mo separator=\"true\">,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo separator=\"true\">,</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo separator=\"true\">,</mo><mo>…</mo><mtext> </mtext><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A=\\left\\{1-\\frac1n:n\\in\\mathbb{N}\\right\\}=\\left\\{0,\\frac12,\\frac23,\\dots\\right\\}</annotation></semantics></math></span>.<br>\nהאיבר הקטן ביותר הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> (עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n=1</annotation></semantics></math></span>), ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>inf</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mi>min</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\inf A=\\min A=0</annotation></semantics></math></span>.<br>\nכל האיברים קטנים מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ומתקרבים אליו כרצוננו, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sup A=1</annotation></semantics></math></span>, אבל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo mathvariant=\"normal\">∉</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">1\\notin A</annotation></semantics></math></span>: אין מקסימום.</div>\n<div class=\"lesson-trap\">⚠️ הסופרמום לא חייב להיות איבר של הקבוצה. \"יש סופרמום\" ו\"יש מקסימום\" הן שתי טענות שונות.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C01-Q1",
+      "question": "מהי קבוצת הפתרונות של $|x-3|<2$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$(-\\infty,1)\\cup(5,\\infty)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mi mathvariant=\"normal\">∞</mi><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>∪</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(-\\infty,1)\\cup(5,\\infty)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$(-1,5)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(-1,5)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$(1,5)$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,5)</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$(1,5]$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>5</mn><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">(1,5]</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "המרחק של $x$ מ-$3$ קטן מ-$2$, כלומר $3-2<x<3+2$: הקטע **$(1,5)$**. האיחוד של שתי הקרניים הוא הפתרון של $|x-3|>2$. בקטע $(-1,5)$ המרכז הוא $2$ ולא $3$. הקצה $5$ לא נכלל כי אי-השוויון חזק.",
+      "recap": "|x-a|<r פירושו a-r<x<a+r",
+      "questionHtml": "מהי קבוצת הפתרונות של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">|x-3|&lt;2</annotation></semantics></math></span> ?",
+      "explanationHtml": "המרחק של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span> קטן מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>, כלומר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>3</mn><mo>+</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">3-2&lt;x&lt;3+2</annotation></semantics></math></span>: הקטע <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,5)</annotation></semantics></math></span></strong>. האיחוד של שתי הקרניים הוא הפתרון של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>x</mi><mo>−</mo><mn>3</mn><mi mathvariant=\"normal\">∣</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">|x-3|&gt;2</annotation></semantics></math></span>. בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(-1,5)</annotation></semantics></math></span> המרכז הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> ולא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>. הקצה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span> לא נכלל כי אי-השוויון חזק.",
+      "recapHtml": "|x-a|&lt;r פירושו a-r&lt;x&lt;a+r"
+     },
+     {
+      "id": "C01-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו הערך הגדול ביותר של $x$ שמקיים $|2x+1|\\le7$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$-7\\le2x+1\\le7$, ולכן $-8\\le2x\\le6$ ו-$-4\\le x\\le3$. הערך הגדול ביותר הוא $3$, והוא נכלל כי אי-השוויון חלש.",
+       "promptHtml": "מהו הערך הגדול ביותר של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span> שמקיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">|2x+1|\\le7</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>7</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">-7\\le2x+1\\le7</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>8</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">-8\\le2x\\le6</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>4</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">-4\\le x\\le3</annotation></semantics></math></span>. הערך הגדול ביותר הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>, והוא נכלל כי אי-השוויון חלש."
+      },
+      "recap": "פותחים את הערך המוחלט לשני אי-שוויונות",
+      "recapHtml": "פותחים את הערך המוחלט לשני אי-שוויונות"
+     },
+     {
+      "id": "C01-Q3",
+      "question": "נתונה $A=\\left\\{\\frac{n}{n+1}:n\\in\\mathbb{N}\\right\\}$. מה נכון?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\sup A=1$ ו-$1\\notin A$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sup A=1</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo mathvariant=\"normal\">∉</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">1\\notin A</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$\\sup A=1=\\max A$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>1</mn><mo>=</mo><mi>max</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sup A=1=\\max A</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\sup A=\\frac12$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sup A=\\frac12</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$A$ לא חסומה מלעיל",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math></span> לא חסומה מלעיל"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "כל האיברים קטנים מ-$1$, והם מתקרבים ל-$1$ כרצוננו, ולכן **$\\sup A=1$**. אין $n$ עם $\\frac{n}{n+1}=1$, ולכן $1\\notin A$ ואין מקסימום. $\\frac12$ הוא דווקא האינפימום (והמינימום, עבור $n=1$).",
+      "recap": "הסופרמום הוא החסם הקטן ביותר, גם אם אינו שייך לקבוצה",
+      "questionHtml": "נתונה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo fence=\"true\">{</mo><mfrac><mi>n</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>:</mo><mi>n</mi><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A=\\left\\{\\frac{n}{n+1}:n\\in\\mathbb{N}\\right\\}</annotation></semantics></math></span>. מה נכון?",
+      "explanationHtml": "כל האיברים קטנים מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, והם מתקרבים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> כרצוננו, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sup A=1</annotation></semantics></math></span></strong>. אין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>n</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{n}{n+1}=1</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo mathvariant=\"normal\">∉</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">1\\notin A</annotation></semantics></math></span> ואין מקסימום. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac12</annotation></semantics></math></span> הוא דווקא האינפימום (והמינימום, עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n=1</annotation></semantics></math></span>).",
+      "recapHtml": "הסופרמום הוא החסם הקטן ביותר, גם אם אינו שייך לקבוצה"
+     },
+     {
+      "id": "C01-Q4",
+      "step": {
+       "type": "numeric",
+       "prompt": "נתונה $A=\\left\\{(-1)^n+\\frac1n:n\\in\\mathbb{N}\\right\\}$. מהו $\\sup A$ ?",
+       "answer": 1.5,
+       "tol": 0,
+       "explain": "עבור $n$ זוגי האיבר הוא $1+\\frac1n$, והגדול שבהם הוא ב-$n=2$: $1+\\frac12=1.5$. עבור $n$ אי-זוגי האיבר $-1+\\frac1n\\le0$. לכן $\\sup A=\\max A=1.5$.",
+       "promptHtml": "נתונה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo fence=\"true\">{</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>:</mo><mi>n</mi><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A=\\left\\{(-1)^n+\\frac1n:n\\in\\mathbb{N}\\right\\}</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\sup A</annotation></semantics></math></span> ?",
+       "explainHtml": "עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> זוגי האיבר הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">1+\\frac1n</annotation></semantics></math></span>, והגדול שבהם הוא ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n=2</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>1.5</mn></mrow><annotation encoding=\"application/x-tex\">1+\\frac12=1.5</annotation></semantics></math></span>. עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> אי-זוגי האיבר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>≤</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">-1+\\frac1n\\le0</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mi>max</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding=\"application/x-tex\">\\sup A=\\max A=1.5</annotation></semantics></math></span>."
+      },
+      "recap": "מפצלים לזוגיים ולאי-זוגיים",
+      "recapHtml": "מפצלים לזוגיים ולאי-זוגיים"
+     },
+     {
+      "id": "C01-Q5",
+      "question": "עבור אותה קבוצה $A=\\left\\{(-1)^n+\\frac1n\\right\\}$, מהו $\\inf A$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$0$, והוא המינימום",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, והוא המינימום"
+       },
+       {
+        "id": "b",
+        "value": "$-1$, והוא המינימום",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>, והוא המינימום"
+       },
+       {
+        "id": "c",
+        "value": "$-\\frac12$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$-1$, והוא לא שייך ל-$A$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>, והוא לא שייך ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "האיברים האי-זוגיים $-1+\\frac1n$ גדולים מ-$-1$ ומתקרבים אליו כרצוננו, ולכן **$\\inf A=-1$**. אף איבר לא שווה בדיוק ל-$-1$, ולכן אין מינימום. $0$ הוא רק האיבר עבור $n=1$.",
+      "recap": "האינפימום: החסם מלרע הגדול ביותר",
+      "questionHtml": "עבור אותה קבוצה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo fence=\"true\">{</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">}</mo></mrow></mrow><annotation encoding=\"application/x-tex\">A=\\left\\{(-1)^n+\\frac1n\\right\\}</annotation></semantics></math></span>, מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>inf</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">\\inf A</annotation></semantics></math></span> ?",
+      "explanationHtml": "האיברים האי-זוגיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">-1+\\frac1n</annotation></semantics></math></span> גדולים מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span> ומתקרבים אליו כרצוננו, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>inf</mi><mo>⁡</mo><mi>A</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\inf A=-1</annotation></semantics></math></span></strong>. אף איבר לא שווה בדיוק ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>, ולכן אין מינימום. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> הוא רק האיבר עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n=1</annotation></semantics></math></span>.",
+      "recapHtml": "האינפימום: החסם מלרע הגדול ביותר"
+     },
+     {
+      "id": "C01-Q6",
+      "question": "$M$ חסם מלעיל של $A$. מה צריך להוסיף כדי ש-$M=\\sup A$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$M\\in A$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">M\\in A</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "לכל $\\varepsilon>0$ קיים $a\\in A$ עם $a>M-\\varepsilon$",
+        "type": "text",
+        "html": "לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon&gt;0</annotation></semantics></math></span> קיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a\\in A</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>M</mi><mo>−</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">a&gt;M-\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "לכל $a\\in A$ מתקיים $a<M$",
+        "type": "text",
+        "html": "לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a\\in A</annotation></semantics></math></span> מתקיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">a&lt;M</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "קיים $\\varepsilon>0$ ו-$a\\in A$ עם $a>M-\\varepsilon$",
+        "type": "text",
+        "html": "קיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon&gt;0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">a\\in A</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>M</mi><mo>−</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">a&gt;M-\\varepsilon</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "הדרישה היא שאף מספר קטן מ-$M$ לא יהיה חסם: **לכל $\\varepsilon>0$ יש איבר מעל $M-\\varepsilon$**. השייכות $M\\in A$ הופכת אותו למקסימום, וזה לא הכרחי. התנאי $a<M$ רק אומר שוב ש-$M$ חסם. ה'קיים $\\varepsilon$' חלש מדי: הוא מתקיים גם לחסם גדול מדי.",
+      "recap": "sup: חסם, ואין חסם קטן ממנו",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math></span> חסם מלעיל של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math></span>. מה צריך להוסיף כדי ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi><mo>=</mo><mi>sup</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">M=\\sup A</annotation></semantics></math></span> ?",
+      "explanationHtml": "הדרישה היא שאף מספר קטן מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math></span> לא יהיה חסם: <strong>לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon&gt;0</annotation></semantics></math></span> יש איבר מעל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi><mo>−</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">M-\\varepsilon</annotation></semantics></math></span></strong>. השייכות <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">M\\in A</annotation></semantics></math></span> הופכת אותו למקסימום, וזה לא הכרחי. התנאי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">a&lt;M</annotation></semantics></math></span> רק אומר שוב ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math></span> חסם. ה'קיים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>' חלש מדי: הוא מתקיים גם לחסם גדול מדי.",
+      "recapHtml": "sup: חסם, ואין חסם קטן ממנו"
+     }
+    ]
+   },
+   {
+    "id": "C02",
+    "order": 2,
+    "icon": "🎯",
+    "title": "מבוא לאנליזה: הגדרת הגבול של סדרה",
+    "goal": "להבין את הגדרת ε-N, למצוא N עבור ε נתון, ולהכיר את הקשר בין התכנסות לחסימות.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>סדרה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">a_n</annotation></semantics></math></span> <b>מתכנסת</b> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L</annotation></semantics></math></span> אם מרגע מסוים כל האיברים קרובים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L</annotation></semantics></math></span> כמה שרוצים:</p>\n<div class=\"lesson-formula\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>N</mi><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>&gt;</mo><mi>N</mi><mo>:</mo><mtext> </mtext><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\forall\\varepsilon&gt;0\\ \\exists N\\ \\forall n&gt;N:\\ |a_n-L|&lt;\\varepsilon</annotation></semantics></math></span></div>\n<p>סדר הכמתים חשוב: קודם בוחרים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>, ורק אז מחפשים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> (שתלוי ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>).</p>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></mfrac><mo>→</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">a_n=\\frac{2n+1}{n}\\to2</annotation></semantics></math></span>.<br>\n<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mn>2</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">|a_n-2|=\\frac1n</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\frac1n&lt;\\varepsilon</annotation></semantics></math></span> כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mfrac><mn>1</mn><mi>ε</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">n&gt;\\frac1\\varepsilon</annotation></semantics></math></span>. לכן אפשר לבחור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi><mo>=</mo><mfrac><mn>1</mn><mi>ε</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">N=\\frac1\\varepsilon</annotation></semantics></math></span>.<br>\nלמשל עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0.01</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=0.01</annotation></semantics></math></span> מתאים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">N=100</annotation></semantics></math></span>.</div>\n<h3>עובדות בסיסיות</h3>\n<ul>\n<li>לסדרה מתכנסת יש גבול <b>יחיד</b>.</li>\n<li>כל סדרה מתכנסת <b>חסומה</b>.</li>\n</ul>\n<div class=\"lesson-trap\">⚠️ הכיוון ההפוך לא נכון: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">(-1)^n</annotation></semantics></math></span> חסומה אבל לא מתכנסת, כי היא קופצת בין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C02-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "$a_n=\\frac1n\\to0$. עבור $\\varepsilon=0.01$, מהו ה-$N$ הקטן ביותר כך ש-$|a_n|<\\varepsilon$ לכל $n>N$ ?",
+       "answer": 100,
+       "tol": 0,
+       "explain": "$\\frac1n<0.01\\iff n>100$. לכן $N=100$: לכל $n>100$ האיבר קטן מ-$0.01$, ו-$a_{100}=0.01$ עצמו כבר לא קטן ממש.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">a_n=\\frac1n\\to0</annotation></semantics></math></span>. עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0.01</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=0.01</annotation></semantics></math></span>, מהו ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> הקטן ביותר כך ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">|a_n|&lt;\\varepsilon</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">n&gt;N</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>&lt;</mo><mn>0.01</mn><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi>n</mi><mo>&gt;</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">\\frac1n&lt;0.01\\iff n&gt;100</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">N=100</annotation></semantics></math></span>: לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">n&gt;100</annotation></semantics></math></span> האיבר קטן מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0.01</mn></mrow><annotation encoding=\"application/x-tex\">0.01</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>100</mn></msub><mo>=</mo><mn>0.01</mn></mrow><annotation encoding=\"application/x-tex\">a_{100}=0.01</annotation></semantics></math></span> עצמו כבר לא קטן ממש."
+      },
+      "recap": "פותרים $|a_n-L|<\\varepsilon$ עבור $n$",
+      "recapHtml": "פותרים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">|a_n-L|&lt;\\varepsilon</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span>"
+     },
+     {
+      "id": "C02-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "$a_n=\\frac{n}{n+1}\\to1$. עבור $\\varepsilon=0.1$, מהו ה-$N$ הקטן ביותר כך ש-$|a_n-1|<\\varepsilon$ לכל $n>N$ ?",
+       "answer": 9,
+       "tol": 0,
+       "explain": "$|a_n-1|=\\frac{1}{n+1}<0.1\\iff n+1>10\\iff n>9$. לכן $N=9$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>n</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a_n=\\frac{n}{n+1}\\to1</annotation></semantics></math></span>. עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=0.1</annotation></semantics></math></span>, מהו ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> הקטן ביותר כך ש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">|a_n-1|&lt;\\varepsilon</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">n&gt;N</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>&lt;</mo><mn>0.1</mn><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi>n</mi><mo>+</mo><mn>1</mn><mo>&gt;</mo><mn>10</mn><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi>n</mi><mo>&gt;</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">|a_n-1|=\\frac{1}{n+1}&lt;0.1\\iff n+1&gt;10\\iff n&gt;9</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">N=9</annotation></semantics></math></span>."
+      },
+      "recap": "מחשבים את המרחק מהגבול ואז פותרים",
+      "recapHtml": "מחשבים את המרחק מהגבול ואז פותרים"
+     },
+     {
+      "id": "C02-Q3",
+      "question": "איזו טענה היא ההגדרה של $\\lim_{n\\to\\infty}a_n=L$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\exists N\\ \\forall\\varepsilon>0\\ \\forall n>N:\\ |a_n-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∃</mi><mi>N</mi><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>&gt;</mo><mi>N</mi><mo>:</mo><mtext> </mtext><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\exists N\\ \\forall\\varepsilon&gt;0\\ \\forall n&gt;N:\\ |a_n-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$\\exists\\varepsilon>0\\ \\exists N\\ \\forall n>N:\\ |a_n-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∃</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>N</mi><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>&gt;</mo><mi>N</mi><mo>:</mo><mtext> </mtext><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\exists\\varepsilon&gt;0\\ \\exists N\\ \\forall n&gt;N:\\ |a_n-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\forall\\varepsilon>0\\ \\exists N\\ \\forall n>N:\\ |a_n-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>N</mi><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>&gt;</mo><mi>N</mi><mo>:</mo><mtext> </mtext><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\forall\\varepsilon&gt;0\\ \\exists N\\ \\forall n&gt;N:\\ |a_n-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$\\forall\\varepsilon>0\\ \\forall N\\ \\exists n>N:\\ |a_n-L|<\\varepsilon$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>N</mi><mtext> </mtext><mi mathvariant=\"normal\">∃</mi><mi>n</mi><mo>&gt;</mo><mi>N</mi><mo>:</mo><mtext> </mtext><mi mathvariant=\"normal\">∣</mi><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><mi>L</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\forall\\varepsilon&gt;0\\ \\forall N\\ \\exists n&gt;N:\\ |a_n-L|&lt;\\varepsilon</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "ה-$N$ נבחר **אחרי** $\\varepsilon$ ותלוי בו, וכל האיברים מ-$N$ ואילך קרובים. אם $N$ נבחר לפני כל $\\varepsilon$, הסדרה הייתה קבועה מ-$N$ והלאה. '$\\exists\\varepsilon$' מתקיים לכל סדרה חסומה. האפשרות האחרונה (אינסוף איברים קרובים) מגדירה גבול חלקי, ו-$(-1)^n$ מקיימת אותה עם $L=1$.",
+      "recap": "לכל ε קיים N: הסדר קובע",
+      "questionHtml": "איזו טענה היא ההגדרה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}a_n=L</annotation></semantics></math></span> ?",
+      "explanationHtml": "ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> נבחר <strong>אחרי</strong> <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span> ותלוי בו, וכל האיברים מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> ואילך קרובים. אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> נבחר לפני כל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\varepsilon</annotation></semantics></math></span>, הסדרה הייתה קבועה מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> והלאה. '<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∃</mi><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">\\exists\\varepsilon</annotation></semantics></math></span>' מתקיים לכל סדרה חסומה. האפשרות האחרונה (אינסוף איברים קרובים) מגדירה גבול חלקי, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">(-1)^n</annotation></semantics></math></span> מקיימת אותה עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">L=1</annotation></semantics></math></span>.",
+      "recapHtml": "לכל ε קיים N: הסדר קובע"
+     },
+     {
+      "id": "C02-Q4",
+      "question": "מה נכון לגבי $a_n=(-1)^n$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "חסומה ולא מתכנסת",
+        "type": "text",
+        "html": "חסומה ולא מתכנסת"
+       },
+       {
+        "id": "b",
+        "value": "מתכנסת ל-$0$",
+        "type": "text",
+        "html": "מתכנסת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "לא חסומה",
+        "type": "text",
+        "html": "לא חסומה"
+       },
+       {
+        "id": "d",
+        "value": "מתכנסת ל-$1$",
+        "type": "text",
+        "html": "מתכנסת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "כל האיברים הם $1$ או $-1$, ולכן היא חסומה. איברים סמוכים רחוקים זה מזה ב-$2$, ולכן עבור $\\varepsilon=\\frac12$ אין $L$ שכל האיברים מ-$N$ ואילך קרובים אליו: **חסומה ולא מתכנסת**.",
+      "recap": "חסומה לא גוררת מתכנסת",
+      "questionHtml": "מה נכון לגבי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">a_n=(-1)^n</annotation></semantics></math></span> ?",
+      "explanationHtml": "כל האיברים הם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> או <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>, ולכן היא חסומה. איברים סמוכים רחוקים זה מזה ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>, ולכן עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ε</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\varepsilon=\\frac12</annotation></semantics></math></span> אין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L</annotation></semantics></math></span> שכל האיברים מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> ואילך קרובים אליו: <strong>חסומה ולא מתכנסת</strong>.",
+      "recapHtml": "חסומה לא גוררת מתכנסת"
+     },
+     {
+      "id": "C02-Q5",
+      "question": "איזו טענה נכונה?",
+      "options": [
+       {
+        "id": "a",
+        "value": "כל סדרה חסומה מתכנסת",
+        "type": "text",
+        "html": "כל סדרה חסומה מתכנסת"
+       },
+       {
+        "id": "b",
+        "value": "לסדרה מתכנסת יכולים להיות שני גבולות שונים",
+        "type": "text",
+        "html": "לסדרה מתכנסת יכולים להיות שני גבולות שונים"
+       },
+       {
+        "id": "c",
+        "value": "אם $a_n>0$ לכל $n$ ו-$a_n\\to L$, אז $L>0$",
+        "type": "text",
+        "html": "אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">a_n&gt;0</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>→</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">a_n\\to L</annotation></semantics></math></span>, אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">L&gt;0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "כל סדרה מתכנסת חסומה",
+        "type": "text",
+        "html": "כל סדרה מתכנסת חסומה"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "**סדרה מתכנסת חסומה**: מ-$N$ ואילך האיברים בקטע $(L-1,L+1)$, ולפניו יש רק מספר סופי של איברים. $(-1)^n$ מפריכה את הטענה השנייה. הגבול יחיד. $\\frac1n>0$ שואפת ל-$0$, ולכן במעבר לגבול אי-שוויון חזק הופך לחלש: $L\\ge0$.",
+      "recap": "מתכנסת ← חסומה, ובגבול > הופך ל-≥",
+      "questionHtml": "איזו טענה נכונה?",
+      "explanationHtml": "<strong>סדרה מתכנסת חסומה</strong>: מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> ואילך האיברים בקטע <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>L</mi><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mi>L</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(L-1,L+1)</annotation></semantics></math></span>, ולפניו יש רק מספר סופי של איברים. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">(-1)^n</annotation></semantics></math></span> מפריכה את הטענה השנייה. הגבול יחיד. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac1n&gt;0</annotation></semantics></math></span> שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, ולכן במעבר לגבול אי-שוויון חזק הופך לחלש: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">L\\ge0</annotation></semantics></math></span>.",
+      "recapHtml": "מתכנסת ← חסומה, ובגבול &gt; הופך ל-≥"
+     }
+    ]
+   },
+   {
+    "id": "C03",
+    "order": 3,
+    "icon": "➗",
+    "title": "מבוא לאנליזה: אריתמטיקה של גבולות",
+    "goal": "לחשב גבולות של מנות פולינומים והפרשי שורשים בעזרת חלוקה בחזקה המובילה וכפל בצמוד.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>→</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a_n\\to a</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">b_n\\to b</annotation></semantics></math></span> (שני גבולות סופיים), אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>±</mo><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mi>a</mi><mo>±</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">a_n\\pm b_n\\to a\\pm b</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mi>a</mi><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">a_nb_n\\to ab</annotation></semantics></math></span>, ואם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi><mo mathvariant=\"normal\">≠</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">b\\ne0</annotation></semantics></math></span> גם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>a</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub></mfrac><mo>→</mo><mfrac><mi>a</mi><mi>b</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{a_n}{b_n}\\to\\frac ab</annotation></semantics></math></span>.</p>\n<h3>מנה של פולינומים</h3>\n<p>מחלקים מונה ומכנה בחזקה הגבוהה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> במכנה. אז כל האיברים האחרים שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>:</p>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>3</mn><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><mrow><mn>2</mn><mo>−</mo><mfrac><mn>5</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac></mrow></mfrac><mo>→</mo><mfrac><mn>3</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{3n^2+n}{2n^2-5}=\\frac{3+\\frac1n}{2-\\frac{5}{n^2}}\\to\\frac32</annotation></semantics></math></span>.</div>\n<ul>\n<li>אותה מעלה: היחס בין המקדמים המובילים.</li>\n<li>מעלת המכנה גבוהה יותר: הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>.</li>\n<li>מעלת המונה גבוהה יותר: הסדרה שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>±</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\pm\\infty</annotation></semantics></math></span>.</li>\n</ul>\n<h3>הפרש שורשים: כפל בצמוד</h3>\n<div class=\"lesson-ex\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msqrt><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow></msqrt><mo>−</mo><mi>n</mi><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>−</mo><msup><mi>n</mi><mn>2</mn></msup></mrow><mrow><msqrt><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow></msqrt><mo>+</mo><mi>n</mi></mrow></mfrac><mo>=</mo><mfrac><mi>n</mi><mrow><msqrt><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow></msqrt><mo>+</mo><mi>n</mi></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><msqrt><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sqrt{n^2+n}-n=\\frac{(n^2+n)-n^2}{\\sqrt{n^2+n}+n}=\\frac{n}{\\sqrt{n^2+n}+n}=\\frac{1}{\\sqrt{1+\\frac1n}+1}\\to\\frac12</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty-\\infty</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi mathvariant=\"normal\">∞</mi><mi mathvariant=\"normal\">∞</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac\\infty\\infty</annotation></semantics></math></span> אינם מספרים. הם אומרים רק שצריך לפשט קודם. כללי האריתמטיקה עובדים רק עבור גבולות סופיים (ומכנה שגבולו אינו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>).</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C03-Q1",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{n\\to\\infty}\\frac{4n^3-n}{2n^3+7n^2}$ ?",
+       "answer": 2,
+       "tol": 0,
+       "explain": "אותה מעלה (3) במונה ובמכנה. מחלקים ב-$n^3$: $\\frac{4-\\frac{1}{n^2}}{2+\\frac7n}\\to\\frac42=2$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mn>4</mn><msup><mi>n</mi><mn>3</mn></msup><mo>−</mo><mi>n</mi></mrow><mrow><mn>2</mn><msup><mi>n</mi><mn>3</mn></msup><mo>+</mo><mn>7</mn><msup><mi>n</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{4n^3-n}{2n^3+7n^2}</annotation></semantics></math></span> ?",
+       "explainHtml": "אותה מעלה (3) במונה ובמכנה. מחלקים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>n</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">n^3</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>4</mn><mo>−</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac></mrow><mrow><mn>2</mn><mo>+</mo><mfrac><mn>7</mn><mi>n</mi></mfrac></mrow></mfrac><mo>→</mo><mfrac><mn>4</mn><mn>2</mn></mfrac><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{4-\\frac{1}{n^2}}{2+\\frac7n}\\to\\frac42=2</annotation></semantics></math></span>."
+      },
+      "recap": "אותה מעלה: יחס המקדמים המובילים",
+      "recapHtml": "אותה מעלה: יחס המקדמים המובילים"
+     },
+     {
+      "id": "C03-Q2",
+      "question": "מהו $\\lim_{n\\to\\infty}\\frac{n^2+1}{n^3-2}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$-\\frac12$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "מעלת המכנה (3) גדולה ממעלת המונה (2). מחלקים ב-$n^3$: $\\frac{\\frac1n+\\frac{1}{n^3}}{1-\\frac{2}{n^3}}\\to\\frac01=$ **$0$**. $-\\frac12$ הוא הערך ב-$n=0$ ולא הגבול.",
+      "recap": "מעלת מכנה גבוהה יותר: הגבול 0",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><mrow><msup><mi>n</mi><mn>3</mn></msup><mo>−</mo><mn>2</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{n^2+1}{n^3-2}</annotation></semantics></math></span> ?",
+      "explanationHtml": "מעלת המכנה (3) גדולה ממעלת המונה (2). מחלקים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>n</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">n^3</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>3</mn></msup></mfrac></mrow><mrow><mn>1</mn><mo>−</mo><mfrac><mn>2</mn><msup><mi>n</mi><mn>3</mn></msup></mfrac></mrow></mfrac><mo>→</mo><mfrac><mn>0</mn><mn>1</mn></mfrac><mo>=</mo></mrow><annotation encoding=\"application/x-tex\">\\frac{\\frac1n+\\frac{1}{n^3}}{1-\\frac{2}{n^3}}\\to\\frac01=</annotation></semantics></math></span> <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12</annotation></semantics></math></span> הוא הערך ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n=0</annotation></semantics></math></span> ולא הגבול.",
+      "recapHtml": "מעלת מכנה גבוהה יותר: הגבול 0"
+     },
+     {
+      "id": "C03-Q3",
+      "question": "מהו $\\lim_{n\\to\\infty}\\frac{2n^3}{n^2+1}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$2$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "מעלת המונה גבוהה יותר. מחלקים ב-$n^2$: $\\frac{2n}{1+\\frac{1}{n^2}}$, המונה שואף ל-$\\infty$ והמכנה ל-$1$, ולכן **$\\infty$**. $2$ היה נכון רק אם המעלות היו שוות.",
+      "recap": "מעלת מונה גבוהה יותר: ±∞",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mn>2</mn><msup><mi>n</mi><mn>3</mn></msup></mrow><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{2n^3}{n^2+1}</annotation></semantics></math></span> ?",
+      "explanationHtml": "מעלת המונה גבוהה יותר. מחלקים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">n^2</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>n</mi></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{2n}{1+\\frac{1}{n^2}}</annotation></semantics></math></span>, המונה שואף ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span> והמכנה ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span></strong>. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> היה נכון רק אם המעלות היו שוות.",
+      "recapHtml": "מעלת מונה גבוהה יותר: ±∞"
+     },
+     {
+      "id": "C03-Q4",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{n\\to\\infty}\\left(\\sqrt{n^2+4n}-n\\right)$ ?",
+       "answer": 2,
+       "tol": 0,
+       "explain": "כפל בצמוד: $\\frac{4n}{\\sqrt{n^2+4n}+n}=\\frac{4}{\\sqrt{1+\\frac4n}+1}\\to\\frac42=2$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mrow><mo fence=\"true\">(</mo><msqrt><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>n</mi></mrow></msqrt><mo>−</mo><mi>n</mi><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(\\sqrt{n^2+4n}-n\\right)</annotation></semantics></math></span> ?",
+       "explainHtml": "כפל בצמוד: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>4</mn><mi>n</mi></mrow><mrow><msqrt><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>n</mi></mrow></msqrt><mo>+</mo><mi>n</mi></mrow></mfrac><mo>=</mo><mfrac><mn>4</mn><mrow><msqrt><mrow><mn>1</mn><mo>+</mo><mfrac><mn>4</mn><mi>n</mi></mfrac></mrow></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mfrac><mn>4</mn><mn>2</mn></mfrac><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{4n}{\\sqrt{n^2+4n}+n}=\\frac{4}{\\sqrt{1+\\frac4n}+1}\\to\\frac42=2</annotation></semantics></math></span>."
+      },
+      "recap": "∞−∞ עם שורש: כופלים בצמוד",
+      "recapHtml": "∞−∞ עם שורש: כופלים בצמוד"
+     },
+     {
+      "bankId": "24B-B-Q3a",
+      "recap": "הפרש שני שורשים: כפל בצמוד, ואז חלוקה ב-n ← 3/2",
+      "recapHtml": "הפרש שני שורשים: כפל בצמוד, ואז חלוקה ב-n ← 3/2"
+     },
+     {
+      "id": "C03-Q6",
+      "question": "$a_n\\to\\infty$ ו-$b_n\\to\\infty$. מה אפשר לומר על $\\lim(a_n-b_n)$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "אי אפשר לדעת בלי פרטים נוספים",
+        "type": "text",
+        "html": "אי אפשר לדעת בלי פרטים נוספים"
+       },
+       {
+        "id": "b",
+        "value": "הגבול תמיד $0$",
+        "type": "text",
+        "html": "הגבול תמיד <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "הגבול תמיד $\\infty$",
+        "type": "text",
+        "html": "הגבול תמיד <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "הגבול לא קיים לעולם",
+        "type": "text",
+        "html": "הגבול לא קיים לעולם"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "זו צורה $\\infty-\\infty$, והתוצאה תלויה בסדרות: $(n+1)-n\\to1$, ‏$n^2-n\\to\\infty$, ‏$n-n\\to0$. לכן **אי אפשר לדעת** בלי לפשט.",
+      "recap": "∞−∞ אינו 0: צריך לפשט",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">a_n\\to\\infty</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">b_n\\to\\infty</annotation></semantics></math></span>. מה אפשר לומר על <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>lim</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><msub><mi>b</mi><mi>n</mi></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\lim(a_n-b_n)</annotation></semantics></math></span> ?",
+      "explanationHtml": "זו צורה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty-\\infty</annotation></semantics></math></span>, והתוצאה תלויה בסדרות: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>−</mo><mi>n</mi><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">(n+1)-n\\to1</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">n^2-n\\to\\infty</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>−</mo><mi>n</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n-n\\to0</annotation></semantics></math></span>. לכן <strong>אי אפשר לדעת</strong> בלי לפשט.",
+      "recapHtml": "∞−∞ אינו 0: צריך לפשט"
+     }
+    ]
+   },
+   {
+    "id": "C04",
+    "order": 4,
+    "icon": "🥪",
+    "title": "מבוא לאנליזה: חסומה כפול אפס וכלל הסנדוויץ'",
+    "goal": "לחשב גבולות בעזרת 'חסומה כפול שואפת ל-0' ובעזרת כלל הסנדוויץ'.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<h3>חסומה כפול שואפת לאפס</h3>\n<p>אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">b_n\\to0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>c</mi><mi>n</mi></msub><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">|c_n|\\le M</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span>, אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><msub><mi>c</mi><mi>n</mi></msub><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">b_nc_n\\to0</annotation></semantics></math></span>, גם כשל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>c</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">c_n</annotation></semantics></math></span> אין גבול.</p>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>⋅</mo><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{\\sin n}{n}=\\frac1n\\cdot\\sin n</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac1n\\to0</annotation></semantics></math></span> ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>sin</mi><mo>⁡</mo><mi>n</mi><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">|\\sin n|\\le1</annotation></semantics></math></span>, ולכן הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>.</div>\n<h3>כלל הסנדוויץ'</h3>\n<div class=\"lesson-rule\">🔑 אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>≤</mo><msub><mi>b</mi><mi>n</mi></msub><mo>≤</mo><msub><mi>c</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">a_n\\le b_n\\le c_n</annotation></semantics></math></span> (מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">N</annotation></semantics></math></span> מסוים), ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>→</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">a_n\\to L</annotation></semantics></math></span> וגם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>c</mi><mi>n</mi></msub><mo>→</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">c_n\\to L</annotation></semantics></math></span>, אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">b_n\\to L</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mroot><mrow><msup><mn>2</mn><mi>n</mi></msup><mo>+</mo><msup><mn>3</mn><mi>n</mi></msup></mrow><mi>n</mi></mroot></mrow><annotation encoding=\"application/x-tex\">\\sqrt[n]{2^n+3^n}</annotation></semantics></math></span>. האיבר הגדול הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">3^n</annotation></semantics></math></span>:<br>\n<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mo>=</mo><mroot><msup><mn>3</mn><mi>n</mi></msup><mi>n</mi></mroot><mo>≤</mo><mroot><mrow><msup><mn>2</mn><mi>n</mi></msup><mo>+</mo><msup><mn>3</mn><mi>n</mi></msup></mrow><mi>n</mi></mroot><mo>≤</mo><mroot><mrow><mn>2</mn><mo>⋅</mo><msup><mn>3</mn><mi>n</mi></msup></mrow><mi>n</mi></mroot><mo>=</mo><mn>3</mn><mroot><mn>2</mn><mi>n</mi></mroot></mrow><annotation encoding=\"application/x-tex\">3=\\sqrt[n]{3^n}\\le\\sqrt[n]{2^n+3^n}\\le\\sqrt[n]{2\\cdot3^n}=3\\sqrt[n]{2}</annotation></semantics></math></span>.<br>\n<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mroot><mn>2</mn><mi>n</mi></mroot><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sqrt[n]2\\to1</annotation></semantics></math></span>, ולכן שני הצדדים שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>, והגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ אי אפשר לכתוב <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>lim</mi><mo>⁡</mo><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mi>lim</mi><mo>⁡</mo><mi>sin</mi><mo>⁡</mo><mi>n</mi><mo>⋅</mo><mi>lim</mi><mo>⁡</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim\\frac{\\sin n}{n}=\\lim\\sin n\\cdot\\lim\\frac1n</annotation></semantics></math></span>: ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">\\sin n</annotation></semantics></math></span> אין גבול, וכלל המכפלה דורש ששני הגבולות קיימים.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C04-Q1",
+      "question": "מהו $\\lim_{n\\to\\infty}\\frac{n\\sin n}{n^2+1}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "לא קיים, כי ל-$\\sin n$ אין גבול",
+        "type": "text",
+        "html": "לא קיים, כי ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">\\sin n</annotation></semantics></math></span> אין גבול"
+       },
+       {
+        "id": "c",
+        "value": "$\\sin1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sin1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "כותבים $\\frac{n}{n^2+1}\\cdot\\sin n$. הגורם הראשון שואף ל-$0$, והשני חסום ב-$1$. לכן הגבול **$0$**. העובדה שאין גבול ל-$\\sin n$ לא מפריעה, כי לא משתמשים בכלל המכפלה.",
+      "recap": "שואפת ל-0 כפול חסומה ← 0",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mi>n</mi><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{n\\sin n}{n^2+1}</annotation></semantics></math></span> ?",
+      "explanationHtml": "כותבים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>n</mi><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac><mo>⋅</mo><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{n}{n^2+1}\\cdot\\sin n</annotation></semantics></math></span>. הגורם הראשון שואף ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, והשני חסום ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>. לכן הגבול <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>. העובדה שאין גבול ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">\\sin n</annotation></semantics></math></span> לא מפריעה, כי לא משתמשים בכלל המכפלה.",
+      "recapHtml": "שואפת ל-0 כפול חסומה ← 0"
+     },
+     {
+      "id": "C04-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{n\\to\\infty}\\sqrt[n]{5^n+4^n}$ ?",
+       "answer": 5,
+       "tol": 0,
+       "explain": "$5\\le\\sqrt[n]{5^n+4^n}\\le\\sqrt[n]{2\\cdot5^n}=5\\sqrt[n]2\\to5$. לפי הסנדוויץ' הגבול $5$: האיבר הגדול קובע.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mroot><mrow><msup><mn>5</mn><mi>n</mi></msup><mo>+</mo><msup><mn>4</mn><mi>n</mi></msup></mrow><mi>n</mi></mroot></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\sqrt[n]{5^n+4^n}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mo>≤</mo><mroot><mrow><msup><mn>5</mn><mi>n</mi></msup><mo>+</mo><msup><mn>4</mn><mi>n</mi></msup></mrow><mi>n</mi></mroot><mo>≤</mo><mroot><mrow><mn>2</mn><mo>⋅</mo><msup><mn>5</mn><mi>n</mi></msup></mrow><mi>n</mi></mroot><mo>=</mo><mn>5</mn><mroot><mn>2</mn><mi>n</mi></mroot><mo>→</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5\\le\\sqrt[n]{5^n+4^n}\\le\\sqrt[n]{2\\cdot5^n}=5\\sqrt[n]2\\to5</annotation></semantics></math></span>. לפי הסנדוויץ' הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span>: האיבר הגדול קובע."
+      },
+      "recap": "שורש n-י של סכום: האיבר הגדול קובע",
+      "recapHtml": "שורש n-י של סכום: האיבר הגדול קובע"
+     },
+     {
+      "id": "C04-Q3",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\frac{n}{n^2+k}$ ?",
+       "answer": 1,
+       "tol": 0,
+       "explain": "כל אחד מ-$n$ המחוברים בין $\\frac{n}{n^2+n}$ ל-$\\frac{n}{n^2+1}$. לכן $\\frac{n^2}{n^2+n}\\le\\text{sum}\\le\\frac{n^2}{n^2+1}$, ושני החסמים שואפים ל-$1$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mfrac><mi>n</mi><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>k</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\frac{n}{n^2+k}</annotation></semantics></math></span> ?",
+       "explainHtml": "כל אחד מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> המחוברים בין <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>n</mi><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{n}{n^2+n}</annotation></semantics></math></span> ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>n</mi><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{n}{n^2+1}</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msup><mi>n</mi><mn>2</mn></msup><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow></mfrac><mo>≤</mo><mtext>sum</mtext><mo>≤</mo><mfrac><msup><mi>n</mi><mn>2</mn></msup><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{n^2}{n^2+n}\\le\\text{sum}\\le\\frac{n^2}{n^2+1}</annotation></semantics></math></span>, ושני החסמים שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>."
+      },
+      "recap": "סכום של n מחוברים: חוסמים בקטן כפול n ובגדול כפול n",
+      "recapHtml": "סכום של n מחוברים: חוסמים בקטן כפול n ובגדול כפול n"
+     },
+     {
+      "bankId": "20A-A-Q2a",
+      "recap": "השבר שואף ל-0 ו-cos 2n חסום, ולכן המכפלה שואפת ל-0",
+      "recapHtml": "השבר שואף ל-0 ו-cos 2n חסום, ולכן המכפלה שואפת ל-0"
+     },
+     {
+      "id": "C04-Q5",
+      "question": "נתון $\\frac{n}{n+1}\\le b_n\\le\\frac{n+2}{n}$ לכל $n$. מה נכון?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$b_n\\to2$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">b_n\\to2</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$b_n\\to1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">b_n\\to1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "אי אפשר לדעת אם $b_n$ מתכנסת",
+        "type": "text",
+        "html": "אי אפשר לדעת אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">b_n</annotation></semantics></math></span> מתכנסת"
+       },
+       {
+        "id": "d",
+        "value": "$b_n$ לא חסומה",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">b_n</annotation></semantics></math></span> לא חסומה"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "שני החסמים שואפים ל-$1$, ולכן לפי הסנדוויץ' **$b_n\\to1$**. אם החסמים היו שואפים לגבולות שונים, אז באמת לא היה אפשר לדעת.",
+      "recap": "סנדוויץ': שני הצדדים לאותו גבול",
+      "questionHtml": "נתון <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>n</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>≤</mo><msub><mi>b</mi><mi>n</mi></msub><mo>≤</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{n}{n+1}\\le b_n\\le\\frac{n+2}{n}</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span>. מה נכון?",
+      "explanationHtml": "שני החסמים שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, ולכן לפי הסנדוויץ' <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">b_n\\to1</annotation></semantics></math></span></strong>. אם החסמים היו שואפים לגבולות שונים, אז באמת לא היה אפשר לדעת.",
+      "recapHtml": "סנדוויץ': שני הצדדים לאותו גבול"
+     }
+    ]
+   },
+   {
+    "id": "C05",
+    "order": 5,
+    "icon": "📈",
+    "title": "מבוא לאנליזה: סדרות מונוטוניות וחסומות",
+    "goal": "לבדוק מונוטוניות בעזרת הפרש או יחס, ולהשתמש במשפט 'מונוטונית וחסומה מתכנסת'.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<div class=\"lesson-rule\">🔑 <b>משפט:</b> סדרה עולה וחסומה מלעיל מתכנסת (לסופרמום של איבריה). סדרה יורדת וחסומה מלרע מתכנסת (לאינפימום).</div>\n<h3>איך בודקים מונוטוניות</h3>\n<ul>\n<li>ההפרש: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>a</mi><mi>n</mi></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">a_{n+1}-a_n\\ge0</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> פירושו שהסדרה עולה.</li>\n<li>היחס, כשכל האיברים חיוביים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><msub><mi>a</mi><mi>n</mi></msub></mfrac><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{a_{n+1}}{a_n}\\le1</annotation></semantics></math></span> פירושו שהסדרה יורדת.</li>\n</ul>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><msup><mn>2</mn><mi>n</mi></msup><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">a_n=\\frac{2^n}{n!}</annotation></semantics></math></span>. היחס <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><msub><mi>a</mi><mi>n</mi></msub></mfrac><mo>=</mo><mfrac><mn>2</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>≤</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{a_{n+1}}{a_n}=\\frac{2}{n+1}\\le1</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n\\ge1</annotation></semantics></math></span>, ולכן הסדרה יורדת. היא חיובית, כלומר חסומה מלרע ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>, ולכן מתכנסת.<br>\nאת הגבול מוצאים מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mfrac><mn>2</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><msub><mi>a</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">a_{n+1}=\\frac{2}{n+1}a_n</annotation></semantics></math></span>: במעבר לגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>=</mo><mn>0</mn><mo>⋅</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">L=0\\cdot L</annotation></semantics></math></span>, כלומר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">L=0</annotation></semantics></math></span>.</div>\n<p>סדרות שמוגדרות בנוסחת נסיגה (<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mi>n</mi></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">a_{n+1}=f(a_n)</annotation></semantics></math></span>) הן היישום המרכזי של המשפט. יש להן קורס נפרד: \"סדרות רקורסיביות והתכנסות\".</p>\n<div class=\"lesson-trap\">⚠️ צריך את שני התנאים. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">a_n=n</annotation></semantics></math></span> עולה ולא מתכנסת. <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">(-1)^n</annotation></semantics></math></span> חסומה ולא מתכנסת.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C05-Q1",
+      "question": "מה נכון לגבי $a_n=\\frac{n}{n+1}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "יורדת וחסומה מלרע, ולכן מתכנסת",
+        "type": "text",
+        "html": "יורדת וחסומה מלרע, ולכן מתכנסת"
+       },
+       {
+        "id": "b",
+        "value": "עולה ולא חסומה",
+        "type": "text",
+        "html": "עולה ולא חסומה"
+       },
+       {
+        "id": "c",
+        "value": "עולה וחסומה מלעיל ב-$1$, ולכן מתכנסת",
+        "type": "text",
+        "html": "עולה וחסומה מלעיל ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, ולכן מתכנסת"
+       },
+       {
+        "id": "d",
+        "value": "לא מונוטונית",
+        "type": "text",
+        "html": "לא מונוטונית"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "$a_{n+1}-a_n=\\frac{1}{(n+1)(n+2)}>0$, ולכן הסדרה **עולה**. וגם $\\frac{n}{n+1}<1$. עולה וחסומה מלעיל, ולכן מתכנסת (לגבול $1$).",
+      "recap": "הפרש חיובי: עולה; חסם: n/(n+1)<1",
+      "questionHtml": "מה נכון לגבי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>n</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">a_n=\\frac{n}{n+1}</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow></mfrac><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">a_{n+1}-a_n=\\frac{1}{(n+1)(n+2)}&gt;0</annotation></semantics></math></span>, ולכן הסדרה <strong>עולה</strong>. וגם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>n</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{n}{n+1}&lt;1</annotation></semantics></math></span>. עולה וחסומה מלעיל, ולכן מתכנסת (לגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>).",
+      "recapHtml": "הפרש חיובי: עולה; חסם: n/(n+1)&lt;1"
+     },
+     {
+      "id": "C05-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "$a_n=\\frac{3^n}{n!}$. מהו ה-$n$ הקטן ביותר שעבורו $a_{n+1}<a_n$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$\\frac{a_{n+1}}{a_n}=\\frac{3}{n+1}$, וזה קטן מ-$1$ כאשר $n>2$. לכן $n=3$. (עבור $n=2$ יש שוויון: $a_2=a_3=4.5$.) מכאן והלאה הסדרה יורדת.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><msup><mn>3</mn><mi>n</mi></msup><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">a_n=\\frac{3^n}{n!}</annotation></semantics></math></span>. מהו ה-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> הקטן ביותר שעבורו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>&lt;</mo><msub><mi>a</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">a_{n+1}&lt;a_n</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><msub><mi>a</mi><mi>n</mi></msub></mfrac><mo>=</mo><mfrac><mn>3</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{a_{n+1}}{a_n}=\\frac{3}{n+1}</annotation></semantics></math></span>, וזה קטן מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n&gt;2</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n=3</annotation></semantics></math></span>. (עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n=2</annotation></semantics></math></span> יש שוויון: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><msub><mi>a</mi><mn>3</mn></msub><mo>=</mo><mn>4.5</mn></mrow><annotation encoding=\"application/x-tex\">a_2=a_3=4.5</annotation></semantics></math></span>.) מכאן והלאה הסדרה יורדת."
+      },
+      "recap": "היחס $\\frac{a_{n+1}}{a_n}$ קטן מ-1",
+      "recapHtml": "היחס <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><msub><mi>a</mi><mi>n</mi></msub></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{a_{n+1}}{a_n}</annotation></semantics></math></span> קטן מ-1"
+     },
+     {
+      "id": "C05-Q3",
+      "question": "סדרה עולה וחסומה מלעיל. לאן היא מתכנסת?",
+      "options": [
+       {
+        "id": "a",
+        "value": "לסופרמום של קבוצת איבריה",
+        "type": "text",
+        "html": "לסופרמום של קבוצת איבריה"
+       },
+       {
+        "id": "b",
+        "value": "לאיבר הראשון שלה",
+        "type": "text",
+        "html": "לאיבר הראשון שלה"
+       },
+       {
+        "id": "c",
+        "value": "לאינפימום של קבוצת איבריה",
+        "type": "text",
+        "html": "לאינפימום של קבוצת איבריה"
+       },
+       {
+        "id": "d",
+        "value": "ל-$\\infty$",
+        "type": "text",
+        "html": "ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "האיברים עולים ומתקרבים לחסם הקטן ביותר שלהם, כלומר ל-**$\\sup$**. האיבר הראשון הוא דווקא האינפימום (והמינימום) של סדרה עולה. סדרה חסומה לא שואפת ל-$\\infty$.",
+      "recap": "עולה וחסומה ← הגבול הוא ה-sup",
+      "questionHtml": "סדרה עולה וחסומה מלעיל. לאן היא מתכנסת?",
+      "explanationHtml": "האיברים עולים ומתקרבים לחסם הקטן ביותר שלהם, כלומר ל-<strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sup</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\sup</annotation></semantics></math></span></strong>. האיבר הראשון הוא דווקא האינפימום (והמינימום) של סדרה עולה. סדרה חסומה לא שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>.",
+      "recapHtml": "עולה וחסומה ← הגבול הוא ה-sup"
+     },
+     {
+      "id": "C05-Q4",
+      "question": "$a_n=1+\\frac{1}{2^2}+\\frac{1}{3^2}+\\dots+\\frac{1}{n^2}$. מה נכון?",
+      "options": [
+       {
+        "id": "a",
+        "value": "עולה ולא חסומה, ולכן שואפת ל-$\\infty$",
+        "type": "text",
+        "html": "עולה ולא חסומה, ולכן שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "יורדת, ולכן מתכנסת",
+        "type": "text",
+        "html": "יורדת, ולכן מתכנסת"
+       },
+       {
+        "id": "c",
+        "value": "לא מונוטונית",
+        "type": "text",
+        "html": "לא מונוטונית"
+       },
+       {
+        "id": "d",
+        "value": "עולה וחסומה מלעיל ב-$2$, ולכן מתכנסת",
+        "type": "text",
+        "html": "עולה וחסומה מלעיל ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>, ולכן מתכנסת"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "כל איבר מוסיף מחובר חיובי, ולכן הסדרה עולה. חסם: $\\frac{1}{k^2}<\\frac{1}{k(k-1)}=\\frac{1}{k-1}-\\frac1k$ עבור $k\\ge2$, והסכום טלסקופי: $a_n<1+1-\\frac1n<2$. **עולה וחסומה, ולכן מתכנסת.**",
+      "recap": "סכום חיובי: עולה; חסם בעזרת טלסקופ",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><msup><mn>2</mn><mn>2</mn></msup></mfrac><mo>+</mo><mfrac><mn>1</mn><msup><mn>3</mn><mn>2</mn></msup></mfrac><mo>+</mo><mo>⋯</mo><mo>+</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">a_n=1+\\frac{1}{2^2}+\\frac{1}{3^2}+\\dots+\\frac{1}{n^2}</annotation></semantics></math></span>. מה נכון?",
+      "explanationHtml": "כל איבר מוסיף מחובר חיובי, ולכן הסדרה עולה. חסם: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><msup><mi>k</mi><mn>2</mn></msup></mfrac><mo>&lt;</mo><mfrac><mn>1</mn><mrow><mi>k</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>−</mo><mfrac><mn>1</mn><mi>k</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{k^2}&lt;\\frac{1}{k(k-1)}=\\frac{1}{k-1}-\\frac1k</annotation></semantics></math></span> עבור <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k\\ge2</annotation></semantics></math></span>, והסכום טלסקופי: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>&lt;</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">a_n&lt;1+1-\\frac1n&lt;2</annotation></semantics></math></span>. <strong>עולה וחסומה, ולכן מתכנסת.</strong>",
+      "recapHtml": "סכום חיובי: עולה; חסם בעזרת טלסקופ"
+     },
+     {
+      "id": "C05-Q5",
+      "question": "$h_n=1+\\frac12+\\frac13+\\dots+\\frac1n$. ההפרשים $\\frac{1}{n+1}$ שואפים ל-$0$. מה נכון?",
+      "options": [
+       {
+        "id": "a",
+        "value": "עולה וחסומה, כי ההפרשים שואפים ל-$0$",
+        "type": "text",
+        "html": "עולה וחסומה, כי ההפרשים שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "עולה ולא חסומה, ולכן שואפת ל-$\\infty$",
+        "type": "text",
+        "html": "עולה ולא חסומה, ולכן שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "מתכנסת ל-$2$",
+        "type": "text",
+        "html": "מתכנסת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "יורדת",
+        "type": "text",
+        "html": "יורדת"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "מקבצים: $\\frac13+\\frac14\\ge\\frac12$, ‏$\\frac15+\\dots+\\frac18\\ge\\frac12$, וכן הלאה. לכן $h_{2^k}\\ge1+\\frac k2$, והסדרה **לא חסומה**. היא עולה, ולכן שואפת ל-$\\infty$. הפרשים קטנים לא מבטיחים התכנסות.",
+      "recap": "הרמונית: עולה ולא חסומה",
+      "questionHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>h</mi><mi>n</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mo>⋯</mo><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">h_n=1+\\frac12+\\frac13+\\dots+\\frac1n</annotation></semantics></math></span>. ההפרשים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{n+1}</annotation></semantics></math></span> שואפים ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>. מה נכון?",
+      "explanationHtml": "מקבצים: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>≥</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac13+\\frac14\\ge\\frac12</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>+</mo><mo>⋯</mo><mo>+</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>≥</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac15+\\dots+\\frac18\\ge\\frac12</annotation></semantics></math></span>, וכן הלאה. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>h</mi><msup><mn>2</mn><mi>k</mi></msup></msub><mo>≥</mo><mn>1</mn><mo>+</mo><mfrac><mi>k</mi><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">h_{2^k}\\ge1+\\frac k2</annotation></semantics></math></span>, והסדרה <strong>לא חסומה</strong>. היא עולה, ולכן שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>. הפרשים קטנים לא מבטיחים התכנסות.",
+      "recapHtml": "הרמונית: עולה ולא חסומה"
+     }
+    ]
+   },
+   {
+    "id": "C06",
+    "order": 6,
+    "icon": "ℯ",
+    "title": "מבוא לאנליזה: המספר e וצורת 1 בחזקת אינסוף",
+    "goal": "לזהות צורת 1 בחזקת אינסוף ולחשב את הגבול בעזרת המספר e.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>הסדרה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\left(1+\\frac1n\\right)^n</annotation></semantics></math></span> עולה וחסומה (ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>), ולכן מתכנסת. הגבול שלה הוא המספר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>≈</mo><mn>2.718</mn></mrow><annotation encoding=\"application/x-tex\">e\\approx2.718</annotation></semantics></math></span>.</p>\n<div class=\"lesson-formula\"><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>→</mo><mi>e</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>a</mi><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>→</mo><msup><mi>e</mi><mi>a</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\left(1+\\frac1n\\right)^n\\to e,\\qquad\\left(1+\\frac an\\right)^n\\to e^{a}</annotation></semantics></math></span></div>\n<p>ובאופן כללי: אם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">x_n\\to\\infty</annotation></semantics></math></span> אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><msub><mi>x</mi><mi>n</mi></msub></mfrac><mo fence=\"true\">)</mo></mrow><msub><mi>x</mi><mi>n</mi></msub></msup><mo>→</mo><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">\\left(1+\\frac{1}{x_n}\\right)^{x_n}\\to e</annotation></semantics></math></span>.</p>\n<h3>צורת <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span></h3>\n<div class=\"lesson-rule\">🔑 אם הבסיס הוא <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>+</mo><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">1+t_n</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">t_n\\to0</annotation></semantics></math></span>, והמעריך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>b</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">b_n</annotation></semantics></math></span>, אז <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo>+</mo><msub><mi>t</mi><mi>n</mi></msub><msup><mo stretchy=\"false\">)</mo><msub><mi>b</mi><mi>n</mi></msub></msup><mo>→</mo><msup><mi>e</mi><mrow><mi>lim</mi><mo>⁡</mo><msub><mi>t</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub></mrow></msup></mrow><annotation encoding=\"application/x-tex\">(1+t_n)^{b_n}\\to e^{\\lim t_nb_n}</annotation></semantics></math></span>.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>=</mo><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>2</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\left(\\frac{n+3}{n+1}\\right)^n=\\left(1+\\frac{2}{n+1}\\right)^n</annotation></semantics></math></span>. כאן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>2</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">t_n=\\frac{2}{n+1}</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>⋅</mo><mi>n</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>n</mi></mrow><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">t_n\\cdot n=\\frac{2n}{n+1}\\to2</annotation></semantics></math></span>. הגבול: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">e^2</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup></mrow><annotation encoding=\"application/x-tex\">1^\\infty</annotation></semantics></math></span> אינו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>. הבסיס שואף ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> אבל המעריך גדל, והתוצאה תלויה במכפלה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">t_nb_n</annotation></semantics></math></span>.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C06-Q1",
+      "question": "מהו $\\lim_{n\\to\\infty}\\left(1+\\frac3n\\right)^n$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$e^3$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">e^3</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$3e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">3e</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "זו הנוסחה $\\left(1+\\frac an\\right)^n\\to e^a$ עם $a=3$: **$e^3$**. התשובה $1$ היא הטעות '$1^\\infty=1$'.",
+      "recap": "$\\left(1+\\frac an\\right)^n\\to e^a$",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>3</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(1+\\frac3n\\right)^n</annotation></semantics></math></span> ?",
+      "explanationHtml": "זו הנוסחה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>a</mi><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>→</mo><msup><mi>e</mi><mi>a</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\left(1+\\frac an\\right)^n\\to e^a</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">a=3</annotation></semantics></math></span>: <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">e^3</annotation></semantics></math></span></strong>. התשובה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> היא הטעות '<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mi mathvariant=\"normal\">∞</mi></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1^\\infty=1</annotation></semantics></math></span>'.",
+      "recapHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>a</mi><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>→</mo><msup><mi>e</mi><mi>a</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\left(1+\\frac an\\right)^n\\to e^a</annotation></semantics></math></span>"
+     },
+     {
+      "id": "C06-Q2",
+      "question": "מהו $\\lim_{n\\to\\infty}\\left(1-\\frac1n\\right)^n$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\frac1e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mi>e</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac1e</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "$a=-1$, ולכן **$e^{-1}=\\frac1e$**. הבסיס קטן מ-$1$, אבל הוא מתקרב ל-$1$ מהר מספיק כדי שהגבול לא יהיה $0$.",
+      "recap": "a=−1 נותן 1/e",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(1-\\frac1n\\right)^n</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a=-1</annotation></semantics></math></span>, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mi>e</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">e^{-1}=\\frac1e</annotation></semantics></math></span></strong>. הבסיס קטן מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, אבל הוא מתקרב ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> מהר מספיק כדי שהגבול לא יהיה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>.",
+      "recapHtml": "a=−1 נותן 1/e"
+     },
+     {
+      "id": "C06-Q3",
+      "question": "מהו $\\lim_{n\\to\\infty}\\left(1+\\frac1n\\right)^{2n}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$2e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">2e</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$e^2$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">e^2</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "d",
+      "explanation": "$\\left(1+\\frac1n\\right)^{2n}=\\left[\\left(1+\\frac1n\\right)^n\\right]^2\\to$ **$e^2$**. המעריך $2$ מכפיל את החזקה, לא את $e$.",
+      "recap": "מעריך כפול 2 ← e בריבוע",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mrow><mn>2</mn><mi>n</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(1+\\frac1n\\right)^{2n}</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mrow><mn>2</mn><mi>n</mi></mrow></msup><mo>=</mo><msup><mrow><mo fence=\"true\">[</mo><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo fence=\"true\">]</mo></mrow><mn>2</mn></msup><mo>→</mo></mrow><annotation encoding=\"application/x-tex\">\\left(1+\\frac1n\\right)^{2n}=\\left[\\left(1+\\frac1n\\right)^n\\right]^2\\to</annotation></semantics></math></span> <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">e^2</annotation></semantics></math></span></strong>. המעריך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span> מכפיל את החזקה, לא את <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>.",
+      "recapHtml": "מעריך כפול 2 ← e בריבוע"
+     },
+     {
+      "id": "C06-Q4",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{n\\to\\infty}\\left(\\frac{n+2}{n-1}\\right)^n=e^k$. מהו $k$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$\\frac{n+2}{n-1}=1+\\frac{3}{n-1}$. ‏$t_n\\cdot n=\\frac{3n}{n-1}\\to3$, ולכן $k=3$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>=</mo><msup><mi>e</mi><mi>k</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(\\frac{n+2}{n-1}\\right)^n=e^k</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mn>3</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{n+2}{n-1}=1+\\frac{3}{n-1}</annotation></semantics></math></span>. ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>⋅</mo><mi>n</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>n</mi></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">t_n\\cdot n=\\frac{3n}{n-1}\\to3</annotation></semantics></math></span>, ולכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">k=3</annotation></semantics></math></span>."
+      },
+      "recap": "כותבים את הבסיס כ-$1+t_n$ ומחשבים $\\lim t_nb_n$",
+      "recapHtml": "כותבים את הבסיס כ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>+</mo><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">1+t_n</annotation></semantics></math></span> ומחשבים <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>lim</mi><mo>⁡</mo><msub><mi>t</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">\\lim t_nb_n</annotation></semantics></math></span>"
+     },
+     {
+      "id": "C06-Q5",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{n\\to\\infty}\\left(1+\\frac{1}{n^2}\\right)^n=e^k$. מהו $k$ ?",
+       "answer": 0,
+       "tol": 0,
+       "explain": "$t_n=\\frac{1}{n^2}$ והמעריך $n$: $t_n\\cdot n=\\frac1n\\to0$. לכן הגבול $e^0=1$, כלומר $k=0$. הבסיס מתקרב ל-$1$ מהר מדי ביחס למעריך.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>=</mo><msup><mi>e</mi><mi>k</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(1+\\frac{1}{n^2}\\right)^n=e^k</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">t_n=\\frac{1}{n^2}</annotation></semantics></math></span> והמעריך <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>⋅</mo><mi>n</mi><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">t_n\\cdot n=\\frac1n\\to0</annotation></semantics></math></span>. לכן הגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">e^0=1</annotation></semantics></math></span>, כלומר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k=0</annotation></semantics></math></span>. הבסיס מתקרב ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> מהר מדי ביחס למעריך."
+      },
+      "recap": "$\\lim t_nb_n=0$, ולכן הגבול 1",
+      "recapHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>lim</mi><mo>⁡</mo><msub><mi>t</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\lim t_nb_n=0</annotation></semantics></math></span>, ולכן הגבול 1"
+     },
+     {
+      "id": "C06-Q6",
+      "step": {
+       "type": "numeric",
+       "prompt": "$\\lim_{n\\to\\infty}\\left(\\frac{2n+1}{2n-1}\\right)^n=e^k$. מהו $k$ ?",
+       "answer": 1,
+       "tol": 0,
+       "explain": "$\\frac{2n+1}{2n-1}=1+\\frac{2}{2n-1}$, ו-$\\frac{2n}{2n-1}\\to1$. לכן $k=1$ והגבול $e$.",
+       "promptHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><msup><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>=</mo><msup><mi>e</mi><mi>k</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\left(\\frac{2n+1}{2n-1}\\right)^n=e^k</annotation></semantics></math></span>. מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mn>2</mn><mrow><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{2n+1}{2n-1}=1+\\frac{2}{2n-1}</annotation></semantics></math></span>, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>n</mi></mrow><mrow><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{2n}{2n-1}\\to1</annotation></semantics></math></span>. לכן <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">k=1</annotation></semantics></math></span> והגבול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>."
+      },
+      "recap": "מפרידים 1 מהבסיס",
+      "recapHtml": "מפרידים 1 מהבסיס"
+     }
+    ]
+   },
+   {
+    "id": "C07",
+    "order": 7,
+    "icon": "⭐",
+    "title": "מבוא לאנליזה: גבולות מיוחדים וסדר גדילה",
+    "goal": "להכיר את הגבולות המיוחדים ואת סדר הגדילה, ולהשתמש בהם במנות.",
+    "source": "ai-verified",
+    "boss": false,
+    "lesson": {
+     "html": "\n<p>כמה גבולות חוזרים כל הזמן, וכדאי להכיר אותם בעל פה:</p>\n<ul>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>q</mi><mi>n</mi></msup><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">q^n\\to0</annotation></semantics></math></span> כאשר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>q</mi><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">|q|&lt;1</annotation></semantics></math></span>.</li>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mroot><mi>a</mi><mi>n</mi></mroot><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sqrt[n]{a}\\to1</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">a&gt;0</annotation></semantics></math></span>, וגם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mroot><mi>n</mi><mi>n</mi></mroot><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sqrt[n]{n}\\to1</annotation></semantics></math></span>.</li>\n<li><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msup><mi>n</mi><mi>k</mi></msup><msup><mi>a</mi><mi>n</mi></msup></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{n^k}{a^n}\\to0</annotation></semantics></math></span> לכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span> ולכל <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a&gt;1</annotation></semantics></math></span>; ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msup><mi>a</mi><mi>n</mi></msup><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{a^n}{n!}\\to0</annotation></semantics></math></span>; ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><msup><mi>n</mi><mi>n</mi></msup></mfrac><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{n!}{n^n}\\to0</annotation></semantics></math></span>.</li>\n</ul>\n<div class=\"lesson-rule\">🔑 סדר הגדילה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mi>n</mi><mo>≪</mo><msup><mi>n</mi><mi>k</mi></msup><mo>≪</mo><msup><mi>a</mi><mi>n</mi></msup><mo>≪</mo><mi>n</mi><mo stretchy=\"false\">!</mo><mo>≪</mo><msup><mi>n</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">\\ln n\\ll n^k\\ll a^n\\ll n!\\ll n^n</annotation></semantics></math></span>. במנה, מחלקים במהיר ביותר שבמכנה.</div>\n<div class=\"lesson-ex\">דוגמה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><msup><mn>2</mn><mi>n</mi></msup><mo>+</mo><msup><mi>n</mi><mn>3</mn></msup></mrow><mrow><msup><mn>3</mn><mi>n</mi></msup><mo>+</mo><mi>n</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{2^n+n^3}{3^n+n}</annotation></semantics></math></span>. מחלקים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">3^n</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><msup><mrow><mo fence=\"true\">(</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>+</mo><mfrac><msup><mi>n</mi><mn>3</mn></msup><msup><mn>3</mn><mi>n</mi></msup></mfrac></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><mi>n</mi><msup><mn>3</mn><mi>n</mi></msup></mfrac></mrow></mfrac><mo>→</mo><mfrac><mrow><mn>0</mn><mo>+</mo><mn>0</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\left(\\frac23\\right)^n+\\frac{n^3}{3^n}}{1+\\frac{n}{3^n}}\\to\\frac{0+0}{1+0}=0</annotation></semantics></math></span>.</div>\n<div class=\"lesson-trap\">⚠️ בסכום של חזקות כמו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mi>n</mi></msup><mo>+</mo><msup><mn>5</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">3^n+5^n</annotation></semantics></math></span>, הבסיס הגדול שולט. מחלקים בו, ולא בבסיס הקטן.</div>\n"
+    },
+    "questions": [
+     {
+      "id": "C07-Q1",
+      "question": "מהו $\\lim_{n\\to\\infty}\\frac{n^5}{1.1^n}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "לא קיים",
+        "type": "text",
+        "html": "לא קיים"
+       }
+      ],
+      "correctId": "b",
+      "explanation": "חזקה של $n$ חלקי $a^n$ עם $a>1$ שואפת ל-**$0$**, גם כש-$a$ קרוב ל-$1$ והחזקה גדולה. בהתחלה המונה גדול יותר, אבל מ-$n$ מסוים האקספוננט עוקף אותו.",
+      "recap": "$n^k\\ll a^n$",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><msup><mi>n</mi><mn>5</mn></msup><msup><mn>1.1</mn><mi>n</mi></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{n^5}{1.1^n}</annotation></semantics></math></span> ?",
+      "explanationHtml": "חזקה של <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> חלקי <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">a^n</annotation></semantics></math></span> עם <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a&gt;1</annotation></semantics></math></span> שואפת ל-<strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>, גם כש-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span> קרוב ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span> והחזקה גדולה. בהתחלה המונה גדול יותר, אבל מ-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span> מסוים האקספוננט עוקף אותו.",
+      "recapHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>n</mi><mi>k</mi></msup><mo>≪</mo><msup><mi>a</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">n^k\\ll a^n</annotation></semantics></math></span>"
+     },
+     {
+      "id": "C07-Q2",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{n\\to\\infty}\\frac{2^n+5^n}{5^n+n^2}$ ?",
+       "answer": 1,
+       "tol": 0,
+       "explain": "מחלקים ב-$5^n$: $\\frac{\\left(\\frac25\\right)^n+1}{1+\\frac{n^2}{5^n}}\\to\\frac{0+1}{1+0}=1$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><msup><mn>2</mn><mi>n</mi></msup><mo>+</mo><msup><mn>5</mn><mi>n</mi></msup></mrow><mrow><msup><mn>5</mn><mi>n</mi></msup><mo>+</mo><msup><mi>n</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{2^n+5^n}{5^n+n^2}</annotation></semantics></math></span> ?",
+       "explainHtml": "מחלקים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>5</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">5^n</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><msup><mrow><mo fence=\"true\">(</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup><mo>+</mo><mn>1</mn></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><msup><mi>n</mi><mn>2</mn></msup><msup><mn>5</mn><mi>n</mi></msup></mfrac></mrow></mfrac><mo>→</mo><mfrac><mrow><mn>0</mn><mo>+</mo><mn>1</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\left(\\frac25\\right)^n+1}{1+\\frac{n^2}{5^n}}\\to\\frac{0+1}{1+0}=1</annotation></semantics></math></span>."
+      },
+      "recap": "מחלקים בבסיס הגדול",
+      "recapHtml": "מחלקים בבסיס הגדול"
+     },
+     {
+      "id": "C07-Q3",
+      "step": {
+       "type": "numeric",
+       "prompt": "מהו $\\lim_{n\\to\\infty}\\frac{3^{n+1}+2^n}{3^n+1}$ ?",
+       "answer": 3,
+       "tol": 0,
+       "explain": "$3^{n+1}=3\\cdot3^n$. מחלקים ב-$3^n$: $\\frac{3+\\left(\\frac23\\right)^n}{1+\\frac{1}{3^n}}\\to3$.",
+       "promptHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><msup><mn>3</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>+</mo><msup><mn>2</mn><mi>n</mi></msup></mrow><mrow><msup><mn>3</mn><mi>n</mi></msup><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{3^{n+1}+2^n}{3^n+1}</annotation></semantics></math></span> ?",
+       "explainHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>3</mn><mo>⋅</mo><msup><mn>3</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">3^{n+1}=3\\cdot3^n</annotation></semantics></math></span>. מחלקים ב-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">3^n</annotation></semantics></math></span>: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mn>3</mn><mo>+</mo><msup><mrow><mo fence=\"true\">(</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo fence=\"true\">)</mo></mrow><mi>n</mi></msup></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><msup><mn>3</mn><mi>n</mi></msup></mfrac></mrow></mfrac><mo>→</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{3+\\left(\\frac23\\right)^n}{1+\\frac{1}{3^n}}\\to3</annotation></semantics></math></span>."
+      },
+      "recap": "$3^{n+1}=3\\cdot3^n$",
+      "recapHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>3</mn><mo>⋅</mo><msup><mn>3</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">3^{n+1}=3\\cdot3^n</annotation></semantics></math></span>"
+     },
+     {
+      "id": "C07-Q4",
+      "question": "מהו $\\lim_{n\\to\\infty}\\frac{n!}{n^n}$ ?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$1$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$e$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$0$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$\\infty$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "c",
+      "explanation": "$\\frac{n!}{n^n}=\\frac{1}{n}\\cdot\\frac{2}{n}\\cdots\\frac{n}{n}\\le\\frac1n$, כי כל שאר הגורמים לכל היותר $1$. לפי הסנדוויץ' הגבול **$0$**.",
+      "recap": "$n!\\ll n^n$",
+      "questionHtml": "מהו <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi>lim</mi><mo>⁡</mo></mrow><mrow><mi>n</mi><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow></msub><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><msup><mi>n</mi><mi>n</mi></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lim_{n\\to\\infty}\\frac{n!}{n^n}</annotation></semantics></math></span> ?",
+      "explanationHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><msup><mi>n</mi><mi>n</mi></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mi>n</mi></mfrac><mo>⋯</mo><mfrac><mi>n</mi><mi>n</mi></mfrac><mo>≤</mo><mfrac><mn>1</mn><mi>n</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{n!}{n^n}=\\frac{1}{n}\\cdot\\frac{2}{n}\\cdots\\frac{n}{n}\\le\\frac1n</annotation></semantics></math></span>, כי כל שאר הגורמים לכל היותר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>. לפי הסנדוויץ' הגבול <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span></strong>.",
+      "recapHtml": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo stretchy=\"false\">!</mo><mo>≪</mo><msup><mi>n</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">n!\\ll n^n</annotation></semantics></math></span>"
+     },
+     {
+      "bankId": "20B-C-Q2a",
+      "recap": "מחלקים בבסיס הגדול: שלושה מקרים לפי b<3, b=3, b>3",
+      "recapHtml": "מחלקים בבסיס הגדול: שלושה מקרים לפי b&lt;3, b=3, b&gt;3"
+     },
+     {
+      "id": "C07-Q6",
+      "question": "איזו סדרה שואפת ל-$\\infty$ הכי מהר?",
+      "options": [
+       {
+        "id": "a",
+        "value": "$n!$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><annotation encoding=\"application/x-tex\">n!</annotation></semantics></math></span>"
+       },
+       {
+        "id": "b",
+        "value": "$2^n$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>2</mn><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">2^n</annotation></semantics></math></span>"
+       },
+       {
+        "id": "c",
+        "value": "$n^{10}$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>n</mi><mn>10</mn></msup></mrow><annotation encoding=\"application/x-tex\">n^{10}</annotation></semantics></math></span>"
+       },
+       {
+        "id": "d",
+        "value": "$n\\ln n$",
+        "type": "text",
+        "html": "<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mi>ln</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n\\ln n</annotation></semantics></math></span>"
+       }
+      ],
+      "correctId": "a",
+      "explanation": "בסדר הגדילה $\\ln n\\ll n^k\\ll a^n\\ll n!$, ולכן **$n!$**. בדיקה: $\\frac{n!}{2^n}\\to\\infty$, ‏$\\frac{n!}{n^{10}}\\to\\infty$.",
+      "recap": "סדר הגדילה: ln, חזקה, אקספוננט, עצרת",
+      "questionHtml": "איזו סדרה שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span> הכי מהר?",
+      "explanationHtml": "בסדר הגדילה <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mi>n</mi><mo>≪</mo><msup><mi>n</mi><mi>k</mi></msup><mo>≪</mo><msup><mi>a</mi><mi>n</mi></msup><mo>≪</mo><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><annotation encoding=\"application/x-tex\">\\ln n\\ll n^k\\ll a^n\\ll n!</annotation></semantics></math></span>, ולכן <strong><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><annotation encoding=\"application/x-tex\">n!</annotation></semantics></math></span></strong>. בדיקה: <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><msup><mn>2</mn><mi>n</mi></msup></mfrac><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{n!}{2^n}\\to\\infty</annotation></semantics></math></span>, ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo stretchy=\"false\">!</mo></mrow><msup><mi>n</mi><mn>10</mn></msup></mfrac><mo>→</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{n!}{n^{10}}\\to\\infty</annotation></semantics></math></span>.",
+      "recapHtml": "סדר הגדילה: ln, חזקה, אקספוננט, עצרת"
+     }
+    ]
+   },
+   {
+    "id": "C08",
+    "order": 8,
+    "icon": "🏆",
+    "title": "מבחן מסכם: גבולות של סדרות מהמבחנים",
+    "goal": "לפתור עד הסוף שאלות מבחן על גבולות של סדרות, כל אחת בכלי אחר.",
+    "source": "ai-verified",
+    "boss": true,
+    "lesson": {
+     "html": "\n<p>ארבע שאלות מבחן אמיתיות על גבולות של סדרות. לפני כל אחת, זהו את הצורה ובחרו כלי:</p>\n<table>\n<tr><th>מה רואים</th><th>הכלי</th></tr>\n<tr><td><span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mroot><mtext>sum</mtext><mi>n</mi></mroot></mrow><annotation encoding=\"application/x-tex\">\\sqrt[n]{\\text{sum}}</annotation></semantics></math></span> של חזקות</td><td>סנדוויץ': האיבר הגדול קובע</td></tr>\n<tr><td>הפרש שורשים (<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi><mo>−</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty-\\infty</annotation></semantics></math></span>)</td><td>כפל בצמוד</td></tr>\n<tr><td>שואפת ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span> כפול <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>sin</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\sin</annotation></semantics></math></span> או <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>cos</mi><mo>⁡</mo></mrow><annotation encoding=\"application/x-tex\">\\cos</annotation></semantics></math></span></td><td>חסומה כפול אפס</td></tr>\n<tr><td>בסיס שואף ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>, מעריך ל-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">\\infty</annotation></semantics></math></span></td><td>המספר <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi></mrow><annotation encoding=\"application/x-tex\">e</annotation></semantics></math></span>: ‏<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>e</mi><mrow><mi>lim</mi><mo>⁡</mo><msub><mi>t</mi><mi>n</mi></msub><msub><mi>b</mi><mi>n</mi></msub></mrow></msup></mrow><annotation encoding=\"application/x-tex\">e^{\\lim t_nb_n}</annotation></semantics></math></span></td></tr>\n<tr><td>נוסחת נסיגה</td><td>מונוטונית וחסומה, ואז מעבר לגבול</td></tr>\n</table>\n<div class=\"lesson-rule\">🔑 בשאלה עם פרמטרים (<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo separator=\"true\">,</mo><mi>B</mi><mo separator=\"true\">,</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">A,B,C</annotation></semantics></math></span> מתעודת הזהות), הציבו אותם כבר בהתחלה וכתבו את הפתרון למספרים שלכם.</div>\n<div class=\"lesson-trap\">⚠️ כתבו את הנימוק לכל מעבר (איזה משפט, למה הגורם חסום). במבחן הנימוק שווה נקודות.</div>\n"
+    },
+    "questions": [
+     {
+      "bankId": "19A-A-Q2a",
+      "recap": "סנדוויץ': $7^{2n}$ הוא האיבר הגדול, ו-$\\sqrt[2n]{3}\\to1$, ולכן 7",
+      "recapHtml": "סנדוויץ': <span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>7</mn><mrow><mn>2</mn><mi>n</mi></mrow></msup></mrow><annotation encoding=\"application/x-tex\">7^{2n}</annotation></semantics></math></span> הוא האיבר הגדול, ו-<span class=\"math-inline\"><math dir=\"ltr\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mroot><mn>3</mn><mrow><mn>2</mn><mi>n</mi></mrow></mroot><mo>→</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sqrt[2n]{3}\\to1</annotation></semantics></math></span>, ולכן 7"
+     },
+     {
+      "bankId": "24A-B-Q3a",
+      "recap": "בסיס 1+2n/(n²+3n−2) ומעריך n: המכפלה שואפת ל-2 ← e²",
+      "recapHtml": "בסיס 1+2n/(n²+3n−2) ומעריך n: המכפלה שואפת ל-2 ← e²"
+     },
+     {
+      "bankId": "22A-A-Q2a",
+      "recap": "כפל בצמוד נותן שבר ששואף ל-0, כפול sin חסום ← 0",
+      "recapHtml": "כפל בצמוד נותן שבר ששואף ל-0, כפול sin חסום ← 0"
+     },
+     {
+      "bankId": "22B-B-Q2a",
+      "recap": "חיובית ויורדת (אינדוקציה), ולכן מתכנסת; L=2L/(L+3) ← L=0",
+      "recapHtml": "חיובית ויורדת (אינדוקציה), ולכן מתכנסת; L=2L/(L+3) ← L=0"
+     }
+    ]
+   }
+  ]
+ },
  "integration": {
   "levels": [
    {

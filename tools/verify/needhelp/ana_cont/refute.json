@@ -1,0 +1,13 @@
+{
+ "course": "ana_cont",
+ "verdict": "agree",
+ "disagreements": 0,
+ "method": "blind: three fresh refuter subagents solved the stripped dump (tools/course_dump.js, no keys) with sympy/mpmath scripts, then tools/course_dump.js --compare",
+ "checked": "all 21 own questions (mcq option ids and numeric answers); bankId items are official bank questions and were not re-refuted",
+ "fixed": [
+  "C05-Q3: prompt reworded to 'midpoint of the interval that remains after two halvings' (refuter: 'after two steps' could be read as the 2nd computed midpoint 1.25)"
+ ],
+ "notes": [
+  "sympy assertions for every option/answer live in check.py next to this file"
+ ]
+}
