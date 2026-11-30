@@ -33,6 +33,7 @@ SignTable(pfx, points, rows).html() a sign table; signs(expr, pts) computes one 
 """
 import html as _html
 import math
+import re
 
 import sympy as sp
 
@@ -277,8 +278,17 @@ class NumLine:
 
 
 # ---------------------------------------------------------------- HTML helpers
+_HEB = re.compile(r"[֐-׿]")
+
+
+def _rtl(t):
+    """a formula line that also holds Hebrew words is read right to left: wrap it in an RTL isolate (the column is LTR)"""
+    return f'<span class="iv-rtl" dir="rtl" style="unicode-bidi:isolate">{t}</span>' if _HEB.search(t) else t
+
+
 def eqs(pfx, lines, size=38, gap=14, shown=0):
-    rows = "".join(f'<div id="{pfx}-{i}" class="iv-eq{"" if i < shown else " h"}">{t}</div>' for i, t in enumerate(lines))
+    rows = "".join(f'<div id="{pfx}-{i}" class="iv-eq{"" if i < shown else " h"}">{_rtl(t)}</div>'
+                   for i, t in enumerate(lines))
     return f'<div class="iv-eqs" style="font-size:{size}px;gap:{gap}px">{rows}</div>'
 
 
