@@ -1,0 +1,48 @@
+/* investigation widgets (w_investigation.py), every class prefixed iv- */
+svg.iv-plot,svg.iv-nl{overflow:visible;display:block;flex:none}
+.iv-plot .iv-grid{stroke:rgba(255,255,255,.07);stroke-width:1.5}
+.iv-plot .iv-ax,.iv-nl .iv-ax{stroke:#9aa0cf;stroke-width:2.6}
+.iv-plot .iv-tk,.iv-nl .iv-tk{stroke:#9aa0cf;stroke-width:2.4}
+.iv-plot .iv-tl,.iv-nl .iv-tl{fill:#9aa0cf;font-size:26px;font-family:"Segoe UI",Arial,sans-serif}
+.iv-plot .iv-an{fill:#c9cdf0;font-size:32px;font-family:"Cambria Math",serif;font-style:italic}
+.iv-plot .iv-cv{fill:none;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.iv-plot .iv-dl{stroke-width:3;stroke-dasharray:12 9}
+.iv-band{stroke:none}
+.iv-band.k-ok{fill:rgba(52,211,153,.08)}
+.iv-band.k-bad{fill:rgba(251,113,133,.10)}
+.iv-plot .k-a{stroke:#38bdf8;fill:#38bdf8}
+.iv-plot .k-b{stroke:#fbbf24;fill:#fbbf24}
+.iv-plot .k-c{stroke:#f472b6;fill:#f472b6}
+.iv-plot .k-d{stroke:#a78bfa;fill:#a78bfa}
+.iv-plot .k-ok{stroke:#34d399;fill:#34d399}
+.iv-plot .k-bad{stroke:#fb7185;fill:#fb7185}
+.iv-plot .k-ink{stroke:#eaedff;fill:#eaedff}
+.iv-plot .iv-cv{fill:none !important}
+.iv-plot .iv-band.k-ok{fill:rgba(52,211,153,.08);stroke:none}
+.iv-plot .iv-band.k-bad{fill:rgba(251,113,133,.10);stroke:none}
+.iv-plot .iv-lb,.iv-nl .iv-lb{stroke:none !important;font-size:30px;font-family:"Cambria Math",serif;fill:#eaedff}
+.iv-nl .iv-lb.k-ok{fill:#34d399}
+.iv-nl .iv-lb.k-bad{fill:#fb7185}
+.iv-nl .iv-lb.k-b{fill:#fbbf24}
+.iv-plot .iv-dot,.iv-nl .iv-dot{stroke:#0a0c18;stroke-width:3}
+.iv-nl .iv-dot.k-ok{fill:#34d399}
+.iv-nl .iv-dot.k-b{fill:#fbbf24}
+.iv-nl .iv-dot.k-a{fill:#38bdf8}
+.iv-col>.card{width:800px;box-sizing:border-box}
+.iv-plot .iv-hole,.iv-nl .iv-hole{fill:#0a0c18;stroke:#fb7185;stroke-width:4}
+.iv-plot .iv-pt{stroke:none !important;font-size:28px;font-family:"Segoe UI",Arial,sans-serif;font-weight:600}
+.iv-nl .iv-seg{stroke:none}
+.iv-nl .iv-seg.k-ok{fill:rgba(52,211,153,.55)}
+.iv-nl .iv-seg.k-bad{fill:rgba(251,113,133,.45)}
+.iv-nl .iv-seg.k-b{fill:rgba(251,191,36,.50)}
+.iv-nl .iv-seg.k-a{fill:rgba(56,189,248,.50)}
+.iv-nl .iv-x{fill:#fb7185;font-size:30px;font-weight:700;font-family:"Segoe UI",Arial,sans-serif}
+.iv-eqs{display:flex;flex-direction:column;align-items:center;width:100%;direction:ltr}
+.iv-eq{text-align:center;line-height:1.25}
+.iv-col{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%}
+.iv-big{font-size:46px;direction:ltr;text-align:center}
+.iv-mid{font-size:36px;direction:ltr;text-align:center}
+.iv-chip{font-size:32px;font-weight:700;padding:6px 24px;border-radius:999px;direction:rtl;width:fit-content}
+.iv-chip.ok{color:var(--ok);background:rgba(52,211,153,.13)}
+.iv-chip.bad{color:var(--bad);background:rgba(251,113,133,.13)}
+.iv-chip.warn{color:var(--warn);background:rgba(251,191,36,.12)}
