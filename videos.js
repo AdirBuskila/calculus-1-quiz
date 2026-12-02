@@ -11,49 +11,57 @@ window.VIDEO_COURSE = {
      "id": "S01",
      "level": "C01",
      "title": "ערך מוחלט, sup ו-inf",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "mhIuP_U_5lY"
     },
     {
      "id": "S02",
      "level": "C02",
      "title": "הגדרת הגבול של סדרה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "wPobBkFifI4"
     },
     {
      "id": "S03",
      "level": "C03",
      "title": "אריתמטיקה של גבולות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "xlIknAY0IkE"
     },
     {
      "id": "S04",
      "level": "C04",
      "title": "חסומה כפול אפס וסנדוויץ'",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "EDGvgdUYcGs"
     },
     {
      "id": "S05",
      "level": "C05",
      "title": "סדרות מונוטוניות וחסומות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "ZlYTwIr3YHk"
     },
     {
      "id": "S06",
      "level": "C06",
      "title": "המספר e וצורת 1 בחזקת אינסוף",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "b-YhB_l8XoA"
     },
     {
      "id": "S07",
      "level": "C07",
      "title": "גבולות מיוחדים וסדר גדילה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "b3nO6EBF0A4"
     },
     {
      "id": "S08",
      "level": "C08",
      "title": "מבחן מסכם: גבולות של סדרות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "-kR1I9veb3U"
     }
    ]
   },
@@ -66,49 +74,57 @@ window.VIDEO_COURSE = {
      "id": "L01",
      "level": "C01",
      "title": "פונקציות: תחום, הרכבה, הפוכה",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "GnC3WpiMNQc"
     },
     {
      "id": "L02",
      "level": "C02",
      "title": "גבול של פונקציה וגבולות חד-צדדיים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "gKAaKjy2FsI"
     },
     {
      "id": "L03",
      "level": "C03",
      "title": "הגדרת ε-δ והגדרת היינה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "7xEXOq8iW3M"
     },
     {
      "id": "L04",
      "level": "C04",
      "title": "גבולות 0/0: פירוק וכפל בצמוד",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "SJ8bJu2b_PI"
     },
     {
      "id": "L05",
      "level": "C05",
      "title": "גבולות באינסוף",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "wzf1Jr400XY"
     },
     {
      "id": "L06",
      "level": "C06",
      "title": "גבולות טריגונומטריים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "56WCNgVrBOw"
     },
     {
      "id": "L07",
      "level": "C07",
      "title": "צורת 1 בחזקת אינסוף בפונקציות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "EL3aLtHWOyE"
     },
     {
      "id": "L08",
      "level": "C08",
      "title": "מבחן מסכם: גבולות של פונקציות מהמבחנים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "nnnFBBI4_aY"
     }
    ]
   },
@@ -121,43 +137,50 @@ window.VIDEO_COURSE = {
      "id": "C01",
      "level": "C01",
      "title": "רציפות בנקודה",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "YP1xY77MIFU"
     },
     {
      "id": "C02",
      "level": "C02",
      "title": "פרמטרים בנקודות תפר",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Dc9WZzOB96I"
     },
     {
      "id": "C03",
      "level": "C03",
      "title": "סוגי אי-רציפות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "ob82YhQYI0w"
     },
     {
      "id": "C04",
      "level": "C04",
      "title": "כל נקודות אי-הרציפות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "nJewapccM8s"
     },
     {
      "id": "C05",
      "level": "C05",
      "title": "משפט ערך הביניים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Z_Q4kozvvdA"
     },
     {
      "id": "C06",
      "level": "C06",
      "title": "רציפה בקטע סגור",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "k8t8a6ljFuo"
     },
     {
      "id": "C07",
      "level": "C07",
      "title": "מבחן מסכם: רציפות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "fbXrG-_zSOs"
     }
    ]
   },
@@ -170,51 +193,64 @@ window.VIDEO_COURSE = {
      "id": "I01",
      "level": "C01",
      "title": "תחום הגדרה וחיתוכים",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "K40f-fAhQnA"
     },
     {
      "id": "I02",
      "level": "C02",
      "title": "נגזרת ראשונה: עלייה וירידה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "ubuhcno7i-8"
     },
     {
      "id": "I03",
      "level": "C03",
-     "title": "נקודות קיצון"
+     "title": "נקודות קיצון",
+     "minutes": 5,
+     "youtube": "QYji4nzR5j4"
     },
     {
      "id": "I04",
      "level": "C04",
      "title": "קמירות ונקודות פיתול",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "vVeYdbZBURk"
     },
     {
      "id": "I05",
      "level": "C05",
      "title": "אסימפטוטות אנכיות ואופקיות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "tILp4S0Id-0"
     },
     {
      "id": "I06",
      "level": "C06",
      "title": "אסימפטוטה משופעת",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "H1UmM-fmSyU"
     },
     {
      "id": "I07",
      "level": "C07",
-     "title": "חקירה מלאה: פונקציה עם אקספוננט"
+     "title": "חקירה מלאה: פונקציה עם אקספוננט",
+     "minutes": 5,
+     "youtube": "eGynxMix588"
     },
     {
      "id": "I08",
      "level": "C08",
-     "title": "חקירה מלאה: פונקציה רציונלית"
+     "title": "חקירה מלאה: פונקציה רציונלית",
+     "minutes": 5,
+     "youtube": "4DX8821zW48"
     },
     {
      "id": "I09",
      "level": "C09",
-     "title": "מבחן מסכם: חקירות מהמבחנים"
+     "title": "מבחן מסכם: חקירות מהמבחנים",
+     "minutes": 5,
+     "youtube": "R3J7crMMrKI"
     }
    ]
   },
@@ -226,48 +262,58 @@ window.VIDEO_COURSE = {
     {
      "id": "R01",
      "level": "C01",
-     "title": "מחשבים איברים וקוראים את הסדרה"
+     "title": "מחשבים איברים וקוראים את הסדרה",
+     "minutes": 5,
+     "youtube": "OymYbOWRIrc"
     },
     {
      "id": "R02",
      "level": "C02",
      "title": "נקודת שבת: הגבול המועמד",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "TcMXvLHidxE"
     },
     {
      "id": "R03",
      "level": "C03",
      "title": "חסימה באינדוקציה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "mOFiPGAsw3s"
     },
     {
      "id": "R04",
      "level": "C04",
-     "title": "מונוטוניות: עולה או יורדת"
+     "title": "מונוטוניות: עולה או יורדת",
+     "minutes": 4,
+     "youtube": "lTGEpfhE83o"
     },
     {
      "id": "R05",
      "level": "C05",
      "title": "ההוכחה המלאה: סדרות שורש",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "qoh-Vj5hQwQ"
     },
     {
      "id": "R06",
      "level": "C06",
      "title": "רקורסיה עם שבר",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "862vTKli7tY"
     },
     {
      "id": "R07",
      "level": "C07",
      "title": "ממוצע חשבוני ושורש: אי-שוויון הממוצעים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "kvk5L0WDu7Q"
     },
     {
      "id": "R08",
      "level": "C08",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "UqKo2WnSsUU"
     }
    ]
   },
@@ -349,42 +395,65 @@ window.VIDEO_COURSE = {
     {
      "id": "M01",
      "level": "C01",
-     "title": "משפט לגרנז' ותנאיו"
+     "title": "משפט לגרנז' ותנאיו",
+     "minutes": 5,
+     "youtube": "snhHTmGv9js"
     },
     {
      "id": "M02",
      "level": "C02",
-     "title": "לחסום את f'(c)"
+     "title": "לחסום את f'(c)",
+     "minutes": 4,
+     "youtube": "sgYXBtgb1OI"
     },
     {
      "id": "M03",
      "level": "C03",
-     "title": "בחירת הפונקציה והקטע"
+     "title": "בחירת הפונקציה והקטע",
+     "minutes": 4,
+     "youtube": "MXEccQPlxkU"
     },
     {
      "id": "M04",
      "level": "C04",
-     "title": "שני קצוות חופשיים: a ו-b"
+     "title": "שני קצוות חופשיים: a ו-b",
+     "minutes": 4,
+     "youtube": "Km8-tu-rwWk"
     },
     {
      "id": "M05",
      "level": "C05",
-     "title": "חסם על |f'|"
+     "title": "חסם על |f'|",
+     "minutes": 4,
+     "youtube": "YlHWQJ0O4_A"
     },
     {
      "id": "M06",
      "level": "C06",
-     "title": "פונקציית עזר ומונוטוניות"
+     "title": "פונקציית עזר ומונוטוניות",
+     "minutes": 4,
+     "youtube": "HVZgwyXSQq4"
     },
     {
      "id": "M07",
      "level": "C07",
-     "title": "רול ושורשים"
+     "title": "רול ושורשים",
+     "minutes": 4,
+     "youtube": "rOWY2WxWJHU"
     },
     {
      "id": "M08",
      "level": "C08",
-     "title": "בונים הוכחה: סדר ובאגים"
+     "title": "בונים הוכחה: סדר ובאגים",
+     "minutes": 5,
+     "youtube": "qKFmMKWrilM"
+    },
+    {
+     "id": "M09",
+     "level": "C09",
+     "title": "מבחן מסכם: הוכחות אי-שוויון",
+     "minutes": 4,
+     "youtube": "iO4ZLN_uFpM"
     }
    ]
   }
